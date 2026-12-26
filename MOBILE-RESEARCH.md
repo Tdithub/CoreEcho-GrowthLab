@@ -20,3 +20,4 @@
 - [GC-S05E：练习、求助和暂停](experiments/GC-S05E/README.md)
 - [GC-S05F：动态投入与恢复](docs/reviews/GC-S05F.md) · [原始实验](experiments/GC-S05F/README.md)
 - [GC-S05F2：线索验证与保底](docs/reviews/GC-S05F2.md) · [原始实验](experiments/GC-S05F2/README.md)
+- [GC-S05G：共享方法与输出映射的分层复核](experiments/GC-S05G/README.md)
