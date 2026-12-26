@@ -1,0 +1,5226 @@
+{
+  "stats": {
+    "stable": {
+      "clean": {
+        "conflicts": 0,
+        "probes": 0,
+        "rows": {
+          "recent": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "prior": {
+            "correct": 20480,
+            "wrong": 0,
+            "skip": 0
+          },
+          "pause": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "random": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "target": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          }
+        }
+      },
+      "shared": {
+        "conflicts": 0,
+        "probes": 0,
+        "rows": {
+          "recent": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "prior": {
+            "correct": 20480,
+            "wrong": 0,
+            "skip": 0
+          },
+          "pause": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "random": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          },
+          "target": {
+            "correct": 19804,
+            "wrong": 0,
+            "skip": 676
+          }
+        }
+      }
+    },
+    "glitch": {
+      "clean": {
+        "conflicts": 2428,
+        "probes": 652,
+        "rows": {
+          "recent": {
+            "correct": 15136,
+            "wrong": 1526,
+            "skip": 3818
+          },
+          "prior": {
+            "correct": 17848,
+            "wrong": 372,
+            "skip": 2260
+          },
+          "pause": {
+            "correct": 14230,
+            "wrong": 4,
+            "skip": 6246
+          },
+          "random": {
+            "correct": 15726,
+            "wrong": 4,
+            "skip": 4750
+          },
+          "target": {
+            "correct": 15970,
+            "wrong": 4,
+            "skip": 4506
+          }
+        }
+      },
+      "shared": {
+        "conflicts": 2428,
+        "probes": 652,
+        "rows": {
+          "recent": {
+            "correct": 15136,
+            "wrong": 1526,
+            "skip": 3818
+          },
+          "prior": {
+            "correct": 17848,
+            "wrong": 372,
+            "skip": 2260
+          },
+          "pause": {
+            "correct": 14230,
+            "wrong": 4,
+            "skip": 6246
+          },
+          "random": {
+            "correct": 14750,
+            "wrong": 980,
+            "skip": 4750
+          },
+          "target": {
+            "correct": 14956,
+            "wrong": 1018,
+            "skip": 4506
+          }
+        }
+      }
+    },
+    "reverse": {
+      "clean": {
+        "conflicts": 4714,
+        "probes": 1034,
+        "rows": {
+          "recent": {
+            "correct": 17580,
+            "wrong": 692,
+            "skip": 2208
+          },
+          "prior": {
+            "correct": 11792,
+            "wrong": 6624,
+            "skip": 2064
+          },
+          "pause": {
+            "correct": 12966,
+            "wrong": 592,
+            "skip": 6922
+          },
+          "random": {
+            "correct": 16242,
+            "wrong": 624,
+            "skip": 3614
+          },
+          "target": {
+            "correct": 16554,
+            "wrong": 640,
+            "skip": 3286
+          }
+        }
+      },
+      "shared": {
+        "conflicts": 4714,
+        "probes": 1034,
+        "rows": {
+          "recent": {
+            "correct": 17580,
+            "wrong": 692,
+            "skip": 2208
+          },
+          "prior": {
+            "correct": 11792,
+            "wrong": 6624,
+            "skip": 2064
+          },
+          "pause": {
+            "correct": 12966,
+            "wrong": 592,
+            "skip": 6922
+          },
+          "random": {
+            "correct": 16242,
+            "wrong": 624,
+            "skip": 3614
+          },
+          "target": {
+            "correct": 16554,
+            "wrong": 640,
+            "skip": 3286
+          }
+        }
+      }
+    },
+    "another": {
+      "clean": {
+        "conflicts": 5000,
+        "probes": 960,
+        "rows": {
+          "recent": {
+            "correct": 18298,
+            "wrong": 486,
+            "skip": 1696
+          },
+          "prior": {
+            "correct": 16038,
+            "wrong": 3654,
+            "skip": 788
+          },
+          "pause": {
+            "correct": 13306,
+            "wrong": 478,
+            "skip": 6696
+          },
+          "random": {
+            "correct": 15130,
+            "wrong": 482,
+            "skip": 4868
+          },
+          "target": {
+            "correct": 17340,
+            "wrong": 482,
+            "skip": 2658
+          }
+        }
+      },
+      "shared": {
+        "conflicts": 5000,
+        "probes": 960,
+        "rows": {
+          "recent": {
+            "correct": 18298,
+            "wrong": 486,
+            "skip": 1696
+          },
+          "prior": {
+            "correct": 16038,
+            "wrong": 3654,
+            "skip": 788
+          },
+          "pause": {
+            "correct": 13306,
+            "wrong": 478,
+            "skip": 6696
+          },
+          "random": {
+            "correct": 15130,
+            "wrong": 482,
+            "skip": 4868
+          },
+          "target": {
+            "correct": 17340,
+            "wrong": 482,
+            "skip": 2658
+          }
+        }
+      }
+    },
+    "return": {
+      "clean": {
+        "conflicts": 8584,
+        "probes": 1516,
+        "rows": {
+          "recent": {
+            "correct": 15356,
+            "wrong": 1382,
+            "skip": 3742
+          },
+          "prior": {
+            "correct": 5162,
+            "wrong": 10928,
+            "skip": 4390
+          },
+          "pause": {
+            "correct": 7178,
+            "wrong": 976,
+            "skip": 12326
+          },
+          "random": {
+            "correct": 12342,
+            "wrong": 1114,
+            "skip": 7024
+          },
+          "target": {
+            "correct": 12548,
+            "wrong": 1200,
+            "skip": 6732
+          }
+        }
+      },
+      "shared": {
+        "conflicts": 8584,
+        "probes": 1516,
+        "rows": {
+          "recent": {
+            "correct": 15356,
+            "wrong": 1382,
+            "skip": 3742
+          },
+          "prior": {
+            "correct": 5162,
+            "wrong": 10928,
+            "skip": 4390
+          },
+          "pause": {
+            "correct": 7178,
+            "wrong": 976,
+            "skip": 12326
+          },
+          "random": {
+            "correct": 12342,
+            "wrong": 1114,
+            "skip": 7024
+          },
+          "target": {
+            "correct": 12548,
+            "wrong": 1200,
+            "skip": 6732
+          }
+        }
+      }
+    }
+  },
+  "sample": [
+    {
+      "channel": "clean",
+      "t": 0,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 1,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 2,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 3,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 4,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 5,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 6,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 7,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 8,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 9,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 10,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 11,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 12,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 13,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 14,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 15,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 16,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 17,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 18,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 19,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 20,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 21,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 22,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 23,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 24,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 25,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 26,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 27,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 28,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 29,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 30,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 31,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 32,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 33,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 34,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 35,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 36,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 37,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 38,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 39,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 40,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 41,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 42,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 43,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 44,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 45,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 46,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 47,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 48,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 49,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 50,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 51,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 52,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 53,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 54,
+      "x": 8,
+      "world": 0,
+      "bad": true,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 55,
+      "x": 14,
+      "world": 0,
+      "bad": true,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 56,
+      "x": 10,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 57,
+      "x": 8,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 58,
+      "x": 4,
+      "world": 0,
+      "bad": true,
+      "recent": 6,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [
+        [
+          "random",
+          10
+        ],
+        [
+          "target",
+          10
+        ]
+      ],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 59,
+      "x": 1,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 60,
+      "x": 2,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 61,
+      "x": 4,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 62,
+      "x": 12,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 63,
+      "x": 10,
+      "world": 0,
+      "bad": true,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 64,
+      "x": 15,
+      "world": 0,
+      "bad": true,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [
+        [
+          "random",
+          15
+        ],
+        [
+          "target",
+          15
+        ]
+      ],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 65,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 1,
+        "pause": null,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 66,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 67,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 68,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 69,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 70,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 71,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 72,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 73,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 74,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 75,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 76,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 77,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 78,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 79,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 80,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 81,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 82,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 83,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 84,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 85,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 86,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 87,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 88,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 89,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 90,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 91,
+      "x": 12,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 92,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 93,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 94,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 95,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 96,
+      "x": 12,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 97,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 98,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 99,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 100,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 101,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 102,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 103,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 104,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 105,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 106,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 107,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 108,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 109,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 110,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 111,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 112,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 113,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 114,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 115,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 116,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 117,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 118,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 119,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 120,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 121,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 122,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 123,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 124,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 125,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "clean",
+      "t": 126,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "clean",
+      "t": 127,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 0,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 1,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 2,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 3,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 4,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 5,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 6,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 7,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 8,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 9,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": null,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 10,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 11,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 12,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 13,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 14,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 15,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 16,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 17,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 18,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": null,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 19,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 20,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": null,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": null,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 21,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 22,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 23,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 24,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 25,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 26,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 27,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 28,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 29,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 30,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 31,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 32,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 33,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 34,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 35,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 36,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 37,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 38,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 39,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 40,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 41,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 42,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 43,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 44,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 45,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 46,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 47,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 48,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 49,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 50,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 51,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 52,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 53,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 54,
+      "x": 8,
+      "world": 0,
+      "bad": true,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 55,
+      "x": 14,
+      "world": 0,
+      "bad": true,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 56,
+      "x": 10,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 57,
+      "x": 8,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 58,
+      "x": 4,
+      "world": 0,
+      "bad": true,
+      "recent": 6,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [
+        [
+          "random",
+          10
+        ],
+        [
+          "target",
+          10
+        ]
+      ],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 59,
+      "x": 1,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 60,
+      "x": 2,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 61,
+      "x": 4,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 62,
+      "x": 12,
+      "world": 0,
+      "bad": true,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 63,
+      "x": 10,
+      "world": 0,
+      "bad": true,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 64,
+      "x": 15,
+      "world": 0,
+      "bad": true,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [
+        [
+          "random",
+          15
+        ],
+        [
+          "target",
+          15
+        ]
+      ],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 65,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 0,
+        "prior": 1,
+        "pause": null,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 66,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 67,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 1,
+      "prior": 0,
+      "conflict": true,
+      "pred": {
+        "recent": 1,
+        "prior": 0,
+        "pause": null,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 68,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 69,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 70,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 71,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 72,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 73,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 74,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 75,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 76,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 77,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 78,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 79,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 80,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 81,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 82,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 83,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 84,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 85,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 86,
+      "x": 13,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 87,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 88,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 89,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 90,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 91,
+      "x": 12,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 92,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 93,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 94,
+      "x": 6,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 95,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 96,
+      "x": 12,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 97,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 98,
+      "x": 0,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 99,
+      "x": 1,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 100,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 101,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 102,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 103,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 104,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 105,
+      "x": 9,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 106,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 107,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 108,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 109,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 110,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 111,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 112,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 113,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 114,
+      "x": 5,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 115,
+      "x": 10,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 116,
+      "x": 8,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 117,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 0,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 118,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 119,
+      "x": 2,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 120,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 121,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": null,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": null,
+        "prior": 1,
+        "pause": null,
+        "target": null,
+        "random": null
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 122,
+      "x": 7,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 123,
+      "x": 4,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 124,
+      "x": 11,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 125,
+      "x": 3,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    },
+    {
+      "channel": "shared",
+      "t": 126,
+      "x": 14,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 0,
+        "prior": 0,
+        "pause": 0,
+        "target": 0,
+        "random": 0
+      },
+      "probes": [],
+      "answer": 0
+    },
+    {
+      "channel": "shared",
+      "t": 127,
+      "x": 15,
+      "world": 0,
+      "bad": false,
+      "recent": 0,
+      "prior": 0,
+      "conflict": false,
+      "pred": {
+        "recent": 1,
+        "prior": 1,
+        "pause": 1,
+        "target": 1,
+        "random": 1
+      },
+      "probes": [],
+      "answer": 1
+    }
+  ]
+}
