@@ -22,3 +22,4 @@
 - [GC-S05F2：线索验证与保底](docs/reviews/GC-S05F2.md) · [原始实验](experiments/GC-S05F2/README.md)
 - [GC-S05G：共享方法与输出映射的分层复核](experiments/GC-S05G/README.md)
 - [GC-S05G2：独立输出映射与误共享](docs/reviews/GC-S05G2.md) · [原实验](experiments/GC-S05G2/README.md)
+- [GC-S05G3：验证、撤回与等额直接练习](experiments/GC-S05G3/README.md)
