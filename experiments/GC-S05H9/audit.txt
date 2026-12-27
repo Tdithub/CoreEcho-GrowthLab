@@ -1,0 +1,56 @@
+verified 1536
+1 flat greedy net4:16,16:32 48 64 late actions [(0, 16), (1, 16), (2, 16), (3, 16)] first practice ['-', 0, '-', '-'] last [0, 1, 2, 3]
+1 flat probe net4:16,16:32 48 64 late actions [(0, 42), (1, 6), (2, 8), (3, 8)] first practice [8, 1, 8, 8] last [0, 0, 0, 0]
+1 switch greedy net4:16,16:32 48 61 late actions [(-1, 45), (0, 1), (1, 16), (2, 1), (3, 1)] first practice ['-', 0, '-', '-'] last [-1, 1, -1, -1]
+1 switch probe net4:16,16:32 48 116 late actions [(-1, 15), (0, 4), (1, 33), (2, 6), (3, 6)] first practice [8, 1, 8, 8] last [1, 1, 1, 1]
+1 hidden greedy net4:16,16:32 48 112 late actions [(0, 16), (1, 16), (2, 16), (3, 16)] first practice ['-', 0, '-', '-'] last [0, 1, 2, 3]
+1 hidden probe net4:16,16:32 48 163 late actions [(0, 15), (1, 33), (2, 8), (3, 8)] first practice [8, 1, 8, 8] last [1, 1, 1, 1]
+3 flat greedy net4:16,16:32 -8 0 late actions [(-1, 64)] first practice ['-', '-', '-', '-'] last [-1, -1, -1, -1]
+3 flat probe net4:16,16:32 -15 -16 late actions [(-1, 48), (0, 4), (1, 4), (2, 4), (3, 4)] first practice [12, 4, 12, 12] last [-1, -1, -1, -1]
+3 switch greedy net4:16,16:32 -8 0 late actions [(-1, 64)] first practice ['-', '-', '-', '-'] last [-1, -1, -1, -1]
+3 switch probe net4:16,16:32 -15 8 late actions [(-1, 30), (0, 4), (1, 22), (2, 4), (3, 4)] first practice [12, 4, 12, 12] last [1, 1, 1, 1]
+3 hidden greedy net4:16,16:32 -8 0 late actions [(-1, 64)] first practice ['-', '-', '-', '-'] last [-1, -1, -1, -1]
+3 hidden probe net4:16,16:32 -15 32 late actions [(-1, 30), (0, 4), (1, 22), (2, 4), (3, 4)] first practice [12, 4, 12, 12] last [1, 1, 1, 1]
+1 flat 17 probe minus greedy by target [0, 0, 0, 0]
+1 flat 24 probe minus greedy by target [0, 0, 0, 0]
+1 flat 32 probe minus greedy by target [0, 0, 0, 0]
+1 flat 64 probe minus greedy by target [0, 0, 0, 0]
+1 switch 17 probe minus greedy by target [-5, -5, 5, 5]
+1 switch 24 probe minus greedy by target [35, -16, 44, 61]
+1 switch 32 probe minus greedy by target [91, 55, 105, 117]
+1 switch 64 probe minus greedy by target [315, 279, 329, 341]
+1 hidden 17 probe minus greedy by target [-3, -3, 3, 3]
+1 hidden 24 probe minus greedy by target [30, -6, 36, 48]
+1 hidden 32 probe minus greedy by target [78, 51, 87, 96]
+1 hidden 64 probe minus greedy by target [270, 243, 279, 288]
+3 flat 17 probe minus greedy by target [-11, -11, -11, -11]
+3 flat 24 probe minus greedy by target [-15, -15, -15, -15]
+3 flat 32 probe minus greedy by target [-23, -23, -23, -23]
+3 flat 64 probe minus greedy by target [-55, -55, -55, -55]
+3 switch 17 probe minus greedy by target [-19, -19, -9, -9]
+3 switch 24 probe minus greedy by target [-31, -20, 14, 25]
+3 switch 32 probe minus greedy by target [13, 1, 37, 49]
+3 switch 64 probe minus greedy by target [109, 97, 133, 145]
+3 hidden 17 probe minus greedy by target [-11, -11, -5, -5]
+3 hidden 24 probe minus greedy by target [-15, -6, 24, 33]
+3 hidden 32 probe minus greedy by target [37, 25, 61, 73]
+3 hidden 64 probe minus greedy by target [197, 185, 221, 233]
+greedy flat cheap final by tie order Counter({0: 24, 1: 24, 2: 24, 3: 24})
+greedy 0 flat 01230000000000000000000000000000
+greedy 0 hidden 01230000000000000000000000000000
+greedy 1 flat 01231111111111111111111111111111
+greedy 1 hidden 01231111111111111111111111111111
+greedy 2 flat 01232222222222222222222222222222
+greedy 2 hidden 01232222222222222222222222222222
+greedy 3 flat 01233333333333333333333333333333
+greedy 3 hidden 01233333333333333333333333333333
+probe flat cheap final by tie order Counter({0: 26, 1: 26, 2: 26, 3: 18})
+probe 0 flat 01230000000010002000300010002000
+probe 0 hidden 01230000000010002000300011112111
+probe 1 flat 01231111011121113111000020003000
+probe 1 hidden 01231111011121113111011121113111
+probe 2 flat 01232222022212223222000010003000
+probe 2 hidden 01232222022212223222000011113111
+probe 3 flat 01233333033313332333000010002000
+probe 3 hidden 01233333033313332333000011112111
+guardHits=0 homeEntries=0
