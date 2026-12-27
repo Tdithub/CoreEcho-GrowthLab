@@ -1,0 +1,20 @@
+1 always {'cases': 512, 'ask': 512, 'cost': 512, 'unknown': 128, 'right': 192, 'wrong': 192}
+1 check {'cases': 512, 'ask': 448, 'cost': 448, 'unknown': 128, 'right': 192, 'wrong': 192}
+1 explore {'cases': 512, 'ask': 480, 'cost': 480, 'unknown': 128, 'right': 192, 'wrong': 192}
+1 gap {'cases': 512, 'ask': 256, 'cost': 256, 'unknown': 128, 'right': 192, 'wrong': 192}
+1 seek {'cases': 512, 'ask': 448, 'cost': 448, 'unknown': 128, 'right': 192, 'wrong': 192}
+3 always {'cases': 512, 'ask': 512, 'cost': 640, 'unknown': 64, 'right': 288, 'wrong': 160, 'blindLoss': 4, 'blindFix': 8}
+3 check {'cases': 512, 'ask': 448, 'cost': 976, 'right': 312, 'practice': 208, 'resolved': 64, 'repair': 54, 'wrong': 200, 'damage': 54, 'blindLoss': 0, 'blindFix': 0}
+3 explore {'cases': 512, 'ask': 480, 'cost': 1032, 'right': 316, 'practice': 216, 'resolved': 64, 'repair': 57, 'wrong': 196, 'damage': 57, 'blindLoss': 1, 'blindFix': 5}
+3 gap {'cases': 512, 'ask': 256, 'cost': 320, 'unknown': 64, 'right': 256, 'wrong': 192, 'blindLoss': 0, 'blindFix': 0}
+3 seek {'cases': 512, 'ask': 448, 'cost': 560, 'unknown': 64, 'right': 280, 'wrong': 168, 'blindLoss': 0, 'blindFix': 0}
+quality 80 shared False accuracy/cost [('check', 0.987805, 0.0), ('explore', 0.993732, 1.414634), ('always', 0.8, 1.0)]
+quality 80 shared True accuracy/cost [('check', 0.987805, 0.0), ('explore', 0.987805, 1.414634), ('always', 0.8, 1.0)]
+quality 99 shared False accuracy/cost [('check', 0.987805, 0.0), ('explore', 0.997485, 1.043902), ('always', 0.99, 1.0)]
+quality 99 shared True accuracy/cost [('check', 0.987805, 0.0), ('explore', 0.987805, 1.043902), ('always', 0.99, 1.0)]
+independent article right per1000 {'trigger': 100, 'change': 19, 'unconditionalChange': 28}
+independent article wrong per1000 {'trigger': 900, 'change': 891, 'unconditionalChange': 972}
+shared article right per1000 {'trigger': 100, 'change': 100, 'unconditionalChange': 100}
+shared article wrong per1000 {'trigger': 900, 'change': 900, 'unconditionalChange': 900}
+5120 decisions verified
+guardHits=0 homeEntries=0
