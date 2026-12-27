@@ -1,0 +1,22 @@
+world policy unchangedErrors errors first32 outsideErrors misses searches switches firstLeadMatchesSignal allLeadsMatchingSignal endMatchesTruth
+stable fast 0 3565 453 3565 10605 10605 2963 170 6757 173
+stable care 0 154 0 154 8046 8046 36 170 5129 255
+stable single 0 10 0 10 7942 7942 2 256 7881 256
+stable wait 0 143 0 143 8041 1011 24 150 496 255
+local fast 32840 3289 2521 246 10353 10353 1557 0 7295 239
+local care 32840 3796 3152 80 10736 10736 477 0 7482 256
+local single 32840 3029 2956 52 10159 10159 272 0 8012 256
+local wait 32840 4078 3264 82 10926 2148 430 0 1217 256
+false fast 0 30043 2014 30043 10353 10353 1557 0 7295 0
+false care 0 29204 1071 29204 10736 10736 477 0 7482 0
+false single 0 29915 1217 29915 10159 10159 272 0 8012 0
+false wait 0 28926 941 28926 10926 2148 430 0 1217 0
+pair fast 16431 3202 1746 1247 10276 10276 1904 3 6231 217
+pair care 16431 2677 1853 327 9857 9857 348 3 6357 256
+pair single 16431 16603 2039 8724 20373 20373 894 0 0 0
+pair wait 16431 2976 1921 252 10104 1798 324 37 1019 256
+stable care firstZero firstChange better tied worse vs wait 170 0 1 30 1
+local care firstZero firstChange better tied worse vs wait 147 0 28 0 4
+false care firstZero firstChange better tied worse vs wait 147 0 5 0 27
+pair care firstZero firstChange better tied worse vs wait 153 0 26 1 5
+traces 3072 predictions 786432 extraWait 262144 guardHits 0 homeEntries 0
