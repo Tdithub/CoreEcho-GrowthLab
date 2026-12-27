@@ -1,0 +1,16 @@
+new forget {'hit': 0, 'miss': 28, 'waste': 0, 'cross': 0, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 0}
+new lex {'hit': 8, 'miss': 20, 'waste': 120, 'cross': 0, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 64}
+new link {'hit': 12, 'miss': 16, 'waste': 148, 'cross': 4, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 80}
+new now {'hit': 12, 'miss': 16, 'waste': 4, 'cross': 4, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 0}
+new queue {'hit': 21, 'miss': 7, 'waste': 7, 'cross': 7, 'late': 9, 'gainSkill': 6, 'lostIntent': 0, 'actedWithoutIntent': 0}
+new reuse {'hit': 21, 'miss': 7, 'waste': 15, 'cross': 7, 'late': 9, 'gainSkill': 6, 'lostIntent': 0, 'actedWithoutIntent': 0}
+new strict {'hit': 14, 'miss': 14, 'waste': 0, 'cross': 0, 'late': 6, 'gainSkill': 4, 'lostIntent': 0, 'actedWithoutIntent': 0}
+skill-reuse forget {'hit': 0, 'miss': 36, 'waste': 0, 'cross': 0, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 0}
+skill-reuse lex {'hit': 8, 'miss': 28, 'waste': 120, 'cross': 0, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 64}
+skill-reuse link {'hit': 12, 'miss': 24, 'waste': 148, 'cross': 4, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 80}
+skill-reuse now {'hit': 12, 'miss': 24, 'waste': 4, 'cross': 4, 'late': 0, 'gainSkill': 0, 'lostIntent': 0, 'actedWithoutIntent': 0}
+skill-reuse queue {'hit': 21, 'miss': 15, 'waste': 7, 'cross': 7, 'late': 9, 'gainSkill': 6, 'lostIntent': 0, 'actedWithoutIntent': 0}
+skill-reuse reuse {'hit': 27, 'miss': 9, 'waste': 9, 'cross': 9, 'late': 15, 'gainSkill': 12, 'lostIntent': 0, 'actedWithoutIntent': 0}
+skill-reuse strict {'hit': 14, 'miss': 22, 'waste': 0, 'cross': 0, 'late': 6, 'gainSkill': 4, 'lostIntent': 0, 'actedWithoutIntent': 0}
+1024 verified
+guardHits=0 homeEntries=0
