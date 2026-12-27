@@ -1,0 +1,53 @@
+fixed [14, 67, 0, 98]
+dynamic [26, 80, 0, 111]
+warm [26, 61, 19, 155]
+restore [25, 61, 19, 155]
+{
+  "0": {
+    "full": 2500,
+    "cold": 6100,
+    "hit": 0,
+    "residentStage": 10000,
+    "reverseCold": 6100,
+    "reverseBetter": 0,
+    "reverseWorse": 0
+  },
+  "1": {
+    "full": 2500,
+    "cold": 5528,
+    "hit": 572,
+    "residentStage": 11720,
+    "reverseCold": 5814,
+    "reverseBetter": 0,
+    "reverseWorse": 265
+  },
+  "2": {
+    "full": 2500,
+    "cold": 5252,
+    "hit": 848,
+    "residentStage": 13252,
+    "reverseCold": 5472,
+    "reverseBetter": 0,
+    "reverseWorse": 198
+  },
+  "3": {
+    "full": 2500,
+    "cold": 5092,
+    "hit": 1008,
+    "residentStage": 14436,
+    "reverseCold": 5160,
+    "reverseBetter": 0,
+    "reverseWorse": 68
+  },
+  "4": {
+    "full": 2500,
+    "cold": 5018,
+    "hit": 1082,
+    "residentStage": 15112,
+    "reverseCold": 5030,
+    "reverseBetter": 0,
+    "reverseWorse": 12
+  }
+}
+PDPF [[4, 12, 0, 16], [4, 11, 1, 19], [4, 10, 2, 22], [4, 9, 3, 25], [4, 9, 3, 26]]
+112 decisions verified; guardHits=0 homeEntries=0

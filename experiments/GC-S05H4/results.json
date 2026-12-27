@@ -1,0 +1,2356 @@
+{
+  "skills": [
+    "构图",
+    "透视",
+    "光影",
+    "造型",
+    "人体",
+    "服装",
+    "动物",
+    "毛发",
+    "鹿角",
+    "笔墨",
+    "留白",
+    "树木"
+  ],
+  "needs": {
+    "P": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "D": [
+      1,
+      6,
+      7,
+      8
+    ],
+    "W": [
+      0,
+      4,
+      9,
+      10
+    ],
+    "F": [
+      0,
+      1,
+      2,
+      11
+    ],
+    "R": [
+      0,
+      1,
+      4,
+      9
+    ]
+  },
+  "tracks": {
+    "insert": "PDPF",
+    "style": "PWRF",
+    "rapid": "PDPDPDPF",
+    "missing": "PDPF",
+    "stale": "PDRF",
+    "noise": "PPPF"
+  },
+  "absent": {
+    "missing": [
+      8
+    ]
+  },
+  "rows": [
+    {
+      "scene": "insert",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "fixed",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "insert",
+      "method": "fixed",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "fixed",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "insert",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "warm",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "warm",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "warm",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "restore",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "restore",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "insert",
+      "method": "restore",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "fixed",
+      "step": 2,
+      "truth": "W",
+      "cue": "W",
+      "active": [
+        0,
+        4,
+        9
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        10
+      ]
+    },
+    {
+      "scene": "style",
+      "method": "fixed",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "fixed",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "style",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "W",
+      "cue": "W",
+      "active": [
+        0,
+        4,
+        9,
+        10
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "warm",
+      "step": 2,
+      "truth": "W",
+      "cue": "W",
+      "active": [
+        0,
+        4,
+        9,
+        10
+      ],
+      "standby": [
+        1,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "warm",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [
+        10,
+        5
+      ],
+      "cold": 0,
+      "hits": 1,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "warm",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        9
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "restore",
+      "step": 2,
+      "truth": "W",
+      "cue": "W",
+      "active": [
+        0,
+        4,
+        9,
+        10
+      ],
+      "standby": [
+        1,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "restore",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [
+        10,
+        5
+      ],
+      "cold": 0,
+      "hits": 1,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "style",
+      "method": "restore",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        9
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 4,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 5,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 6,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 7,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "fixed",
+      "step": 8,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 5,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 6,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 7,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "dynamic",
+      "step": 8,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 4,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 5,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 6,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 7,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "warm",
+      "step": 8,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 4,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 5,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 6,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 7,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "rapid",
+      "method": "restore",
+      "step": 8,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "fixed",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "missing",
+      "method": "fixed",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "fixed",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "missing",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "missing",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "warm",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "missing",
+      "method": "warm",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "warm",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "restore",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "missing",
+      "method": "restore",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "missing",
+      "method": "restore",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "fixed",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        8
+      ]
+    },
+    {
+      "scene": "stale",
+      "method": "fixed",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "fixed",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "stale",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "warm",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "warm",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "warm",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        9
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "restore",
+      "step": 2,
+      "truth": "D",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "stale",
+      "method": "restore",
+      "step": 3,
+      "truth": "R",
+      "cue": "R",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": false,
+      "missing": [
+        9
+      ]
+    },
+    {
+      "scene": "stale",
+      "method": "restore",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "fixed",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "fixed",
+      "step": 2,
+      "truth": "P",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "scene": "noise",
+      "method": "fixed",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "fixed",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        11
+      ],
+      "standby": [],
+      "cold": 1,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        2
+      ]
+    },
+    {
+      "scene": "noise",
+      "method": "dynamic",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "dynamic",
+      "step": 2,
+      "truth": "P",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "scene": "noise",
+      "method": "dynamic",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "dynamic",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "warm",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "warm",
+      "step": 2,
+      "truth": "P",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "scene": "noise",
+      "method": "warm",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "warm",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "restore",
+      "step": 1,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [],
+      "cold": 4,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "restore",
+      "step": 2,
+      "truth": "P",
+      "cue": "D",
+      "active": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "standby": [
+        0,
+        4
+      ],
+      "cold": 3,
+      "hits": 0,
+      "restored": false,
+      "complete": false,
+      "missing": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "scene": "noise",
+      "method": "restore",
+      "step": 3,
+      "truth": "P",
+      "cue": "P",
+      "active": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "standby": [
+        6,
+        7
+      ],
+      "cold": 1,
+      "hits": 2,
+      "restored": true,
+      "complete": true,
+      "missing": []
+    },
+    {
+      "scene": "noise",
+      "method": "restore",
+      "step": 4,
+      "truth": "F",
+      "cue": "F",
+      "active": [
+        0,
+        1,
+        2,
+        11
+      ],
+      "standby": [
+        4,
+        5
+      ],
+      "cold": 2,
+      "hits": 0,
+      "restored": false,
+      "complete": true,
+      "missing": []
+    }
+  ]
+}
