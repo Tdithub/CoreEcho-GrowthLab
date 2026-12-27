@@ -1,0 +1,182 @@
+{
+  "original/fixed": {
+    "n": 1280,
+    "base": 1920,
+    "spec": 896,
+    "complete": 448,
+    "loads": 1280,
+    "scored": 10240,
+    "rollback": 0,
+    "scenes": {
+      "stable": 64,
+      "corrected": 0,
+      "switch": 64,
+      "noise": 64,
+      "sufficient": 256
+    }
+  },
+  "late/fixed": {
+    "n": 256,
+    "base": 512,
+    "spec": 0,
+    "complete": 64,
+    "loads": 256,
+    "scored": 2048,
+    "rollback": 0,
+    "scenes": {
+      "stable": 64
+    }
+  },
+  "original/pool": {
+    "n": 1280,
+    "base": 1856,
+    "spec": 1280,
+    "complete": 640,
+    "loads": 2368,
+    "scored": 16000,
+    "rollback": 0,
+    "scenes": {
+      "stable": 128,
+      "corrected": 0,
+      "switch": 128,
+      "noise": 128,
+      "sufficient": 256
+    }
+  },
+  "late/pool": {
+    "n": 256,
+    "base": 512,
+    "spec": 0,
+    "complete": 64,
+    "loads": 288,
+    "scored": 3200,
+    "rollback": 0,
+    "scenes": {
+      "stable": 64
+    }
+  },
+  "original/full": {
+    "n": 1280,
+    "base": 2368,
+    "spec": 2368,
+    "complete": 1152,
+    "loads": 2688,
+    "scored": 40960,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256,
+      "corrected": 192,
+      "switch": 256,
+      "noise": 192,
+      "sufficient": 256
+    }
+  },
+  "late/full": {
+    "n": 256,
+    "base": 512,
+    "spec": 384,
+    "complete": 256,
+    "loads": 512,
+    "scored": 8192,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256
+    }
+  },
+  "original/retain": {
+    "n": 1280,
+    "base": 2368,
+    "spec": 2336,
+    "complete": 1152,
+    "loads": 2656,
+    "scored": 34304,
+    "rollback": 64,
+    "scenes": {
+      "stable": 256,
+      "corrected": 192,
+      "switch": 224,
+      "noise": 224,
+      "sufficient": 256
+    }
+  },
+  "late/retain": {
+    "n": 256,
+    "base": 512,
+    "spec": 384,
+    "complete": 256,
+    "loads": 512,
+    "scored": 6656,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256
+    }
+  },
+  "original/keep": {
+    "n": 1280,
+    "base": 2368,
+    "spec": 2368,
+    "complete": 1152,
+    "loads": 2688,
+    "scored": 34560,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256,
+      "corrected": 192,
+      "switch": 256,
+      "noise": 192,
+      "sufficient": 256
+    }
+  },
+  "late/keep": {
+    "n": 256,
+    "base": 512,
+    "spec": 384,
+    "complete": 256,
+    "loads": 512,
+    "scored": 6656,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256
+    }
+  },
+  "original/fullHold": {
+    "n": 1280,
+    "base": 2368,
+    "spec": 2336,
+    "complete": 1152,
+    "loads": 2656,
+    "scored": 40960,
+    "rollback": 64,
+    "scenes": {
+      "stable": 256,
+      "corrected": 192,
+      "switch": 224,
+      "noise": 224,
+      "sufficient": 256
+    }
+  },
+  "late/fullHold": {
+    "n": 256,
+    "base": 512,
+    "spec": 384,
+    "complete": 256,
+    "loads": 512,
+    "scored": 8192,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256
+    }
+  },
+  "late/defer": {
+    "n": 256,
+    "base": 512,
+    "spec": 384,
+    "complete": 256,
+    "loads": 384,
+    "scored": 6656,
+    "rollback": 0,
+    "scenes": {
+      "stable": 256
+    }
+  }
+}
