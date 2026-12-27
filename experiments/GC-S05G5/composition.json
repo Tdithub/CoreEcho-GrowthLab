@@ -1,0 +1,16 @@
+{
+  "regular": {
+    "size": 256,
+    "candidates": 13627,
+    "comparisons": 22304,
+    "primitiveCalls": 89216
+  },
+  "compact": {
+    "size": 160,
+    "candidates": 9419,
+    "comparisons": 17474,
+    "primitiveCalls": 69896
+  },
+  "changedIntermediate": 56,
+  "newBehaviors": 118
+}

@@ -1,0 +1,109 @@
+{
+  "rows": {
+    "0": {
+      "cases": 40,
+      "endChanged": 0,
+      "finalUniquePositionSet": 36,
+      "finalUniqueChain": 36,
+      "firstUniquePositionSet": 38,
+      "firstUniqueChain": 38,
+      "secondUniquePositionSet": 38,
+      "secondUniqueChain": 38,
+      "bothUniquePositionSet": 40,
+      "bothUniqueChain": 40,
+      "uniqueKnowingCount": 40,
+      "naiveWrongSet": 0,
+      "localRestored": 40,
+      "visibleFirst1": 0,
+      "visibleFirst4": 0,
+      "visibleFirst16": 0,
+      "visibleFirst64": 0
+    },
+    "1": {
+      "cases": 360,
+      "endChanged": 360,
+      "finalUniquePositionSet": 258,
+      "finalUniqueChain": 258,
+      "firstUniquePositionSet": 310,
+      "firstUniqueChain": 310,
+      "secondUniquePositionSet": 308,
+      "secondUniqueChain": 308,
+      "bothUniquePositionSet": 360,
+      "bothUniqueChain": 360,
+      "uniqueKnowingCount": 344,
+      "naiveWrongSet": 240,
+      "localRestored": 360,
+      "visibleFirst1": 320,
+      "visibleFirst4": 360,
+      "visibleFirst16": 360,
+      "visibleFirst64": 360
+    },
+    "2": {
+      "cases": 1080,
+      "endChanged": 1076,
+      "finalUniquePositionSet": 803,
+      "finalUniqueChain": 696,
+      "firstUniquePositionSet": 1020,
+      "firstUniqueChain": 960,
+      "secondUniquePositionSet": 1018,
+      "secondUniqueChain": 962,
+      "bothUniquePositionSet": 1080,
+      "bothUniqueChain": 1080,
+      "uniqueKnowingCount": 759,
+      "naiveWrongSet": 722,
+      "localRestored": 1080,
+      "visibleFirst1": 975,
+      "visibleFirst4": 1074,
+      "visibleFirst16": 1076,
+      "visibleFirst64": 1076
+    }
+  },
+  "examples": {
+    "many": {
+      "plan": [
+        0,
+        0,
+        0
+      ],
+      "mutated": [
+        0,
+        1,
+        1
+      ],
+      "alternatives": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ]
+    },
+    "cancel": {
+      "plan": [
+        0,
+        1,
+        3
+      ],
+      "mutated": [
+        0,
+        3,
+        1
+      ]
+    }
+  }
+}
