@@ -1,0 +1,37 @@
+world selector errors last64 switches fixed harmed
+stable hold 494 85 0 0 0
+stable all 343 45 39 171 20
+stable recent 367 69 71 163 36
+stable margin 399 49 22 102 7
+stable wrong 532 102 29 30 68
+triple hold 6008 1687 0 0 0
+triple all 5439 1360 361 1044 475
+triple recent 5383 1296 533 1064 439
+triple margin 5672 1440 175 637 301
+triple wrong 6456 2047 323 284 732
+narrow hold 10570 3172 0 0 0
+narrow all 9900 2666 810 1846 1176
+narrow recent 9740 2514 1186 1911 1081
+narrow margin 10177 2860 313 941 548
+narrow wrong 11198 3770 691 651 1279
+broaden hold 10087 2268 0 0 0
+broaden all 8055 818 481 2606 574
+broaden recent 8035 802 629 2614 562
+broaden margin 8416 961 236 1954 283
+broaden wrong 12447 4284 428 409 2769
+total hold 27159 7212 0 0 0
+total all 23737 4889 1691 5667 2245
+total recent 23525 4681 2419 5752 2118
+total margin 24664 5310 746 3634 1139
+total wrong 30633 10203 1471 1374 4848
+start recall fresh mix edit hold 9053 6276 5893 5937
+start recall fresh mix edit all 6069 5928 5869 5871
+start recall fresh mix edit recent 6016 5875 5816 5818
+start recall fresh mix edit margin 6669 6107 5935 5953
+start recall fresh mix edit wrong 8894 8648 6522 6569
+all vs wrong better tied worse 32 0 0
+all vs hold better tied worse 30 0 2
+recent vs all better tied worse 18 4 10
+margin vs all better tied worse 3 0 29
+recent vs mix4 better tied worse 15 1 16
+traces 16384 predictions 2097152 guardHits 0 homeEntries 0
