@@ -1,0 +1,14 @@
+case 2 1 0 1 pre 0 final 4 late 1 changes [(96, [4, 'P', 1, 0, 0]), (98, [1, 'R', -1, -1, 4])]
+all {'I': 6810, 'O': 6486, 'P': 13194, 'R': 4230, 'all8_0': 34876, 'all8_1': 36864, 'all8_2': 36864, 'all8_3': 47808, 'all8_4': 49152, 'before_R': 96, 'before_R_ok': 96, 'both': 192, 'first0': 140, 'first1': 192, 'first2': 192, 'first3': 120, 'first4': 192, 'help': 0, 'hurt': 0, 'late_lock': 96, 'n0': 192, 'n1': 192, 'n2': 192, 'n3': 192, 'n4': 192, 'noA': 384, 'ok': 13010, 'post_inv_room': 0, 'post_lock': 192, 'pre_lock': 96, 'pre_room': 96, 'probe0': 22588, 'probe1': 24576, 'probe2': 24576, 'probe3': 23232, 'probe4': 24576, 'restore': 768, 'restore_late': 384, 'return': 384, 'room_to_lock': 96}
+recent {'I': 6818, 'O': 6482, 'P': 13176, 'R': 4244, 'all8_0': 34876, 'all8_1': 36784, 'all8_2': 36840, 'all8_3': 45896, 'all8_4': 37248, 'before_R': 92, 'before_R_ok': 92, 'both': 96, 'first0': 140, 'first1': 192, 'first2': 192, 'first3': 120, 'first4': 192, 'help': 0, 'hurt': 0, 'late_lock': 96, 'n0': 192, 'n1': 192, 'n2': 192, 'n3': 192, 'n4': 192, 'noA': 380, 'ok': 12992, 'post_inv_room': 96, 'post_lock': 96, 'pre_lock': 96, 'pre_room': 96, 'probe0': 22588, 'probe1': 24496, 'probe2': 24552, 'probe3': 23196, 'probe4': 24576, 'restore': 384, 'restore_late': 384, 'return': 380, 'room_to_lock': 0}
+plain {'I': 8070, 'O': 5256, 'P': 10734, 'R': 6660, 'all8_0': 24576, 'all8_1': 24576, 'all8_2': 24576, 'all8_3': 24576, 'all8_4': 24576, 'before_R': 90, 'before_R_ok': 6, 'both': 0, 'first0': 144, 'first1': 0, 'first2': 48, 'first3': 144, 'first4': 84, 'help': 48, 'hurt': 0, 'late_lock': 0, 'n0': 192, 'n1': 192, 'n2': 192, 'n3': 192, 'n4': 192, 'noA': 0, 'ok': 7182, 'post_inv_room': 0, 'post_lock': 0, 'pre_lock': 0, 'pre_room': 0, 'probe0': 12288, 'probe1': 12288, 'probe2': 12288, 'probe3': 12288, 'probe4': 12288, 'restore': 384, 'restore_late': 384, 'return': 48, 'room_to_lock': 0}
+all vs recent return win tie loss 4 188 0
+all vs recent probe3 win tie loss 6 186 0
+all vs recent probe4 win tie loss 0 192 0
+all vs recent all8_4 win tie loss 96 96 0
+all vs plain return win tie loss 168 24 0
+all vs plain probe3 win tie loss 192 0 0
+all vs plain probe4 win tie loss 192 0 0
+all vs plain all8_4 win tie loss 192 0 0
+verified 576 traces 92160 steps
+guardHits 0 homeEntries 0
