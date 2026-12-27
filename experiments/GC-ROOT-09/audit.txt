@@ -1,0 +1,23 @@
+initial exact 256 /256; once vs stable predictions differing 0 229 221 156
+isolated first8 traces errors refits keep 80 0 0
+isolated first8 traces errors refits always 80 10 640
+isolated first8 traces errors refits error 80 5 85
+isolated first8 traces errors refits cluster 80 0 0
+world policy errors first32 last224 mismatches refits functionChanges refitAt257 reachedNewBy32 reachedNewBy256
+stable keep 0 0 0 7936 0 0 0 0 0
+stable always 1521 216 1305 9059 65536 2204 256 0 1
+stable error 1210 169 1041 8814 8814 1361 32 0 1
+stable cluster 762 59 703 8460 1161 373 0 0 1
+once keep 0 0 0 8160 0 0 0 0 0
+once always 1720 411 1309 9414 65536 2414 256 0 1
+once error 1395 341 1054 9151 9151 1506 256 0 1
+once cluster 890 171 719 8778 1214 425 0 0 1
+change keep 32840 4107 28733 32726 0 0 0 0 0
+change always 3845 2403 1442 10741 65536 3903 256 224 256
+change error 3679 2456 1223 10611 10611 2741 129 209 256
+change cluster 3858 2727 1131 10718 2061 1183 0 143 256
+blind keep 32840 4107 28733 7936 0 0 0 0 0
+blind always 32843 4101 28742 9059 65536 2204 256 0 1
+blind error 32830 4100 28730 8814 8814 1361 32 0 1
+blind cluster 32796 4096 28700 8460 1161 373 0 0 1
+traces 4096 predictions 1048576 guardHits 0 homeEntries 0
