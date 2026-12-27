@@ -1,0 +1,68 @@
+{
+  "directed/reliable": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 95,
+    "absent_falseAccept": 12,
+    "correct": 206,
+    "lostCorrect": 0,
+    "fixedWrong": 3,
+    "wrong": 19,
+    "absent_abstain": 52
+  },
+  "directed/wrong": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 128,
+    "absent_falseAccept": 24,
+    "correct": 145,
+    "lostCorrect": 115,
+    "fixedWrong": 0,
+    "wrong": 47,
+    "absent_abstain": 40
+  },
+  "directed/unavailable": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 156,
+    "absent_falseAccept": 12,
+    "correct": 145,
+    "lostCorrect": 0,
+    "fixedWrong": 0,
+    "wrong": 19,
+    "absent_abstain": 52
+  },
+  "random/reliable": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 113,
+    "absent_falseAccept": 12,
+    "correct": 188,
+    "lostCorrect": 0,
+    "fixedWrong": 2,
+    "wrong": 19,
+    "absent_abstain": 52
+  },
+  "random/wrong": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 119,
+    "wrong": 51,
+    "absent_falseAccept": 24,
+    "correct": 150,
+    "lostCorrect": 118,
+    "fixedWrong": 0,
+    "absent_abstain": 40
+  },
+  "random/unavailable": {
+    "calls": 208,
+    "scored": 377990,
+    "abstain": 156,
+    "absent_falseAccept": 12,
+    "correct": 145,
+    "lostCorrect": 0,
+    "fixedWrong": 0,
+    "wrong": 19,
+    "absent_abstain": 52
+  }
+}
