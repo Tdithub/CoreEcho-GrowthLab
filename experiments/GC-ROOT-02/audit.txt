@@ -1,0 +1,22 @@
+example source/result 0 1 world 0 0 1 start 40 alternative 0 path [[3, 'P', 0, 0, 0], [3, 'I', -1, -1, 0], [7, 'R', -1, -1, 2], [3, 'P', 1, 1, 2]]
+example source/result 1 1 world 0 0 5 start 1 alternative -1 path [[2, 'P', 0, 1, -1], [0, 'I', -1, -1, -1], [6, 'R', -1, -1, 0], [7, 'P', 1, 1, 0]]
+example source/result 0 0 world 0 0 23 start 75 alternative 2 path [[6, 'P', 1, 0, 2], [4, 'I', -1, -1, 2], [0, 'R', -1, -1, 1], [0, 'P', 1, 0, 1]]
+example source/result 1 0 world 1 0 30 start 62 alternative 3 path [[3, 'P', 1, 1, 4], [1, 'R', -1, -1, 3], [5, 'I', -1, -1, 3], [7, 'R', -1, -1, 4], [2, 'O', -1, -1, 4], [3, 'I', -1, -1, 4], [5, 'O', -1, -1, 4], [4, 'P', 0, 0, 4]]
+live {'I': 4314, 'O': 3625, 'P': 7365, 'R': 3128, 'available': 7986, 'batch': 1070, 'both': 20, 'changed_action': 155, 'defer': 1204, 'discard_O': 2117, 'discard_P': 4415, 'early': 129, 'end0': 191, 'end1': 190, 'end2': 188, 'flip_label': 3822, 'has_batch': 192, 'has_changed_action': 106, 'has_defer': 192, 'has_discard_O': 192, 'has_early': 105, 'has_late_change': 192, 'has_revision': 192, 'helped': 132, 'late_change': 356, 'ok': 6353, 'probe': 123192, 'real_conflict': 510, 'remove_slot': 2870, 'revision': 743, 'source_success': 7, 'vs_plain': 5350}
+flat {'I': 3846, 'O': 7254, 'P': 4974, 'R': 2358, 'batch': 1386, 'both': 4, 'changed_action': 78, 'defer': 1410, 'discard_O': 4944, 'discard_P': 3294, 'early': 408, 'end0': 174, 'end1': 162, 'end2': 174, 'has_batch': 192, 'has_changed_action': 67, 'has_defer': 192, 'has_discard_O': 192, 'has_early': 174, 'has_late_change': 184, 'has_revision': 192, 'helped': 62, 'late_change': 365, 'ok': 3559, 'probe': 105280, 'revision': 572, 'source_success': 12, 'vs_plain': 0}
+blind {'I': 2285, 'O': 4829, 'P': 9311, 'R': 2007, 'batch': 253, 'both': 0, 'defer': 657, 'discard_O': 2458, 'early': 220, 'end0': 185, 'end1': 152, 'end2': 140, 'has_batch': 143, 'has_changed_action': 0, 'has_defer': 191, 'has_discard_O': 192, 'has_early': 105, 'has_late_change': 177, 'has_revision': 190, 'late_change': 377, 'ok': 6792, 'probe': 105408, 'revision': 631, 'vs_plain': 5020}
+live vs flat win tie loss 186 1 5
+live vs blind win tie loss 181 4 7
+first divergence (previous success, blind choice) {(1, 'P'): 59, (0, 'O'): 46, (0, 'P'): 46, (1, 'O'): 37, (1, 'R'): 2, (0, 'R'): 2}
+shift False capacity 1 probe 97560 revisions 2245 writes 4787
+shift False capacity 3 probe 134848 revisions 795 writes 4174
+shift False capacity 6 probe 141072 revisions 215 writes 4047
+shift False capacity 12 probe 141772 revisions 147 writes 4026
+shift False capacity 96 probe 141772 revisions 147 writes 4026
+shift True capacity 1 probe 95952 revisions 2323 writes 4804
+shift True capacity 3 probe 125360 revisions 1170 writes 4356
+shift True capacity 6 probe 123192 revisions 743 writes 4314
+shift True capacity 12 probe 110644 revisions 673 writes 4511
+shift True capacity 96 probe 106536 revisions 649 writes 4577
+verified 576 traces 55296 steps
+guardHits 0 homeEntries 0
