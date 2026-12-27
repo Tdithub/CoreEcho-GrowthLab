@@ -1,0 +1,63 @@
+world selector errors last64 switches unused firstMiss triedAgain overdueTrials
+stable hold 494 85 0 3072 128 128 0
+stable greedy 436 74 246 2826 160 0 0
+stable once 364 60 4388 0 480 0 0
+stable retry 398 75 12189 0 480 480 5674
+stable cycle 445 71 15988 0 480 480 0
+triple hold 6008 1687 0 3072 216 216 0
+triple greedy 6279 1903 364 2708 300 0 0
+triple once 5959 1685 4422 0 700 0 0
+triple retry 5805 1504 13456 0 700 700 6354
+triple cycle 5727 1489 20125 0 700 700 0
+narrow hold 10570 3172 0 3072 244 244 0
+narrow greedy 10738 3327 476 2596 372 0 0
+narrow once 10510 3107 4694 0 896 0 0
+narrow retry 10253 2899 14731 0 896 896 6949
+narrow cycle 10221 2954 23746 0 896 896 0
+broaden hold 10087 2268 0 3072 304 304 0
+broaden greedy 11057 2865 573 2499 440 0 0
+broaden once 9867 2159 4445 0 1068 0 0
+broaden retry 8965 1386 14120 0 1068 1068 6854
+broaden cycle 9139 1641 22722 0 1068 1068 0
+total hold 27159 7212 0 12288 892 892 0
+total greedy 28510 8169 1659 10629 1272 0 0
+total once 26700 7011 17949 0 3144 0 0
+total retry 25421 5864 54496 0 3144 3144 25831
+total cycle 25532 6155 82581 0 3144 3144 0
+start recall fresh mix edit hold 9053 6276 5893 5937
+start recall fresh mix edit greedy 7924 7082 6771 6733
+start recall fresh mix edit once 6997 6533 6585 6585
+start recall fresh mix edit retry 6476 6309 6316 6320
+start recall fresh mix edit cycle 6376 6368 6381 6407
+hold firstMissButTrue 472
+greedy firstMissButTrue 684
+once firstMissButTrue 1616
+retry firstMissButTrue 1616
+cycle firstMissButTrue 1616
+stable retry vs once fixed harmed 27 61
+triple retry vs once fixed harmed 542 388
+narrow retry vs once fixed harmed 974 717
+broaden retry vs once fixed harmed 1605 703
+total retry vs once fixed harmed 3148 1869
+stable once vs greedy fixed harmed 98 26
+triple once vs greedy fixed harmed 923 603
+narrow once vs greedy fixed harmed 1467 1239
+broaden once vs greedy fixed harmed 2663 1473
+total once vs greedy fixed harmed 5151 3341
+stable retry vs hold fixed harmed 154 58
+triple retry vs hold fixed harmed 892 689
+narrow retry vs hold fixed harmed 1545 1228
+broaden retry vs hold fixed harmed 2370 1248
+total retry vs hold fixed harmed 4961 3223
+retry vs once better tied worse 27 0 5
+once vs greedy better tied worse 24 0 8
+retry vs cycle better tied worse 19 1 12
+greedy vs hold better tied worse 9 3 20
+greedy vs mix4 better tied worse 1 0 31
+once vs hold better tied worse 22 0 10
+once vs mix4 better tied worse 2 0 30
+retry vs hold better tied worse 30 0 2
+retry vs mix4 better tied worse 1 0 31
+cycle vs hold better tied worse 32 0 0
+cycle vs mix4 better tied worse 2 0 30
+traces 16384 predictions 2097152 guardHits 0 homeEntries 0
