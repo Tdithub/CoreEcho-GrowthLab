@@ -1,0 +1,22 @@
+world policy stored nonempty anchorExact targetInPool errors fixed harmed switches uniqueUsed everRecovered endExact lostExact endRecovered errorsIfTargetStored
+stable drop 4085 48 242 0 322 0 0 0 0 0 242 0 0 0
+stable short 4085 48 242 0 199 220 97 26 26 0 242 0 0 0
+stable long 4085 48 242 0 155 226 59 23 23 0 242 0 0 0
+local drop 48552 254 253 0 103 0 0 0 0 0 253 0 0 0
+local short 48552 254 253 0 102 34 33 6 5 0 253 0 0 0
+local long 48552 254 253 0 97 31 25 3 3 0 253 0 0 0
+pair drop 33195 255 219 27 761 0 0 0 0 0 219 0 0 531
+pair short 33195 255 219 27 434 385 58 40 39 26 244 1 26 212
+pair long 33195 255 219 27 399 417 55 37 37 27 246 0 27 182
+triple drop 24516 220 103 77 2618 0 0 0 0 0 103 0 0 1320
+triple short 24516 220 103 77 1990 952 324 133 133 56 159 0 56 723
+triple long 24516 220 103 77 1792 1065 239 131 131 72 175 0 72 575
+stable long better tied worse vs drop 2 30 0
+stable long better tied worse vs short 1 31 0
+local long better tied worse vs drop 1 30 1
+local long better tied worse vs short 2 30 0
+pair long better tied worse vs drop 15 17 0
+pair long better tied worse vs short 8 22 2
+triple long better tied worse vs drop 28 3 1
+triple long better tied worse vs short 23 5 4
+traces 3072 predictions 393216 guardHits 0 homeEntries 0
