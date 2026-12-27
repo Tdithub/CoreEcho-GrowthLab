@@ -1,0 +1,15 @@
+same 10 {'ok': 1760, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 444, 'novel_n': 828}
+same 100 {'ok': 19040, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 384, 'novel_n': 768}
+same 1000 {'ok': 191840, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 384, 'novel_n': 768}
+same 10000 {'ok': 1919840, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 384, 'novel_n': 768}
+rare 10 {'ok': 1760, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 444, 'novel_n': 828}
+rare 100 {'ok': 19040, 'exposed': 0, 'single': 0, 'lock': 96, 'normal': 768, 'swap': 384, 'novel': 384, 'novel_n': 768}
+rare 1000 {'ok': 191792, 'exposed': 96, 'single': 96, 'lock': 144, 'normal': 768, 'swap': 576, 'novel': 456, 'novel_n': 648}
+rare 10000 {'ok': 1919744, 'exposed': 192, 'single': 192, 'lock': 192, 'normal': 768, 'swap': 768, 'novel': 36, 'novel_n': 36}
+mix 10 {'ok': 1670, 'exposed': 192, 'single': 192, 'lock': 192, 'normal': 768, 'swap': 768, 'novel': 432, 'novel_n': 432}
+mix 100 {'ok': 18950, 'exposed': 192, 'single': 192, 'lock': 192, 'normal': 768, 'swap': 768, 'novel': 0, 'novel_n': 0}
+mix 1000 {'ok': 191750, 'exposed': 192, 'single': 192, 'lock': 192, 'normal': 768, 'swap': 768, 'novel': 0, 'novel_n': 0}
+mix 10000 {'ok': 1919750, 'exposed': 192, 'single': 192, 'lock': 192, 'normal': 768, 'swap': 768, 'novel': 0, 'novel_n': 0}
+rare first swap by seed [1614, 507, 339, 1915, 572, 1571, 520, 750, 234, 3619, 1170, 1455, 2419, 582, 2808, 320]
+first swap {'total': 192, 'wrong': 96, 'old_room': 96, 'changed': 96, 'unique': 192, 'only_new_lock': 64, 'both_lock': 192, 'only_new_old_hits': 122544, 'old_n': 244548, 'both_old_hits': 244548}
+checkpoints 2304 guardHits 0 homeEntries 0
