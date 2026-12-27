@@ -1,0 +1,593 @@
+{
+  "100": {
+    "profiles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "methods": {
+      "scan": {
+        "signature": "56df4aecbd4bf864ad1043fb2bff3871d4c1abd88f73586f1e82ae7dbb4257c6",
+        "buildUs": 319.74,
+        "heapDelta": 51504,
+        "samples": 960,
+        "p50us": 2.239,
+        "p95us": 4.844,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 2.343,
+            "p95us": 5
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 2.291,
+            "p95us": 4.792
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 2.292,
+            "p95us": 4.896
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 2.187,
+            "p95us": 4.74
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 2.136,
+            "p95us": 4.896
+          }
+        }
+      },
+      "tree": {
+        "signature": "3e3b4614139b18cf569776c496248da31d8302baf87e97551f9610f3b6261142",
+        "buildUs": 180.469,
+        "heapDelta": 5024,
+        "samples": 960,
+        "p50us": 4.01,
+        "p95us": 4.532,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 4.062,
+            "p95us": 4.583
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 4.01,
+            "p95us": 4.479
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 4.063,
+            "p95us": 4.531
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 3.959,
+            "p95us": 4.584
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 4.011,
+            "p95us": 4.531
+          }
+        }
+      },
+      "context": {
+        "signature": "7ee7bbd95d4199f39e6307276f96c115c9e0eaa369737551b6027e22277946ef",
+        "buildUs": 29.739,
+        "heapDelta": -6296,
+        "samples": 960,
+        "p50us": 1.927,
+        "p95us": 2.552,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 2.031,
+            "p95us": 2.656
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 0.468,
+            "p95us": 2.395
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 1.98,
+            "p95us": 2.552
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 1.927,
+            "p95us": 2.344
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 1.979,
+            "p95us": 2.553
+          }
+        }
+      },
+      "history": {
+        "signature": "42e88d24b4bf441d258139fd0a7e861c4c0c12b370a0567af50849f1a19552a5",
+        "buildUs": 30.469,
+        "heapDelta": -672,
+        "samples": 960,
+        "p50us": 1.406,
+        "p95us": 7.396,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 1.407,
+            "p95us": 7.5
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 1.562,
+            "p95us": 7.552
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 1.406,
+            "p95us": 7.604
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 1.354,
+            "p95us": 6.927
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 1.25,
+            "p95us": 7.396
+          }
+        }
+      },
+      "graph": {
+        "signature": "899109a3c63c2ad507fdc4bfe8e14578f9a983dbeab564e2f900ab70359ab389",
+        "buildUs": 374.271,
+        "heapDelta": 27744,
+        "samples": 960,
+        "p50us": 3.229,
+        "p95us": 4.948,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 3.541,
+            "p95us": 5.104
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 1.51,
+            "p95us": 3.906
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 3.334,
+            "p95us": 4.896
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 3.489,
+            "p95us": 5.104
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 3.281,
+            "p95us": 4.844
+          }
+        }
+      }
+    }
+  },
+  "1000": {
+    "profiles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "methods": {
+      "scan": {
+        "signature": "04357f726fc0af64e22b7542767af60e3a6202586b090443415e9e5f0b8fcc70",
+        "buildUs": 4.114,
+        "heapDelta": 2312,
+        "samples": 960,
+        "p50us": 11.042,
+        "p95us": 11.511,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 11.042,
+            "p95us": 11.511
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 11.093,
+            "p95us": 11.458
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 10.99,
+            "p95us": 11.511
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 11.145,
+            "p95us": 11.667
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 10.886,
+            "p95us": 11.354
+          }
+        }
+      },
+      "tree": {
+        "signature": "8d1b52ab660fedade329c70e1ebc4e1a31551629a307d6b87b846cba517b9b6d",
+        "buildUs": 256.719,
+        "heapDelta": 32976,
+        "samples": 960,
+        "p50us": 0.678,
+        "p95us": 1.093,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 0.729,
+            "p95us": 1.094
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 0.677,
+            "p95us": 1.094
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 0.678,
+            "p95us": 1.094
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 0.729,
+            "p95us": 1.042
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 0.677,
+            "p95us": 1.042
+          }
+        }
+      },
+      "context": {
+        "signature": "5a3542b31ca485edc48e6b244ca04a49e015ccf2b3f2f5ebe7ef22b904421497",
+        "buildUs": 156.615,
+        "heapDelta": 11088,
+        "samples": 960,
+        "p50us": 2.656,
+        "p95us": 3.334,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 2.605,
+            "p95us": 3.385
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 2.604,
+            "p95us": 3.282
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 2.708,
+            "p95us": 3.281
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 2.708,
+            "p95us": 3.437
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 2.5,
+            "p95us": 3.177
+          }
+        }
+      },
+      "history": {
+        "signature": "d18064b7b62ae2d2f73055e0ab762d3e456352335994d6d1fcc9ba9baae34f3d",
+        "buildUs": 154.74,
+        "heapDelta": 12136,
+        "samples": 960,
+        "p50us": 2.031,
+        "p95us": 2.917,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 2.24,
+            "p95us": 3.073
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 2.135,
+            "p95us": 2.864
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 2.083,
+            "p95us": 2.865
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 2.24,
+            "p95us": 2.968
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 1.719,
+            "p95us": 2.708
+          }
+        }
+      },
+      "graph": {
+        "signature": "d33fa67e6a98347c601e5ad69531004b61e0fde70777b5e53dcf29ff8d7d2ac6",
+        "buildUs": 1269.74,
+        "heapDelta": 224448,
+        "samples": 960,
+        "p50us": 6.979,
+        "p95us": 14.323,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 7.813,
+            "p95us": 16.667
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 4.791,
+            "p95us": 14.323
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 7.031,
+            "p95us": 14.167
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 7.24,
+            "p95us": 15.833
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 6.875,
+            "p95us": 13.958
+          }
+        }
+      }
+    }
+  },
+  "10000": {
+    "profiles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "methods": {
+      "scan": {
+        "signature": "20bfb58797e50c03d2599990eb74e019e42c5a6a70461bc7908634f60644f2d6",
+        "buildUs": 3.334,
+        "heapDelta": 448,
+        "samples": 960,
+        "p50us": 83.855,
+        "p95us": 95.885,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 83.75,
+            "p95us": 95.833
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 83.802,
+            "p95us": 95.52
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 84.011,
+            "p95us": 95.885
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 84.219,
+            "p95us": 96.459
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 83.281,
+            "p95us": 96.041
+          }
+        }
+      },
+      "tree": {
+        "signature": "cdc0f6ac0011bf68ef0f9e03022729962f3cff21da091b36a157e0dd880b760b",
+        "buildUs": 2315.105,
+        "heapDelta": 169104,
+        "samples": 960,
+        "p50us": 1.354,
+        "p95us": 2.188,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 1.563,
+            "p95us": 2.5
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 1.198,
+            "p95us": 1.719
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 1.25,
+            "p95us": 1.771
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 1.615,
+            "p95us": 2.552
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 1.198,
+            "p95us": 1.667
+          }
+        }
+      },
+      "context": {
+        "signature": "4695f06e02cccb110ce9174cf5599ec959b100382f8e93d3cd5c05492dfe2186",
+        "buildUs": 1477.5,
+        "heapDelta": 88792,
+        "samples": 960,
+        "p50us": 17.865,
+        "p95us": 20.833,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 18.593,
+            "p95us": 21.77
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 18.854,
+            "p95us": 20.937
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 17.396,
+            "p95us": 19.167
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 18.75,
+            "p95us": 21.354
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 17.031,
+            "p95us": 18.333
+          }
+        }
+      },
+      "history": {
+        "signature": "e237b7042efe7af4180a8bbe8b305c0945353b71406053afd56a3a4d3f510704",
+        "buildUs": 1385.729,
+        "heapDelta": 66408,
+        "samples": 960,
+        "p50us": 8.073,
+        "p95us": 9.947,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 8.125,
+            "p95us": 10.104
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 7.968,
+            "p95us": 10
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 8.021,
+            "p95us": 9.844
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 8.125,
+            "p95us": 9.687
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 8.021,
+            "p95us": 9.844
+          }
+        }
+      },
+      "graph": {
+        "signature": "b5f928f07c06001fa29ffc74c7ab5b9690293afbacb7b8034008137dc7dcb037",
+        "buildUs": 7418.073,
+        "heapDelta": 2142496,
+        "samples": 960,
+        "p50us": 46.927,
+        "p95us": 69.687,
+        "byScene": {
+          "normal": {
+            "samples": 192,
+            "p50us": 50.364,
+            "p95us": 73.281
+          },
+          "wrongContext": {
+            "samples": 192,
+            "p50us": 51.354,
+            "p95us": 68.75
+          },
+          "similar": {
+            "samples": 192,
+            "p50us": 42.083,
+            "p95us": 62.031
+          },
+          "absent": {
+            "samples": 192,
+            "p50us": 53.333,
+            "p95us": 75.313
+          },
+          "misleading": {
+            "samples": 192,
+            "p50us": 40.469,
+            "p95us": 59.375
+          }
+        }
+      }
+    }
+  }
+}

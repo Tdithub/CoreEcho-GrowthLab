@@ -1,0 +1,1148 @@
+{
+  "100/tree": {
+    "normal/11": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 2560,
+      "recall": 256,
+      "abstain": 12,
+      "correct": 201,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 2560,
+      "recall": 256,
+      "abstain": 21,
+      "correct": 192,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 2560,
+      "recall": 256,
+      "abstain": 102,
+      "correct": 128,
+      "wrong": 26,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 12,
+      "correct": 9,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 21,
+      "correct": 0,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 38,
+      "correct": 0,
+      "wrong": 26,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 640,
+      "recall": 0,
+      "abstain": 43,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 21
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 640,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 640,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 640,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 50,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 50,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 50,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    }
+  },
+  "100/scan": {
+    "normal/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 25600,
+      "recall": 256,
+      "abstain": 12,
+      "correct": 201,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 25600,
+      "recall": 256,
+      "abstain": 21,
+      "correct": 192,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 25600,
+      "recall": 256,
+      "abstain": 102,
+      "correct": 128,
+      "wrong": 26,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 12,
+      "correct": 9,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 21,
+      "correct": 0,
+      "wrong": 43,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 38,
+      "correct": 0,
+      "wrong": 26,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 0,
+      "abstain": 43,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 21
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 63,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 63,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 6400,
+      "recall": 63,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    }
+  },
+  "1000/tree": {
+    "normal/11": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 3520,
+      "recall": 256,
+      "abstain": 12,
+      "correct": 200,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 3520,
+      "recall": 256,
+      "abstain": 22,
+      "correct": 190,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 3520,
+      "recall": 256,
+      "abstain": 101,
+      "correct": 128,
+      "wrong": 27,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 2,
+      "correct": 62,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 2,
+      "correct": 62,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 10,
+      "correct": 10,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 20,
+      "correct": 0,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 37,
+      "correct": 0,
+      "wrong": 27,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 880,
+      "recall": 0,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 22
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 880,
+      "recall": 0,
+      "abstain": 60,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 4
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 880,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 880,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 120,
+      "recall": 0,
+      "abstain": 61,
+      "correct": 0,
+      "wrong": 3,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 120,
+      "recall": 0,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 120,
+      "recall": 0,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    }
+  },
+  "1000/scan": {
+    "normal/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 256000,
+      "recall": 256,
+      "abstain": 12,
+      "correct": 200,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 256000,
+      "recall": 256,
+      "abstain": 22,
+      "correct": 190,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 256000,
+      "recall": 256,
+      "abstain": 101,
+      "correct": 128,
+      "wrong": 27,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 2,
+      "correct": 62,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 2,
+      "correct": 62,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 10,
+      "correct": 10,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 20,
+      "correct": 0,
+      "wrong": 44,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 37,
+      "correct": 0,
+      "wrong": 27,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 0,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 22
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 0,
+      "abstain": 60,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 4
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 64,
+      "abstain": 0,
+      "correct": 64,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 62,
+      "abstain": 61,
+      "correct": 0,
+      "wrong": 3,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 62,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 64000,
+      "recall": 62,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    }
+  },
+  "10000/tree": {
+    "normal/11": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 7120,
+      "recall": 251,
+      "abstain": 31,
+      "correct": 169,
+      "wrong": 56,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 7120,
+      "recall": 251,
+      "abstain": 33,
+      "correct": 167,
+      "wrong": 56,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 7120,
+      "recall": 251,
+      "abstain": 115,
+      "correct": 122,
+      "wrong": 19,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 18,
+      "correct": 45,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 18,
+      "correct": 45,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 59,
+      "abstain": 7,
+      "correct": 2,
+      "wrong": 55,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 59,
+      "abstain": 9,
+      "correct": 0,
+      "wrong": 55,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 59,
+      "abstain": 46,
+      "correct": 0,
+      "wrong": 18,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 1800,
+      "recall": 0,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 22
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 1800,
+      "recall": 0,
+      "abstain": 52,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 12
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 1800,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 1780,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 1270,
+      "recall": 0,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 22,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 1270,
+      "recall": 0,
+      "abstain": 50,
+      "correct": 0,
+      "wrong": 14,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 1270,
+      "recall": 0,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    }
+  },
+  "10000/scan": {
+    "normal/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/11": {
+      "n": 256,
+      "scored": 2560000,
+      "recall": 251,
+      "abstain": 31,
+      "correct": 169,
+      "wrong": 56,
+      "falseAccept": 0
+    },
+    "normal/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/12": {
+      "n": 256,
+      "scored": 2560000,
+      "recall": 251,
+      "abstain": 33,
+      "correct": 167,
+      "wrong": 56,
+      "falseAccept": 0
+    },
+    "normal/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "present/13": {
+      "n": 256,
+      "scored": 2560000,
+      "recall": 251,
+      "abstain": 115,
+      "correct": 122,
+      "wrong": 19,
+      "falseAccept": 0
+    },
+    "wrongContext/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 18,
+      "correct": 45,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongContext/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 18,
+      "correct": 45,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "wrongContext/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    },
+    "similar/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 59,
+      "abstain": 7,
+      "correct": 2,
+      "wrong": 55,
+      "falseAccept": 0
+    },
+    "similar/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 59,
+      "abstain": 9,
+      "correct": 0,
+      "wrong": 55,
+      "falseAccept": 0
+    },
+    "similar/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 59,
+      "abstain": 46,
+      "correct": 0,
+      "wrong": 18,
+      "falseAccept": 0
+    },
+    "absent/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 0,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 22
+    },
+    "absent/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 0,
+      "abstain": 52,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 12
+    },
+    "absent/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 0,
+      "abstain": 64,
+      "correct": 0,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "misleading/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 64,
+      "abstain": 3,
+      "correct": 61,
+      "wrong": 0,
+      "falseAccept": 0
+    },
+    "wrongObject/11": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 23,
+      "abstain": 42,
+      "correct": 0,
+      "wrong": 22,
+      "falseAccept": 0
+    },
+    "wrongObject/12": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 23,
+      "abstain": 50,
+      "correct": 0,
+      "wrong": 14,
+      "falseAccept": 0
+    },
+    "wrongObject/13": {
+      "n": 64,
+      "scored": 640000,
+      "recall": 23,
+      "abstain": 63,
+      "correct": 0,
+      "wrong": 1,
+      "falseAccept": 0
+    }
+  }
+}
