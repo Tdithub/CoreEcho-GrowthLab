@@ -1,0 +1,48 @@
+periods all early late0 late1; rounds 131072 65536 32768 32768; half-blocks 4096 2048 1024 1024
+split single ok 122044 56508 32768 32768
+split single pairs 0 0 0 0
+split wide ok 121979 56461 32761 32757
+split wide pairs 24 14 5 5
+vs single wins ties losses 0 27 5
+split verify ok 122044 56508 32768 32768
+split verify pairs 0 0 0 0
+vs single wins ties losses 0 32 0
+flat single ok 131072 65536 32768 32768
+flat single pairs 0 0 0 0
+flat wide ok 130947 65429 32761 32757
+flat wide pairs 32 22 5 5
+vs single wins ties losses 0 27 5
+flat verify ok 131072 65536 32768 32768
+flat verify pairs 0 0 0 0
+vs single wins ties losses 0 32 0
+noise single ok 65544 32640 16568 16336
+noise single pairs 0 0 0 0
+noise wide ok 65177 32242 16420 16515
+noise wide pairs 3374 1446 964 964
+vs single wins ties losses 13 0 19
+noise verify ok 65416 32563 16568 16285
+noise verify pairs 208 92 0 116
+vs single wins ties losses 15 3 14
+hidden single ok 65820 32899 16561 16360
+hidden single pairs 0 0 0 0
+hidden single hit 6320 2215 1996 2109
+hidden single rare 12512 4408 3960 4144
+hidden wide ok 122100 56564 32768 32768
+hidden wide pairs 3584 1536 1024 1024
+hidden wide hit 11660 3556 3960 4144
+hidden wide rare 12512 4408 3960 4144
+vs single wins ties losses 32 0 0
+hidden verify ok 93730 44494 16561 32675
+hidden verify pairs 1768 750 0 1018
+hidden verify hit 9074 2947 1996 4131
+hidden verify rare 12512 4408 3960 4144
+vs single wins ties losses 32 0 0
+hidden wide 1 target proxy other 0 0 256
+hidden wide 65 target proxy other 160 96 0
+hidden wide 129 target proxy other 160 96 0
+hidden wide 193 target proxy other 256 0 0
+hidden wide 257 target proxy other 256 0 0
+hidden wide 321 target proxy other 256 0 0
+hidden wide 385 target proxy other 256 0 0
+hidden wide 449 target proxy other 256 0 0
+traces 3072 rounds 1572864 guardHits 0 homeEntries 0
