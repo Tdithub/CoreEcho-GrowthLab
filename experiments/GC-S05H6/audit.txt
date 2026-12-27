@@ -1,0 +1,18 @@
+all 4 0 {'detected': 6, 'miss': 2, 'accepted': 2, 'falseAlarm': 2}
+all 4 1 {'detected': 5, 'miss': 3, 'falseAlarm': 3, 'accepted': 1}
+roots 4 0 {'detected': 8, 'accepted': 4}
+roots 4 1 {'detected': 4, 'miss': 4, 'falseAlarm': 4}
+scoped 0 0 {'unknown': 12}
+scoped 1 0 {'unknown': 12}
+scoped 2 0 {'detected': 6, 'miss': 2, 'accepted': 2, 'falseAlarm': 2}
+scoped 3 0 {'detected': 6, 'miss': 2, 'accepted': 2, 'falseAlarm': 2}
+scoped 4 0 {'detected': 6, 'miss': 2, 'accepted': 2, 'falseAlarm': 2}
+scoped 4 1 {'detected': 5, 'miss': 3, 'falseAlarm': 3, 'accepted': 1}
+noise 0 steady 12 Brier {'half': 0.25, 'frozen': 0.22917, 'replay': 0.04}
+noise 0 independent 324 Brier {'half': 0.25, 'frozen': 0.25694, 'replay': 0.25333}
+noise 0 switch 24 Brier {'half': 0.25, 'frozen': 0.3125, 'replay': 0.44}
+noise 1 steady 12 Brier {'half': 0.25, 'frozen': 0.3125, 'replay': 0.44}
+noise 1 independent 324 Brier {'half': 0.25, 'frozen': 0.25694, 'replay': 0.25333}
+noise 1 switch 24 Brier {'half': 0.25, 'frozen': 0.27083, 'replay': 0.24}
+360 decisions verified
+guardHits=0 homeEntries=0
