@@ -1,0 +1,22 @@
+world policy unchanged errors outside last128 misses expansions extras switches multiSwitches everOfferedExtraTarget everAdoptNonzeroTarget endExact
+stable single 0 10 10 0 7942 0 0 2 0 0 0 256
+stable grow 0 236 236 117 8128 8128 149597 78 76 0 0 228
+stable need 0 202 202 111 8088 210 15603 39 26 0 0 249
+local single 32840 3029 52 0 10159 0 0 272 0 0 256 256
+local grow 32840 3841 69 12 10749 10749 1522445 494 230 0 256 256
+local need 32840 3762 69 12 10696 1628 189852 478 214 0 256 256
+pair single 16431 16603 8724 8318 20373 0 0 894 0 0 0 0
+pair grow 16431 3307 314 196 10297 10297 692825 440 430 256 252 250
+pair need 16431 3629 386 344 10517 1253 107533 420 402 255 250 250
+triple single 8173 8718 767 4384 14374 0 0 141 0 0 0 0
+triple grow 8173 4619 1104 1417 11323 11323 434559 574 573 256 183 178
+triple need 8173 5201 1249 1783 11767 1377 93223 470 446 235 163 162
+stable need better tied worse vs single 0 29 3
+stable need better tied worse vs grow 3 27 2
+local need better tied worse vs single 0 0 32
+local need better tied worse vs grow 12 14 6
+pair need better tied worse vs single 32 0 0
+pair need better tied worse vs grow 6 3 23
+triple need better tied worse vs single 32 0 0
+triple need better tied worse vs grow 7 0 25
+traces 3072 predictions 786432 guardHits 0 homeEntries 0
