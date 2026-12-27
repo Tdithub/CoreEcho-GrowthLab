@@ -1,0 +1,30 @@
+world policy anchorExact targetInPool errors last64 switches editOnlyAdd editOnlyRemove editOnlyExact endExact settingsWithExclusiveEdit
+stable recall 242 0 155 31 23 0 0 0 242 0
+stable fresh 242 0 72 9 17 0 0 0 239 0
+stable mix 242 0 132 22 25 0 0 0 239 0
+stable edit 242 0 135 23 25 3 3 0 239 5
+triple recall 103 77 1792 670 131 0 0 0 175 0
+triple fresh 103 77 1490 416 201 0 0 0 210 0
+triple mix 103 77 1360 297 199 0 0 0 227 0
+triple edit 103 77 1366 304 202 2 14 7 230 13
+narrow recall 0 138 2969 1084 291 0 0 0 130 0
+narrow fresh 0 138 2691 844 354 0 0 0 175 0
+narrow mix 0 138 2472 649 356 0 0 0 202 0
+narrow edit 0 138 2438 595 366 26 34 17 211 59
+broaden recall 11 97 4137 1722 174 0 0 0 108 0
+broaden fresh 11 97 2023 206 313 0 0 0 253 0
+broaden mix 11 97 1929 171 304 0 0 0 254 0
+broaden edit 11 97 1998 169 315 2 21 4 254 23
+stable mix vs fresh better tied worse fixed harmed 0 30 2 3 63
+stable mix vs recall better tied worse fixed harmed 2 29 1 45 22
+stable edit vs mix better tied worse fixed harmed 0 30 2 1 4
+triple mix vs fresh better tied worse fixed harmed 14 14 4 187 57
+triple mix vs recall better tied worse fixed harmed 23 4 5 624 192
+triple edit vs mix better tied worse fixed harmed 6 22 4 28 34
+narrow mix vs fresh better tied worse fixed harmed 24 4 4 351 132
+narrow mix vs recall better tied worse fixed harmed 27 1 4 943 446
+narrow edit vs mix better tied worse fixed harmed 16 7 9 140 106
+broaden mix vs fresh better tied worse fixed harmed 11 21 0 104 10
+broaden mix vs recall better tied worse fixed harmed 32 0 0 2395 187
+broaden edit vs mix better tied worse fixed harmed 4 18 10 41 110
+traces 4096 predictions 524288 guardHits 0 homeEntries 0
