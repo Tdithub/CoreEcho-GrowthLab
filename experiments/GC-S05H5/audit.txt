@@ -1,0 +1,22 @@
+0 fixed full,cost,falsePositive,actions 48 180 0 {'try': 48, 'direct': 12, 'transfer': 24, 'compose': 24}
+0 study full,cost,falsePositive,actions 42 174 0 {'defer': 66, 'direct': 12, 'learn': 30}
+0 flex full,cost,falsePositive,actions 68 190 0 {'try': 30, 'learn': 26, 'defer': 40, 'direct': 6, 'compose': 6}
+1 fixed full,cost,falsePositive,actions 48 180 8 {'try': 48, 'direct': 12, 'transfer': 24, 'compose': 24}
+1 study full,cost,falsePositive,actions 42 174 0 {'defer': 66, 'direct': 12, 'learn': 30}
+1 flex full,cost,falsePositive,actions 64 188 6 {'try': 30, 'learn': 25, 'defer': 38, 'direct': 6, 'transfer': 6, 'compose': 3}
+flex clean need 1 {'try': 30, 'learn': 6}
+flex clean need 7 {'defer': 18, 'direct': 3, 'learn': 9, 'compose': 6}
+flex clean need 15 {'defer': 22, 'direct': 3, 'learn': 11}
+budget5, four levels, reward 0 {'try': 6, 'direct': 3, 'transfer': 1, 'compose': 5, 'learn': 9}
+budget5, four levels, reward 1 {'try': 6, 'direct': 3, 'transfer': 1, 'compose': 5, 'learn': 9}
+budget5, four levels, reward 2 {'try': 6, 'direct': 3, 'transfer': 1, 'compose': 5, 'learn': 9}
+budget5, four levels, reward 3 {'try': 6, 'direct': 3, 'transfer': 1, 'learn': 13, 'compose': 1}
+budget5, four levels, reward 4 {'try': 6, 'learn': 18}
+budget5, four levels, reward 5 {'learn': 24}
+budget5, four levels, reward 6 {'learn': 24}
+paired 7 False [False, True, False, True]
+paired 7 True [False, False, True, True]
+paired 15 False [False, False, False, False]
+paired 15 True [False, False, True, True]
+648 decisions verified
+guardHits=0 homeEntries=0
