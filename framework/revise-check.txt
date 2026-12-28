@@ -1,0 +1,8 @@
+PASS opt-in, context, borrow, single-skill precedence and fallback
+prefix cab insert 0 parent
+PASS repeated insertion uses lowest position
+replace ac replace 1 parent
+short ab delete 1 long
+middle acb insert 1 parent
+PASS both branches reusable, idempotence, restore and position tampering
+PASS 39 distinct candidates, temporary and failed revisions isolated

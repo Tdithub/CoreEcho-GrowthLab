@@ -1,6 +1,7 @@
 // Offline learning over deterministic, side-effect-free integer skills.
 import {evidenceIndex} from './evidence.mjs';
 import {branchIndex,measurements,rangeOf} from './parts.mjs';
+import {variants} from './revisions.mjs';
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const integer = Number.isSafeInteger;
 const key = JSON.stringify;
@@ -9,7 +10,7 @@ function requireThat(valid, message) {
   if (!valid) throw new TypeError(message);
 }
 
-function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false,hint,partHint,useParts=false}) {
+function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false,hint,partHint,useParts=false,revise=false}) {
   requireThat([id,goal,context].every(text) && integer(input), 'invalid episode');
   requireThat(integer(budget) && budget>0 && budget<=4096, 'invalid budget');
   requireThat(Array.isArray(examples) && examples.length<=64 && examples.every(
@@ -19,6 +20,8 @@ function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,tem
   const req={id,goal,context,input,examples:copy(examples),budget,memoryLimit,...(temporary?{temporary}: {})};
   requireThat(typeof useParts==='boolean' && !(hint&&partHint),'invalid local options');
   if(useParts)req.useParts=true;
+  requireThat(typeof revise==='boolean','invalid revision option');
+  if(revise)req.revise=true;
   if(partHint!==undefined){
     requireThat(text(partHint?.id)&&integer(partHint.index)&&partHint.index>=0,'invalid part hint');
     req.partHint={id:partHint.id,index:partHint.index,...rangeOf(partHint,6)};
@@ -41,7 +44,8 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2,3,4].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat([1,2,3,4,5].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  if(data.version<5)requireThat(!data.events.some(e=>e.revise),'invalid revision version');
   if(data.version>=2)requireThat(data.memory,'missing memory');
   return build(data.config,data.events,data.version>=2?data.memory:null);
 }
@@ -61,12 +65,29 @@ function build({id,skills,maxDepth=3},saved,memory) {
     requireThat(a?.ok===true,'missing or unsuccessful hint');
     return a.path;
   }
-  function record(event) {
+  function record(event,restoring=false) {
     const req=requestOf(event);
     const suggested=req.hint && hinted(req.hint);
     if(req.partHint)branches.resolve(req.partHint);
     requireThat(!req.temporary && !episodes.has(req.id) && Array.isArray(event.attempts) &&
       event.attempts.length<=req.budget,'invalid history');
+    // Several parents may yield the same path. Rebuild its first eligible source.
+    if(restoring&&req.revise&&event.attempts.length){
+      const pending=new Map(event.attempts.map(a=>[key(a.path),a])),seen=new Set();
+      for(const [path,source,origin,partRef,edit] of candidates(req)){
+        const token=key(path);
+        if(seen.has(token))continue;
+        if(seen.size>=4096)break;
+        seen.add(token);
+        const a=pending.get(token);
+        if(!a)continue;
+        requireThat(a.source===source&&a.origin===origin&&key(a.edit)===key(edit)&&
+          key(a.partRef)===key(partRef??undefined),'revision provenance mismatch');
+        pending.delete(token);
+        if(!pending.size)break;
+      }
+      requireThat(!pending.size,'unreachable revision');
+    }
     const tags=new Set(),seenPaths=new Set();
     for (const [i,a] of event.attempts.entries()) {
       requireThat(Array.isArray(a.path) && a.path.length>0 && a.path.length<=maxDepth &&
@@ -77,7 +98,16 @@ function build({id,skills,maxDepth=3},saved,memory) {
       seenPaths.add(key(a.path));
       for(const s of a.path) tags.add(s);
       if(a.parts!==undefined)measurements(a.parts,a.path.length);
+      requireThat(a.origin==='revise'||a.edit===undefined,'unexpected edit');
       if(a.origin==='search')requireThat(a.source===null,'unexpected source');
+      else if(a.origin==='borrow'||a.origin==='revise'){
+        const parent=episodes.get(a.source);
+        requireThat(req.revise&&parent?.ok&&parent.context===req.context,'invalid revision source');
+        const before=parent.attempts.at(-1).path;
+        if(a.origin==='borrow')requireThat(key(before)===key(a.path),'invalid borrowed path');
+        else requireThat(variants(before,config.skills,maxDepth).some(v=>
+          key(v.path)===key(a.path)&&key(v.edit)===key(a.edit)),'invalid edit');
+      }
       else if(a.origin==='part'){
         const ref=a.partRef;
         requireThat(text(ref?.id)&&integer(ref.index)&&ref.index>=0&&ref.id===a.source&&
@@ -95,7 +125,8 @@ function build({id,skills,maxDepth=3},saved,memory) {
     }
     requireThat(event.ok===(event.attempts.at(-1)?.ok??false),'outcome mismatch');
     episodes.set(req.id,event);
-    if(req.partHint||req.useParts||event.attempts.some(a=>a.parts!==undefined))version=4;
+    if(req.revise)version=5;
+    else if(req.partHint||req.useParts||event.attempts.some(a=>a.parts!==undefined))version=Math.max(4,version);
     else if(req.hint)version=Math.max(3,version);
     branches.record(event);
     if(event.attempts.length)lastTrial.set(situation(req),event);
@@ -108,7 +139,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
       learned.delete(k);learned.set(k,event);
     }
   }
-  for(const event of saved)record(event);
+  for(const event of saved)record(event,true);
   if(memory)index.restore(memory);
   else for(const event of saved)index.record(event.id);
 
@@ -120,6 +151,19 @@ function build({id,skills,maxDepth=3},saved,memory) {
       yield [e.attempts.at(-1).path,e.id,'reuse'];
     if(req.useParts)yield* branches.suggestions(req.context);
     for(const s of config.skills)yield [[s],null,'search'];
+    if(req.revise){
+      // Reserve room for ordinary search even with many unrelated memories.
+      const parents=new Set();
+      for(const e of recent){
+        if(e.context!==req.context)continue;
+        const path=e.attempts.at(-1).path,token=key(path);
+        if(parents.has(token))continue;
+        parents.add(token);
+        yield [path,e.id,'borrow'];
+        for(const v of variants(path,config.skills,maxDepth))yield [v.path,e.id,'revise',null,v.edit];
+        if(parents.size>=8)break;
+      }
+    }
     for(const e of recent){
       const path=e.attempts.at(-1).path;
       if(path.length<maxDepth)for(const s of config.skills)yield [[...path,s],e.id,'extend'];
@@ -183,10 +227,11 @@ function build({id,skills,maxDepth=3},saved,memory) {
       const avoid=new Set();
       function* proposals(){
         const held=[];
-        for(const [path,source,origin,partRef] of compatible()){
+        for(const [path,source,origin,partRef,edit] of compatible()){
           const steps=apply(path,req.input);
           const proposal={path:[...path],steps,source,origin};
           if(partRef)proposal.partRef={...partRef};
+          if(edit)proposal.edit={...edit};
           if(avoid.has(steps.at(-1)))held.push(proposal);
           else yield proposal;
         }

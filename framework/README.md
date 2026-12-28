@@ -1,4 +1,12 @@
-# GrowthLab｜主根系 0.4 手机候选版
+# GrowthLab｜主根系 0.5 手机候选版
+
+## 借用、改动与分支复用
+
+在 practice 的请求中传 `revise:true` 才启用新候选顺序。原有显式提示、同任务成功路径、可选局部推荐及单项技能仍在前。然后取同情境最近至多8条不同成功路径，依次尝试原做法和任意位置的一次插入、删除或替换。变体按长度及配置中的技能顺序排列。之后仍可走0.4的后接和普通搜索，受原搜索上限和实践预算限制。旧后接机制可能借用其他情境的成功路径；同情境限制指新增的改动来源，不是所有技能调用的边界。
+
+`origin:'borrow'` 表示整条借用，`origin:'revise'` 表示改动，`source` 是原经历编号，`edit.kind` 和 `edit.at` 是操作和从0开始的位置。等价构造取首个来源，不把它当作原因已证实。改动后成功可按新任务名复用，不覆盖父经历。失败记录仍可查，不升级为成功做法。不强制局部修补，更没有让核心自行改写代码。
+
+使用新选项并持久记录后快照版本为5，仍能读取1至4。恢复时核对改动、来源优先顺序和可达性，不是对不可信输入的安全认证。默认关闭以保持旧行为。见[框架实跑、反例与两份续接快照](../practice/skill-revise/FRAMEWORK.md)。
 
 ## 同一次经历，单项技能和配合各自留下什么
 
@@ -88,4 +96,5 @@ iso /usr/local/bin/node "$SRC/history-check.mjs"
 iso /usr/local/bin/node "$SRC/live-check.mjs"
 iso /usr/local/bin/node "$SRC/net-check.mjs"
 iso /usr/local/bin/node "$SRC/local-check.mjs"
+iso /usr/local/bin/node "$SRC/revise-check.mjs"
 ```

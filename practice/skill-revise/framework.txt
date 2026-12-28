@@ -1,0 +1,4 @@
+paired 3072 {"insert":{"count":1201,"repeat":1198,"exact":1183,"original":1190},"search":{"count":1277,"repeat":1252,"exact":1214,"original":773},"delete":{"count":407,"repeat":405,"exact":402,"original":401},"replace":{"count":177,"repeat":174,"exact":173,"original":171},"failed":{"count":10,"repeat":0,"exact":0,"original":3}}
+0 [["2000","revise","new",true]] [["2000","reuse","revision",true]] [["0000","reuse","new",true]]
+1 [["22","search",null,true]] [["22","reuse","revision",true]] [["303","reuse","new",false],["0","search",null,false]]
+PASS alternate parent rejected; search limit preserved
