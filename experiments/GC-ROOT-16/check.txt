@@ -1,0 +1,51 @@
+training [misses,windows] [[[222, 306], [199, 306]], [[186, 110], [186, 110]], [[68, 96], [68, 96]], [[0, 0], [0, 0]]] pooled [[476, 512], [453, 512]] coverage Counter({(True, 'stable'): 512, (True, 'triple'): 512, (False, 'stable'): 512, (False, 'triple'): 512, (False, 'narrow'): 512, (False, 'broaden'): 512})
+group windows; policy errors retries switches corrected harmed W/T/L vs once
+transfer 1024 Counter({0: 656, 1: 328, 2: 28, 3: 12})
+once 1152 0 499 0 0 0 16 0
+retry 1186 1024 1024 80 114 3 4 9
+pooled 1186 1024 1024 80 114 3 4 9
+reversed 1152 0 499 0 0 0 16 0
+learned 1183 656 816 34 65 1 6 9
+mix 1144 - - 46 38 6 4 6
+matched random expected errors 1173.062
+same 1024 Counter({0: 668, 2: 184, 1: 128, 3: 44})
+once 342 0 455 0 0 0 16 0
+retry 366 1024 1024 31 55 2 11 3
+pooled 366 1024 1024 31 55 2 11 3
+reversed 342 0 455 0 0 0 16 0
+learned 366 668 880 6 30 2 11 3
+mix 366 - - 13 37 2 13 1
+matched random expected errors 355.812
+stable 512 Counter({0: 324, 2: 136, 3: 32, 1: 20})
+once 52 0 228 0 0 0 16 0
+retry 76 512 512 12 36 0 14 2
+pooled 76 512 512 12 36 0 14 2
+reversed 52 0 228 0 0 0 16 0
+learned 76 324 452 0 24 0 14 2
+mix 86 - - 0 34 0 15 1
+matched random expected errors 61.75
+triple 512 Counter({0: 344, 1: 108, 2: 48, 3: 12})
+once 290 0 227 0 0 0 16 0
+retry 290 512 512 19 19 3 11 2
+pooled 290 512 512 19 19 3 11 2
+reversed 290 0 227 0 0 0 16 0
+learned 290 344 428 6 6 3 12 1
+mix 280 - - 13 3 3 13 0
+matched random expected errors 291.625
+narrow 512 Counter({0: 360, 1: 132, 2: 12, 3: 8})
+once 550 0 250 0 0 0 16 0
+retry 576 512 512 27 53 3 6 7
+pooled 576 512 512 27 53 3 6 7
+reversed 550 0 250 0 0 0 16 0
+learned 566 360 432 13 29 2 7 7
+mix 554 - - 13 17 6 5 5
+matched random expected errors 564.25
+broaden 512 Counter({0: 296, 1: 196, 2: 16, 3: 4})
+once 602 0 249 0 0 0 16 0
+retry 610 512 512 53 61 5 6 5
+pooled 610 512 512 53 61 5 6 5
+reversed 602 0 249 0 0 0 16 0
+learned 617 296 384 21 36 1 8 7
+mix 590 - - 33 21 6 7 3
+matched random expected errors 608.25
+guardHits 0 homeEntries 0
