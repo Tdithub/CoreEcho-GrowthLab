@@ -1,0 +1,723 @@
+{
+  "work": [
+    {
+      "id": "fish",
+      "context": "A",
+      "rows": [
+        0,
+        12,
+        94,
+        127,
+        94,
+        12,
+        0
+      ],
+      "expected": [
+        8,
+        28,
+        62,
+        62,
+        28,
+        8,
+        28
+      ],
+      "actual": [
+        8,
+        28,
+        62,
+        62,
+        28,
+        8,
+        28
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 12,
+      "checked": 5
+    },
+    {
+      "id": "arrow",
+      "context": "A",
+      "rows": [
+        8,
+        24,
+        63,
+        127,
+        63,
+        24,
+        8
+      ],
+      "expected": [
+        28,
+        28,
+        28,
+        127,
+        62,
+        28,
+        8
+      ],
+      "actual": [
+        28,
+        28,
+        28,
+        127,
+        62,
+        28,
+        8
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "reuse",
+      "source": "fish",
+      "ok": true,
+      "calls": 8,
+      "checked": 1
+    },
+    {
+      "id": "flag",
+      "context": "B",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        16,
+        56,
+        56,
+        56,
+        56,
+        127
+      ],
+      "actual": [
+        0,
+        16,
+        56,
+        56,
+        56,
+        56,
+        127
+      ],
+      "path": [
+        "flip",
+        "turn"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 16,
+      "checked": 6
+    },
+    {
+      "id": "boot",
+      "context": "B",
+      "rows": [
+        6,
+        6,
+        6,
+        30,
+        62,
+        63,
+        0
+      ],
+      "expected": [
+        0,
+        6,
+        14,
+        14,
+        126,
+        126,
+        2
+      ],
+      "actual": [
+        0,
+        6,
+        14,
+        14,
+        126,
+        126,
+        2
+      ],
+      "path": [
+        "flip",
+        "turn"
+      ],
+      "origin": "reuse",
+      "source": "flag",
+      "ok": true,
+      "calls": 8,
+      "checked": 1
+    },
+    {
+      "id": "sail",
+      "context": "A",
+      "rows": [
+        8,
+        12,
+        14,
+        15,
+        8,
+        127,
+        62
+      ],
+      "expected": [
+        40,
+        108,
+        110,
+        127,
+        96,
+        96,
+        32
+      ],
+      "actual": [
+        40,
+        108,
+        110,
+        127,
+        96,
+        96,
+        32
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "reuse",
+      "source": "arrow",
+      "ok": true,
+      "calls": 10,
+      "checked": 1
+    }
+  ],
+  "cold": [
+    {
+      "id": "fish",
+      "context": "A",
+      "rows": [
+        0,
+        12,
+        94,
+        127,
+        94,
+        12,
+        0
+      ],
+      "expected": [
+        8,
+        28,
+        62,
+        62,
+        28,
+        8,
+        28
+      ],
+      "actual": [
+        0,
+        24,
+        61,
+        127,
+        61,
+        24,
+        0
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 1,
+      "checked": 1
+    },
+    {
+      "id": "arrow",
+      "context": "A",
+      "rows": [
+        8,
+        24,
+        63,
+        127,
+        63,
+        24,
+        8
+      ],
+      "expected": [
+        28,
+        28,
+        28,
+        127,
+        62,
+        28,
+        8
+      ],
+      "actual": [
+        8,
+        12,
+        126,
+        127,
+        126,
+        12,
+        8
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 1,
+      "checked": 1
+    },
+    {
+      "id": "flag",
+      "context": "B",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        16,
+        56,
+        56,
+        56,
+        56,
+        127
+      ],
+      "actual": [
+        64,
+        124,
+        126,
+        124,
+        64,
+        64,
+        64
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 1,
+      "checked": 1
+    },
+    {
+      "id": "boot",
+      "context": "B",
+      "rows": [
+        6,
+        6,
+        6,
+        30,
+        62,
+        63,
+        0
+      ],
+      "expected": [
+        0,
+        6,
+        14,
+        14,
+        126,
+        126,
+        2
+      ],
+      "actual": [
+        48,
+        48,
+        48,
+        60,
+        62,
+        126,
+        0
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 1,
+      "checked": 1
+    },
+    {
+      "id": "sail",
+      "context": "A",
+      "rows": [
+        8,
+        12,
+        14,
+        15,
+        8,
+        127,
+        62
+      ],
+      "expected": [
+        40,
+        108,
+        110,
+        127,
+        96,
+        96,
+        32
+      ],
+      "actual": [
+        8,
+        24,
+        56,
+        120,
+        8,
+        127,
+        62
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 1,
+      "checked": 1
+    }
+  ],
+  "contrast": [
+    {
+      "id": "first",
+      "context": "A",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        127,
+        14,
+        14,
+        14,
+        14,
+        4,
+        0
+      ],
+      "actual": [
+        64,
+        124,
+        126,
+        124,
+        64,
+        64,
+        64
+      ],
+      "path": [
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 2,
+      "checked": 1
+    },
+    {
+      "id": "alone",
+      "context": "A",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        127,
+        14,
+        14,
+        14,
+        14,
+        4,
+        0
+      ],
+      "actual": [
+        127,
+        56,
+        56,
+        56,
+        56,
+        16,
+        0
+      ],
+      "path": [
+        "turn"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": false,
+      "calls": 3,
+      "checked": 1
+    },
+    {
+      "id": "extra-trial",
+      "context": "A",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        127,
+        14,
+        14,
+        14,
+        14,
+        4,
+        0
+      ],
+      "actual": [
+        127,
+        14,
+        14,
+        14,
+        14,
+        4,
+        0
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 13,
+      "checked": 4
+    }
+  ],
+  "demoOnly": [
+    {
+      "id": "fish",
+      "context": "A",
+      "rows": [
+        0,
+        12,
+        94,
+        127,
+        94,
+        12,
+        0
+      ],
+      "expected": [
+        8,
+        28,
+        62,
+        62,
+        28,
+        8,
+        28
+      ],
+      "actual": [
+        8,
+        28,
+        62,
+        62,
+        28,
+        8,
+        28
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 12,
+      "checked": 5
+    },
+    {
+      "id": "arrow",
+      "context": "A",
+      "rows": [
+        8,
+        24,
+        63,
+        127,
+        63,
+        24,
+        8
+      ],
+      "expected": [
+        28,
+        28,
+        28,
+        127,
+        62,
+        28,
+        8
+      ],
+      "actual": [
+        28,
+        28,
+        28,
+        127,
+        62,
+        28,
+        8
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 12,
+      "checked": 5
+    },
+    {
+      "id": "flag",
+      "context": "B",
+      "rows": [
+        1,
+        31,
+        63,
+        31,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        16,
+        56,
+        56,
+        56,
+        56,
+        127
+      ],
+      "actual": [
+        0,
+        16,
+        56,
+        56,
+        56,
+        56,
+        127
+      ],
+      "path": [
+        "flip",
+        "turn"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 10,
+      "checked": 4
+    },
+    {
+      "id": "boot",
+      "context": "B",
+      "rows": [
+        6,
+        6,
+        6,
+        30,
+        62,
+        63,
+        0
+      ],
+      "expected": [
+        0,
+        6,
+        14,
+        14,
+        126,
+        126,
+        2
+      ],
+      "actual": [
+        0,
+        6,
+        14,
+        14,
+        126,
+        126,
+        2
+      ],
+      "path": [
+        "flip",
+        "turn"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 10,
+      "checked": 4
+    },
+    {
+      "id": "sail",
+      "context": "A",
+      "rows": [
+        8,
+        12,
+        14,
+        15,
+        8,
+        127,
+        62
+      ],
+      "expected": [
+        40,
+        108,
+        110,
+        127,
+        96,
+        96,
+        32
+      ],
+      "actual": [
+        40,
+        108,
+        110,
+        127,
+        96,
+        96,
+        32
+      ],
+      "path": [
+        "turn",
+        "flip"
+      ],
+      "origin": "search",
+      "source": null,
+      "ok": true,
+      "calls": 12,
+      "checked": 5
+    }
+  ]
+}
