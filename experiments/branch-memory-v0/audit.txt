@@ -1,0 +1,18 @@
+events 18432
+summaries 3340
+queries 576
+opportunity 572
+('copies', 'slots') 4608
+('copies', 'distinct') 576
+('copies', 'opposite') 0
+('copies', 'oldRepresentative') 0
+('recent', 'slots') 4608
+('recent', 'distinct') 2283
+('recent', 'opposite') 392
+('recent', 'oldRepresentative') 162
+('group', 'slots') 3340
+('group', 'distinct') 3340
+('group', 'opposite') 572
+('group', 'oldRepresentative') 412
+oldLink 576
+guardHits 0 homeEntries 0
