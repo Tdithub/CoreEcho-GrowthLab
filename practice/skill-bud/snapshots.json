@@ -1,0 +1,312 @@
+[
+  {
+    "version": 2,
+    "config": {
+      "id": "bud",
+      "skills": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "maxDepth": 4
+    },
+    "events": [
+      {
+        "id": "first",
+        "goal": "a",
+        "context": "lab",
+        "input": 8,
+        "examples": [
+          [
+            0,
+            3
+          ]
+        ],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "0",
+              "2"
+            ],
+            "steps": [
+              8,
+              9,
+              27
+            ],
+            "source": null,
+            "origin": "search",
+            "ok": false
+          },
+          {
+            "path": [
+              "0",
+              "0",
+              "0"
+            ],
+            "steps": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "source": null,
+            "origin": "search",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 21,
+        "calls": 44,
+        "stop": "success",
+        "basis": []
+      },
+      {
+        "id": "again",
+        "goal": "a",
+        "context": "lab",
+        "input": 16,
+        "examples": [],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "0",
+              "0",
+              "0"
+            ],
+            "steps": [
+              16,
+              17,
+              18,
+              19
+            ],
+            "source": "first",
+            "origin": "reuse",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 1,
+        "calls": 3,
+        "stop": "success",
+        "basis": []
+      },
+      {
+        "id": "new",
+        "goal": "b",
+        "context": "lab",
+        "input": 40,
+        "examples": [
+          [
+            24,
+            28
+          ],
+          [
+            32,
+            36
+          ]
+        ],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            "steps": [
+              40,
+              41,
+              42,
+              43,
+              44
+            ],
+            "source": "again",
+            "origin": "extend",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 5,
+        "calls": 16,
+        "stop": "success",
+        "basis": []
+      }
+    ],
+    "memory": {
+      "observations": [],
+      "timeline": [
+        [
+          "practice",
+          "first"
+        ],
+        [
+          "practice",
+          "again"
+        ],
+        [
+          "practice",
+          "new"
+        ]
+      ]
+    }
+  },
+  {
+    "version": 2,
+    "config": {
+      "id": "bud",
+      "skills": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "maxDepth": 4
+    },
+    "events": [
+      {
+        "id": "first",
+        "goal": "a",
+        "context": "lab",
+        "input": 9,
+        "examples": [
+          [
+            1,
+            9
+          ]
+        ],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "2",
+              "2"
+            ],
+            "steps": [
+              9,
+              27,
+              17
+            ],
+            "source": null,
+            "origin": "search",
+            "ok": false
+          },
+          {
+            "path": [
+              "3",
+              "0"
+            ],
+            "steps": [
+              9,
+              9,
+              10
+            ],
+            "source": null,
+            "origin": "search",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 17,
+        "calls": 34,
+        "stop": "success",
+        "basis": []
+      },
+      {
+        "id": "again",
+        "goal": "a",
+        "context": "lab",
+        "input": 17,
+        "examples": [],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "3",
+              "0"
+            ],
+            "steps": [
+              17,
+              10,
+              11
+            ],
+            "source": "first",
+            "origin": "reuse",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 1,
+        "calls": 2,
+        "stop": "success",
+        "basis": []
+      },
+      {
+        "id": "new",
+        "goal": "b",
+        "context": "lab",
+        "input": 41,
+        "examples": [
+          [
+            25,
+            33
+          ],
+          [
+            33,
+            41
+          ]
+        ],
+        "budget": 2,
+        "memoryLimit": 0,
+        "attempts": [
+          {
+            "path": [
+              "3",
+              "0",
+              "3"
+            ],
+            "steps": [
+              41,
+              13,
+              14,
+              49
+            ],
+            "source": "again",
+            "origin": "extend",
+            "ok": true
+          }
+        ],
+        "ok": true,
+        "checked": 8,
+        "calls": 22,
+        "stop": "success",
+        "basis": []
+      }
+    ],
+    "memory": {
+      "observations": [],
+      "timeline": [
+        [
+          "practice",
+          "first"
+        ],
+        [
+          "practice",
+          "again"
+        ],
+        [
+          "practice",
+          "new"
+        ]
+      ]
+    }
+  }
+]

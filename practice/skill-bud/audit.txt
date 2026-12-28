@@ -1,0 +1,27 @@
+first {'cases': 512, 'passes': 437, 'exact': 409, 'attempts': 685, 'checked': 15548, 'calls': 38891, 'direct': 0, 'steps': 955}
+again {'cases': 512, 'passes': 433, 'exact': 409, 'attempts': 591, 'checked': 591, 'calls': 1170, 'direct': 409, 'steps': 955}
+retained {'cases': 409, 'passes': 409, 'exact': 409, 'attempts': 409, 'checked': 409, 'calls': 955, 'direct': 409, 'steps': 955}
+append live {'cases': 2048, 'passes': 2041, 'exact': 1963, 'attempts': 2074, 'checked': 80488, 'calls': 282350, 'direct': 1635, 'steps': 6670}
+append blank {'cases': 2048, 'passes': 2028, 'exact': 1892, 'attempts': 2105, 'checked': 228343, 'calls': 788544, 'direct': 0, 'steps': 5948}
+append dual {'cases': 2048, 'passes': 2041, 'exact': 1965, 'attempts': 2074, 'checked': 82282, 'calls': 288723, 'direct': 1642, 'steps': 6678}
+append live/blank {'gain': 73, 'loss': 2, 'both': 1890, 'callsA': 272360, 'callsB': 754264}
+append dual/live {'gain': 2, 'loss': 0, 'both': 1963, 'callsA': 280458, 'callsB': 274088}
+append-novel live {'cases': 1232, 'passes': 1225, 'exact': 1151, 'attempts': 1258, 'checked': 74803, 'calls': 268766, 'direct': 870, 'steps': 4604}
+append-novel blank {'cases': 1232, 'passes': 1212, 'exact': 1082, 'attempts': 1289, 'checked': 219069, 'calls': 769666, 'direct': 0, 'steps': 4328}
+append-novel dual {'cases': 1232, 'passes': 1225, 'exact': 1153, 'attempts': 1258, 'checked': 75677, 'calls': 272580, 'direct': 874, 'steps': 4612}
+append-novel live/blank {'gain': 69, 'loss': 0, 'both': 1082, 'callsA': 258904, 'callsB': 735572}
+append-novel dual/live {'gain': 2, 'loss': 0, 'both': 1151, 'callsA': 264410, 'callsB': 260576}
+prepend live {'cases': 2048, 'passes': 2031, 'exact': 1899, 'attempts': 2102, 'checked': 223457, 'calls': 774393, 'direct': 274, 'steps': 6018}
+prepend blank {'cases': 2048, 'passes': 2028, 'exact': 1892, 'attempts': 2105, 'checked': 228343, 'calls': 788544, 'direct': 0, 'steps': 5948}
+prepend dual {'cases': 2048, 'passes': 2043, 'exact': 1983, 'attempts': 2067, 'checked': 74357, 'calls': 255567, 'direct': 1631, 'steps': 6694}
+prepend live/blank {'gain': 11, 'loss': 4, 'both': 1888, 'callsA': 744009, 'callsB': 752531}
+prepend dual/live {'gain': 84, 'loss': 0, 'both': 1899, 'callsA': 241420, 'callsB': 744213}
+prepend-novel live {'cases': 1232, 'passes': 1215, 'exact': 1085, 'attempts': 1286, 'checked': 213790, 'calls': 753111, 'direct': 38, 'steps': 4340}
+prepend-novel blank {'cases': 1232, 'passes': 1212, 'exact': 1082, 'attempts': 1289, 'checked': 219069, 'calls': 769666, 'direct': 0, 'steps': 4328}
+prepend-novel dual {'cases': 1232, 'passes': 1227, 'exact': 1169, 'attempts': 1251, 'checked': 67218, 'calls': 238300, 'direct': 889, 'steps': 4676}
+prepend-novel live/blank {'gain': 7, 'loss': 4, 'both': 1078, 'callsA': 722823, 'callsB': 733773}
+prepend-novel dual/live {'gain': 84, 'loss': 0, 'both': 1085, 'callsA': 224193, 'callsB': 722971}
+parent strings 63 distinct novel extension outputs 114
+extended ('000', 0, [[['02', False, 'search', None], ['000', True, 'search', None]], 21, 44], [[['000', True, 'reuse', 'first']], 1, 3], '0000', [[['0000', True, 'extend', 'again']], 5, 16], [[['0000', True, 'search', None]], 85, 240])
+harm ('223', 1, [[['22', False, 'search', None], ['30', True, 'search', None]], 17, 34], [[['30', True, 'reuse', 'first']], 1, 2], '2233', [[['303', True, 'extend', 'again']], 8, 22], [[['22', True, 'search', None]], 15, 30])
+guardHits 0 homeEntries 0
