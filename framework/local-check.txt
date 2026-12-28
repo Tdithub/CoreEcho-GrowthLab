@@ -1,0 +1,5 @@
+PASS repeated skills, contiguous parts and independent verdicts
+PASS idempotence, restore, unknown, failed and foreign hints
+branch 16 [7,8,16] true
+branch 8 [7,8,16] false
+PASS temporary isolation and invalid or duplicate ranges

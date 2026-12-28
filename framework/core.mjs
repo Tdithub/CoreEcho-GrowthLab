@@ -1,5 +1,6 @@
 // Offline learning over deterministic, side-effect-free integer skills.
 import {evidenceIndex} from './evidence.mjs';
+import {branchIndex,measurements,rangeOf} from './parts.mjs';
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const integer = Number.isSafeInteger;
 const key = JSON.stringify;
@@ -8,7 +9,7 @@ function requireThat(valid, message) {
   if (!valid) throw new TypeError(message);
 }
 
-function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false,hint}) {
+function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false,hint,partHint,useParts=false}) {
   requireThat([id,goal,context].every(text) && integer(input), 'invalid episode');
   requireThat(integer(budget) && budget>0 && budget<=4096, 'invalid budget');
   requireThat(Array.isArray(examples) && examples.length<=64 && examples.every(
@@ -16,6 +17,12 @@ function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,tem
   requireThat(integer(memoryLimit)&&memoryLimit>=0&&memoryLimit<=64,'invalid memory limit');
   requireThat(typeof temporary==='boolean','invalid retention');
   const req={id,goal,context,input,examples:copy(examples),budget,memoryLimit,...(temporary?{temporary}: {})};
+  requireThat(typeof useParts==='boolean' && !(hint&&partHint),'invalid local options');
+  if(useParts)req.useParts=true;
+  if(partHint!==undefined){
+    requireThat(text(partHint?.id)&&integer(partHint.index)&&partHint.index>=0,'invalid part hint');
+    req.partHint={id:partHint.id,index:partHint.index,...rangeOf(partHint,6)};
+  }
   if(hint!==undefined){
     requireThat(text(hint?.id)&&integer(hint.index)&&hint.index>=0,'invalid hint');
     req.hint={id:hint.id,index:hint.index};
@@ -34,7 +41,7 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2,3].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat([1,2,3,4].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
   if(data.version>=2)requireThat(data.memory,'missing memory');
   return build(data.config,data.events,data.version>=2?data.memory:null);
 }
@@ -46,6 +53,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   const config={id,skills:[...skills],maxDepth};
   const episodes=new Map(), links=new Map(), learned=new Map(), lastTrial=new Map();
   const index=evidenceIndex(episodes);
+  const branches=branchIndex(episodes);
   const situation=q=>key([q.goal,q.context,q.input,q.examples]);
   let busy=false, version=2;
   function hinted(hint){
@@ -56,16 +64,26 @@ function build({id,skills,maxDepth=3},saved,memory) {
   function record(event) {
     const req=requestOf(event);
     const suggested=req.hint && hinted(req.hint);
+    if(req.partHint)branches.resolve(req.partHint);
     requireThat(!req.temporary && !episodes.has(req.id) && Array.isArray(event.attempts) &&
       event.attempts.length<=req.budget,'invalid history');
-    const tags=new Set();
+    const tags=new Set(),seenPaths=new Set();
     for (const [i,a] of event.attempts.entries()) {
       requireThat(Array.isArray(a.path) && a.path.length>0 && a.path.length<=maxDepth &&
         a.path.every(s=>config.skills.includes(s)) && Array.isArray(a.steps) &&
         a.steps.length===a.path.length+1 && a.steps.every(integer) && a.steps[0]===req.input &&
         typeof a.ok==='boolean' && (!a.ok || i===event.attempts.length-1),'invalid attempt');
+      requireThat(!seenPaths.has(key(a.path)),'duplicate attempted path');
+      seenPaths.add(key(a.path));
       for(const s of a.path) tags.add(s);
+      if(a.parts!==undefined)measurements(a.parts,a.path.length);
       if(a.origin==='search')requireThat(a.source===null,'unexpected source');
+      else if(a.origin==='part'){
+        const ref=a.partRef;
+        requireThat(text(ref?.id)&&integer(ref.index)&&ref.index>=0&&ref.id===a.source&&
+          (key(req.partHint)===key(ref)||(req.useParts&&episodes.get(ref.id)?.context===req.context))&&
+          key(branches.resolve(ref))===key(a.path),'invalid local reference');
+      }
       else if(a.origin==='hint')requireThat(suggested && req.hint.id===a.source &&
         key(suggested)===key(a.path),'invalid hint path');
       else {
@@ -77,7 +95,9 @@ function build({id,skills,maxDepth=3},saved,memory) {
     }
     requireThat(event.ok===(event.attempts.at(-1)?.ok??false),'outcome mismatch');
     episodes.set(req.id,event);
-    if(req.hint)version=3;
+    if(req.partHint||req.useParts||event.attempts.some(a=>a.parts!==undefined))version=4;
+    else if(req.hint)version=Math.max(3,version);
+    branches.record(event);
     if(event.attempts.length)lastTrial.set(situation(req),event);
     for(const s of tags) {
       if(!links.has(s))links.set(s,[]);
@@ -94,9 +114,11 @@ function build({id,skills,maxDepth=3},saved,memory) {
 
   function* candidates(req) {
     if(req.hint)yield [hinted(req.hint),req.hint.id,'hint'];
+    if(req.partHint)yield [branches.resolve(req.partHint),req.partHint.id,'part',req.partHint];
     const recent=[...learned.values()].reverse();
     for(const e of recent)if(e.goal===req.goal && e.context===req.context)
       yield [e.attempts.at(-1).path,e.id,'reuse'];
+    if(req.useParts)yield* branches.suggestions(req.context);
     for(const s of config.skills)yield [[s],null,'search'];
     for(const e of recent){
       const path=e.attempts.at(-1).path;
@@ -161,9 +183,10 @@ function build({id,skills,maxDepth=3},saved,memory) {
       const avoid=new Set();
       function* proposals(){
         const held=[];
-        for(const [path,source,origin] of compatible()){
+        for(const [path,source,origin,partRef] of compatible()){
           const steps=apply(path,req.input);
           const proposal={path:[...path],steps,source,origin};
+          if(partRef)proposal.partRef={...partRef};
           if(avoid.has(steps.at(-1)))held.push(proposal);
           else yield proposal;
         }
@@ -171,8 +194,11 @@ function build({id,skills,maxDepth=3},saved,memory) {
         yield* held;
       }
       for(const attempt of proposals()){
-        const result=attempt.steps.at(-1),ok=feedback(result);
+        const result=attempt.steps.at(-1);
+        const response=feedback(result,copy({path:attempt.path,steps:attempt.steps}));
+        const ok=typeof response==='boolean'?response:response?.ok;
         requireThat(typeof ok==='boolean','feedback must be boolean');
+        if(typeof response!=='boolean')attempt.parts=measurements(response.parts,attempt.path.length);
         attempt.ok=ok;
         const indexInEvent=event.attempts.push(attempt)-1;
         if(onAttempt){
@@ -197,6 +223,6 @@ function build({id,skills,maxDepth=3},saved,memory) {
   }
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
-    experiences:index.experiences,
+    experiences:index.experiences,local:branches.local,
     snapshot:()=>key({version,config,events:[...episodes.values()],memory:index.dump()})};
 }

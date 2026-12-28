@@ -1,4 +1,14 @@
-# GrowthLab｜主根系 0.3.1 手机候选版
+# GrowthLab｜主根系 0.4 手机候选版
+
+## 同一次经历，单项技能和配合各自留下什么
+
+不设置等级、经验值或熟练度分数。每次实践仍只存一份过程；局部视图由路径中的实际位置生成。`c.local({path:['inc'],context:'A'})` 可查每一次使用，`c.local({path:['inc','double']})` 只查按顺序连续配合的记录。支持 goal、context 和分页，返回副本，含局部输入、中间结果、输出、反馈出处和当次整体结果。先按新尝试，再按靠后的使用位置返回。重复出现不等于多份独立证据。
+
+`practice` 的反馈函数可继续返回布尔，也可接收 `(output,{path,steps})` 并返回 `{ok:false,parts:[{start:0,end:2,ok:true,source:'insert-check'}]}`。范围从0起，含起点不含终点。局部评价必须有来源；同一范围本版只接收一份。没有评价的部分保持 `null`，哪怕整件作品成功，也不自动给每一步记功。`overall` 指那次尝试的整体成败。局部反馈同时可供 onAttempt 查看，但不会额外增加全局证据票数。
+
+复用是可选的：请求 `partHint:{id,index,start,end}` 只允许引用本个体明确成功的局部；也可 `useParts:true` 让同情境中各连续片段按最近一次明确评价推荐，成功加入、失败暂从推荐中移除，原记录不删。先看显式引用、同任务成功路径，再看局部推荐，仍受当前示例和其他筛选限制。推荐不区分同一情境下的不同目标，可能误用，默认关闭。它是人工起步策略，不是已经学会了如何迁移。`partRef` 可追溯原尝试和范围。写入局部功能时快照升级到版本4，旧版快照可读，不能用旧程序读新版。
+
+见[印章实践与反例](../practice/pixel-stamps/PARTS.md)。
 
 ## 在不同枝干下找回同一次经历
 
@@ -77,4 +87,5 @@ iso /usr/local/bin/node "$SRC/knowledge-check.mjs"
 iso /usr/local/bin/node "$SRC/history-check.mjs"
 iso /usr/local/bin/node "$SRC/live-check.mjs"
 iso /usr/local/bin/node "$SRC/net-check.mjs"
+iso /usr/local/bin/node "$SRC/local-check.mjs"
 ```
