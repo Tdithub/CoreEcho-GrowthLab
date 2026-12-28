@@ -1,0 +1,13 @@
+0 lock {'cases': 6464, 'trials': 6299, 'failed': 332, 'empty': 178, 'exact': 6228, 'parentBad': 248, 'recovered': 16, 'lost': 4, 'same': 6286, 'sameBad': 16, 'partial': 79, 'candidates': 6949}
+total lock {'cases': 19392, 'trials': 18753, 'failed': 773, 'empty': 663, 'exact': 18561, 'parentBad': 872, 'recovered': 50, 'lost': 9, 'same': 18729, 'sameBad': 50, 'partial': 110, 'candidates': 20277}
+0 repair {'cases': 6464, 'trials': 6464, 'failed': 387, 'empty': 0, 'exact': 6308, 'parentBad': 248, 'recovered': 96, 'lost': 4, 'same': 6286, 'sameBad': 16, 'partial': 79, 'candidates': 203252, 'gain_lock': 80, 'loss_lock': 0, 'gain_fresh': 1665, 'loss_fresh': 10}
+total repair {'cases': 19392, 'trials': 19392, 'failed': 965, 'empty': 0, 'exact': 18911, 'parentBad': 872, 'recovered': 400, 'lost': 9, 'same': 18729, 'sameBad': 50, 'partial': 110, 'candidates': 433049, 'gain_lock': 350, 'loss_lock': 0, 'gain_fresh': 4314, 'loss_fresh': 24}
+0 fresh {'cases': 6464, 'trials': 6464, 'failed': 3166, 'empty': 0, 'exact': 4653, 'parentBad': 248, 'recovered': 103, 'lost': 1666, 'same': 707, 'sameBad': 0, 'partial': 51, 'candidates': 203252}
+total fresh {'cases': 19392, 'trials': 19392, 'failed': 8453, 'empty': 0, 'exact': 14621, 'parentBad': 872, 'recovered': 413, 'lost': 4312, 'same': 6160, 'sameBad': 2, 'partial': 71, 'candidates': 433049}
+1 lock {'cases': 6464, 'trials': 6262, 'failed': 325, 'empty': 209, 'exact': 6196, 'parentBad': 296, 'recovered': 32, 'lost': 4, 'same': 6255, 'sameBad': 32, 'partial': 31, 'candidates': 6909}
+1 repair {'cases': 6464, 'trials': 6464, 'failed': 398, 'empty': 0, 'exact': 6298, 'parentBad': 296, 'recovered': 134, 'lost': 4, 'same': 6255, 'sameBad': 32, 'partial': 31, 'candidates': 203252, 'gain_lock': 102, 'loss_lock': 0, 'gain_fresh': 1656, 'loss_fresh': 11}
+1 fresh {'cases': 6464, 'trials': 6464, 'failed': 3166, 'empty': 0, 'exact': 4653, 'parentBad': 296, 'recovered': 137, 'lost': 1652, 'same': 704, 'sameBad': 0, 'partial': 20, 'candidates': 203252}
+2 lock {'cases': 6464, 'trials': 6192, 'failed': 116, 'empty': 276, 'exact': 6137, 'parentBad': 328, 'recovered': 2, 'lost': 1, 'same': 6188, 'sameBad': 2, 'partial': 0, 'candidates': 6419}
+2 repair {'cases': 6464, 'trials': 6464, 'failed': 180, 'empty': 0, 'exact': 6305, 'parentBad': 328, 'recovered': 170, 'lost': 1, 'same': 6188, 'sameBad': 2, 'partial': 0, 'candidates': 26545, 'gain_lock': 168, 'loss_lock': 0, 'gain_fresh': 993, 'loss_fresh': 3}
+2 fresh {'cases': 6464, 'trials': 6464, 'failed': 2121, 'empty': 0, 'exact': 5315, 'parentBad': 328, 'recovered': 173, 'lost': 994, 'same': 4749, 'sameBad': 2, 'partial': 0, 'candidates': 26545}
+checked 58176 guardHits 0 homeEntries 0
