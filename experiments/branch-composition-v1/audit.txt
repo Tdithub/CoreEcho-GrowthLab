@@ -1,0 +1,6 @@
+targets 202
+one {'cases': 1616, 'abstain': 0, 'exact': 1187, 'unseen': 101808, 'right': 76347} None
+fixed {'cases': 1616, 'attempts': 1363, 'failures': 568, 'abstain': 0, 'exact': 1514, 'unseen': 100445, 'right': 94522} ('0003', 5, (8, 56), [[6, '0001', 631, False]], '0003')
+split {'cases': 1616, 'attempts': 926, 'failures': 544, 'abstain': 0, 'exact': 1534, 'unseen': 101028, 'right': 96200} ('0003', 5, (8, 56), [[0, '0001', 253, False]], '0003')
+limited {'cases': 1616, 'attempts': 799, 'failures': 470, 'abstain': 127, 'exact': 1356, 'unseen': 101089, 'right': 85315} ('0003', 5, (8, 56), [[0, '0001', 253, False]], '0003')
+guardHits 0 homeEntries 0
