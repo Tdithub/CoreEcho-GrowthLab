@@ -1,4 +1,4 @@
-# GrowthLab｜主根系的离线组合核心 0.1
+# GrowthLab｜主根系 0.2 手机候选版
 
 这是手机研究仓中可直接导入的代码入口，不依赖实验结果文件、网络、模型或旧 CoreEcho。Node 24，无第三方依赖。先落地[组合 v2](../experiments/branch-composition-v2/README.md)支持的一个方向：以过去成功的做法为候选，保留重新选择的机会。不是照搬 v2 算法，不能继承其匹配率。
 
@@ -19,6 +19,24 @@ console.log(first.attempts,next.attempts,later.recall({skill:'inc',limit:2}));
 
 首轮留下 5→6→12，恢复后无示例复用 7→8→16。`snapshot()` 返回字符串，需调用者保存；恢复只针对本核心产生的可信快照，不自动写盘或加载工具。恢复验收为序列化往返，不是断电测试。
 
+## 从旁观到实践（0.2 新增）
+
+```js
+const agent=createCore({id:'student',skills:['inc','double']});
+for(const [id,input,output] of [['a',2,6],['b',3,8]]){
+  agent.observe({...task,id,source:id,input,output});
+  agent.ingest(id);
+}
+const trial=agent.practice({...task,id:'c',input:5,memoryLimit:8},tools,y=>y===12);
+console.log(trial.attempts, agent.evidence({...task,limit:8}));
+```
+
+`observe` 暂存正向示范，`ingest` 才接入当前证据。source 是调用方指明的原始事件号，不是人名；同源重述只接入一次，同源冲突拒绝覆盖。按目标和情境分开组织，再按输入、输出、成败聚合，保留各次引用。每次实践的成败自动进入同一索引，失败只排后与这次失败输出相符的解释，不反推正确答案。示范为给定的正例，不代表反馈可靠性已学会。
+
+`memoryLimit` 默认0保留旧行为，显式设1至64时优先试符合所取证据的路径。请求中明确给出的示例是硬条件，历史只是排序依据。互斥的正例或同一输出有相反结果时，相关项标为 conflict，不作为优先依据，即使反例不在当前页面。`basis` 记录所查摘要最近的引用，并非因果归功。`evidence` 展示每条摘要的全部 refs。活动摘要有上限，原始历史、分支索引及引用仍随实践增长；未实现任意旧摘要的重新激活。旧技能仍可跨情境尝试延伸，证据过滤仅限本情境。
+
+新版恢复可导入0.1快照，写出版本2；不要用0.1读取新版快照。按摄取和实践先后重建索引并检查来源，不能防止恶意伪造。观察内容、是否摄取、何时实践仍由调用方提供。未进行电脑复验、真实作品验收或模型接入。
+
 ## 一次实践留下什么
 
 一个个体内，事件编号相同且请求相同返回原记录，不再次执行；同号不同内容拒绝。不同编号即使结果相同仍各留一次。实际尝试记录目标、情境、示例、输入、技能顺序、各步数值、来源经历编号、成败和实际开销。技能分支引用事件，不按使用次数复制经历。单项重复使用仍保留每一步。`recall` 返回副本，按新到旧限量检索。记录是操作痕迹，不是完整的自然语言经历；没有观察到的意图、感受或因果不补写。
@@ -29,10 +47,12 @@ console.log(first.attempts,next.attempts,later.recall({skill:'inc',limit:2}));
 
 ## 离线验收
 
-保留相邻 `../experiments/GC-ROOT-15/offline.mjs`（仅测试依赖）。SRC 指向本目录绝对路径，各在新的空目录执行下列命令，分别比对 check.txt、regression.txt，标准错误中守卫计数应为零。守卫是进程内检查，不是操作系统沙箱。
+保留相邻 `../experiments/GC-ROOT-15/offline.mjs`（仅测试依赖）。SRC 指向本目录绝对路径，各在新的空目录执行下列命令，分别比对同名 txt，标准错误中守卫计数应为零。守卫是进程内检查，不是操作系统沙箱。
 
 ```sh
 iso(){ env -i HOME="$PWD" USERPROFILE="$PWD" DSH_HOME="$PWD" TMPDIR="$PWD" TEMP="$PWD" TMP="$PWD" "$@"; }
 iso /usr/local/bin/node "$SRC/check.mjs"
 iso /usr/local/bin/node "$SRC/regression.mjs"
+iso /usr/local/bin/node "$SRC/knowledge-check.mjs"
+iso /usr/local/bin/node "$SRC/history-check.mjs"
 ```

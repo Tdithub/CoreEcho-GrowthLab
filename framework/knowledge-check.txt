@@ -1,0 +1,5 @@
+PASS staged selective ingestion, scope, recency, pending restore
+refs [{"kind":"observation","id":"one","source":"origin-1"},{"kind":"observation","id":"independent","source":"origin-3"}]
+PASS same-source dedup; independent sources retained in snapshot [[2,6,true],[3,8,true]]
+PASS no ingestion, other context, default and explicit zero memory [["inc"],[5,6],false]
+PASS one-shot composition, restore, positive and negative evidence [["inc","double"],[5,6,12],true]

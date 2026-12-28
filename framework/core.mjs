@@ -1,4 +1,5 @@
 // Offline learning over deterministic, side-effect-free integer skills.
+import {evidenceIndex} from './evidence.mjs';
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const integer = Number.isSafeInteger;
 const key = JSON.stringify;
@@ -7,12 +8,13 @@ function requireThat(valid, message) {
   if (!valid) throw new TypeError(message);
 }
 
-function requestOf({id,goal,context,input,examples=[],budget=1}) {
+function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0}) {
   requireThat([id,goal,context].every(text) && integer(input), 'invalid episode');
   requireThat(integer(budget) && budget>0 && budget<=4096, 'invalid budget');
   requireThat(Array.isArray(examples) && examples.length<=64 && examples.every(
     p=>Array.isArray(p) && p.length===2 && integer(p[0]) && integer(p[1])), 'invalid examples');
-  return {id,goal,context,input,examples:copy(examples),budget};
+  requireThat(integer(memoryLimit)&&memoryLimit>=0&&memoryLimit<=64,'invalid memory limit');
+  return {id,goal,context,input,examples:copy(examples),budget,memoryLimit};
 }
 
 function* chains(skills,depth) {
@@ -26,16 +28,18 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat(data.version===1 && Array.isArray(data.events),'invalid snapshot');
-  return build(data.config,data.events);
+  requireThat([1,2].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  if(data.version===2)requireThat(data.memory,'missing memory');
+  return build(data.config,data.events,data.version===2?data.memory:null);
 }
 
-function build({id,skills,maxDepth=3},saved) {
+function build({id,skills,maxDepth=3},saved,memory) {
   requireThat(text(id) && Array.isArray(skills) && skills.length>0 && skills.length<=16 &&
     skills.every(text) && new Set(skills).size===skills.length,'invalid individual or skills');
   requireThat(integer(maxDepth) && maxDepth>=1 && maxDepth<=6,'invalid depth');
   const config={id,skills:[...skills],maxDepth};
   const episodes=new Map(), links=new Map(), learned=new Map(), lastTrial=new Map();
+  const index=evidenceIndex(episodes);
   const situation=q=>key([q.goal,q.context,q.input,q.examples]);
   let busy=false;
   function record(event) {
@@ -49,6 +53,13 @@ function build({id,skills,maxDepth=3},saved) {
         a.steps.length===a.path.length+1 && a.steps.every(integer) && a.steps[0]===req.input &&
         typeof a.ok==='boolean' && (!a.ok || i===event.attempts.length-1),'invalid attempt');
       for(const s of a.path) tags.add(s);
+      if(a.origin==='search')requireThat(a.source===null,'unexpected source');
+      else {
+        const parent=episodes.get(a.source),extend=a.origin==='extend';
+        requireThat(parent?.ok && (extend || (a.origin==='reuse' &&
+          parent.goal===req.goal && parent.context===req.context)) &&
+          key(parent.attempts.at(-1).path)===key(extend?a.path.slice(0,-1):a.path),'invalid parent path');
+      }
     }
     requireThat(event.ok===(event.attempts.at(-1)?.ok??false),'outcome mismatch');
     episodes.set(req.id,event);
@@ -63,6 +74,8 @@ function build({id,skills,maxDepth=3},saved) {
     }
   }
   for(const event of saved)record(event);
+  if(memory)index.restore(memory);
+  else for(const event of saved)index.record(event.id);
 
   function* candidates(req) {
     const recent=[...learned.values()].reverse();
@@ -79,6 +92,7 @@ function build({id,skills,maxDepth=3},saved) {
   function practice(request,tools,feedback) {
     requireThat(!busy,'practice already running');
     const req=requestOf(request), prior=episodes.get(req.id);
+    requireThat(!index.has(req.id),'observation id already used');
     if(prior){
       requireThat(key(requestOf(prior))===key(req),'conflicting episode id');
       return copy(prior);
@@ -88,6 +102,10 @@ function build({id,skills,maxDepth=3},saved) {
     busy=true;
     try {
       const event={...req,attempts:[],ok:false,checked:0,calls:0,stop:'exhausted'};
+      const evidence=index.evidence({...req,limit:req.memoryLimit});
+      event.basis=evidence.map(e=>e.refs.at(-1));
+      // Consult conflict flags across the branch, even if the other item is off-page.
+      const rules=evidence.filter(a=>!a.conflict&&!req.examples.some(([x])=>x===a.input));
       const tried=new Set();
       const previous=lastTrial.get(situation(req));
       const missed=new Set(previous?.attempts.filter(a=>!a.ok).map(a=>key(a.path)));
@@ -111,17 +129,26 @@ function build({id,skills,maxDepth=3},saved) {
         }
         return steps;
       }
-      for(const [path,source,origin] of ranked()){
-        if(event.checked===4096){event.stop='search-limit';break;}
-        event.checked++;
-        if(!req.examples.every(([x,y])=>apply(path,x).at(-1)===y))continue;
+      function* compatible(){
+        const deferred=[];
+        for(const candidate of ranked()){
+          if(event.checked===4096){event.stop='search-limit';break;}
+          event.checked++;
+          const path=candidate[0];
+          if(!req.examples.every(([x,y])=>apply(path,x).at(-1)===y))continue;
+          if(rules.every(e=>(apply(path,e.input).at(-1)===e.output)===e.ok))yield candidate;
+          else deferred.push(candidate);
+        }
+        yield* deferred;
+      }
+      for(const [path,source,origin] of compatible()){
         const steps=apply(path,req.input), ok=feedback(steps.at(-1));
         requireThat(typeof ok==='boolean','feedback must be boolean');
         event.attempts.push({path:[...path],steps,source,origin,ok});
         if(ok){event.ok=true;event.stop='success';break;}
         if(event.attempts.length>=req.budget){event.stop='budget';break;}
       }
-      record(event);return copy(event);
+      record(event);index.record(event.id);return copy(event);
     } finally {busy=false;}
   }
   function recall({skill,limit=8}) {
@@ -129,5 +156,7 @@ function build({id,skills,maxDepth=3},saved) {
     const ids=links.get(skill)??[];
     return ids.slice(Math.max(0,ids.length-limit)).reverse().map(i=>copy(episodes.get(i)));
   }
-  return {practice,recall,snapshot:()=>key({version:1,config,events:[...episodes.values()]})};
+  const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
+  return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
+    snapshot:()=>key({version:2,config,events:[...episodes.values()],memory:index.dump()})};
 }
