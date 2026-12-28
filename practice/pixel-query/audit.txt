@@ -1,0 +1,22 @@
+drop 0 cases 32 asked 24 tests 160
+skip 95 1090
+first 116 2050
+random 416/3 6290/3
+matchedrandom 416/3 1900
+selected 160 2070
+fixed order range 108 160
+initial 0 choice counts [(3, 8)] skip vs selected 7 40
+initial 1 choice counts [(2, 8)] skip vs selected 28 40
+initial 2 choice counts [(1, 8)] skip vs selected 20 40
+initial 3 choice counts [(-1, 8)] skip vs selected 40 40
+drop 1 cases 24 asked 24 tests 120
+skip 55 650
+first 76 1250
+random 88 1410
+matchedrandom 88 1410
+selected 108 1360
+fixed order range 68 108
+initial 0 choice counts [(1, 8)] skip vs selected 7 28
+initial 1 choice counts [(2, 8)] skip vs selected 28 40
+initial 2 choice counts [(1, 8)] skip vs selected 20 40
+rows 256 guardHits 0 homeEntries 0
