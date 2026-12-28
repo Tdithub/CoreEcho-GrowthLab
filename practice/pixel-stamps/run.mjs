@@ -47,12 +47,21 @@ for(const [context,id,rows] of cases){
   work.push(tryOnce(learner,context,id,rows));cold.push(tryOnce(fresh(),context,id,rows));
 }
 const probe=fresh();show(probe,'A','cross',[8,8,8,127,8,8,8]);
+const beforeMiss=probe.snapshot();
 const first=tryOnce(probe,'A','first',flag);
+const afterMiss=probe.snapshot();
 const alone=tryOnce(restoreCore(probe.snapshot()),'A','alone',flag);
 show(probe,'A','extra',L);
+const shownL=probe.snapshot();
 const extra=tryOnce(probe,'A','extra-trial',flag);
 const demoOnly=cases.map(([context,id,rows])=>{
   const c=fresh();show(c,context,context+'1',L);show(c,context,context+'2',corner);
   return tryOnce(c,context,id,rows);
 });
-console.log(JSON.stringify({work,cold,contrast:[first,alone,extra],demoOnly},null,2));
+const checkpoints={studio:learner.snapshot(),beforeMiss,afterMiss,shownL,afterL:probe.snapshot()};
+if(process.argv[2]==='--checkpoint'){
+  const state=checkpoints[process.argv[3]];
+  assert.equal(typeof state,'string');
+  assert.equal(restoreCore(state).snapshot(),state);
+  console.log(state);
+}else console.log(JSON.stringify({work,cold,contrast:[first,alone,extra],demoOnly},null,2));

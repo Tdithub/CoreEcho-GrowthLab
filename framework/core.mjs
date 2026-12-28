@@ -8,13 +8,14 @@ function requireThat(valid, message) {
   if (!valid) throw new TypeError(message);
 }
 
-function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0}) {
+function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false}) {
   requireThat([id,goal,context].every(text) && integer(input), 'invalid episode');
   requireThat(integer(budget) && budget>0 && budget<=4096, 'invalid budget');
   requireThat(Array.isArray(examples) && examples.length<=64 && examples.every(
     p=>Array.isArray(p) && p.length===2 && integer(p[0]) && integer(p[1])), 'invalid examples');
   requireThat(integer(memoryLimit)&&memoryLimit>=0&&memoryLimit<=64,'invalid memory limit');
-  return {id,goal,context,input,examples:copy(examples),budget,memoryLimit};
+  requireThat(typeof temporary==='boolean','invalid retention');
+  return {id,goal,context,input,examples:copy(examples),budget,memoryLimit,...(temporary?{temporary}: {})};
 }
 
 function* chains(skills,depth) {
@@ -44,7 +45,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   let busy=false;
   function record(event) {
     const req=requestOf(event);
-    requireThat(!episodes.has(req.id) && Array.isArray(event.attempts) &&
+    requireThat(!req.temporary && !episodes.has(req.id) && Array.isArray(event.attempts) &&
       event.attempts.length<=req.budget,'invalid history');
     const tags=new Set();
     for (const [i,a] of event.attempts.entries()) {
@@ -89,7 +90,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
     for(let n=2;n<=maxDepth;n++)for(const path of chains(config.skills,n))yield [path,null,'search'];
   }
 
-  function practice(request,tools,feedback) {
+  function practice(request,tools,feedback,{onAttempt}={}) {
     requireThat(!busy,'practice already running');
     const req=requestOf(request), prior=episodes.get(req.id);
     requireThat(!index.has(req.id),'observation id already used');
@@ -97,6 +98,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
       requireThat(key(requestOf(prior))===key(req),'conflicting episode id');
       return copy(prior);
     }
+    requireThat(onAttempt===undefined || typeof onAttempt==='function','invalid attempt handler');
     requireThat(typeof feedback==='function' && config.skills.every(s=>Object.hasOwn(tools,s) &&
       typeof tools[s]==='function'),'missing skill or feedback');
     busy=true;
@@ -141,14 +143,36 @@ function build({id,skills,maxDepth=3},saved,memory) {
         }
         yield* deferred;
       }
-      for(const [path,source,origin] of compatible()){
-        const steps=apply(path,req.input), ok=feedback(steps.at(-1));
+      const avoid=new Set();
+      function* proposals(){
+        const held=[];
+        for(const [path,source,origin] of compatible()){
+          const steps=apply(path,req.input);
+          const proposal={path:[...path],steps,source,origin};
+          if(avoid.has(steps.at(-1)))held.push(proposal);
+          else yield proposal;
+        }
+        // A past rejection changes priority, not the set of allowed actions.
+        yield* held;
+      }
+      for(const attempt of proposals()){
+        const result=attempt.steps.at(-1),ok=feedback(result);
         requireThat(typeof ok==='boolean','feedback must be boolean');
-        event.attempts.push({path:[...path],steps,source,origin,ok});
+        attempt.ok=ok;
+        const indexInEvent=event.attempts.push(attempt)-1;
+        if(onAttempt){
+          const {id,goal,context,input}=req;
+          const decision=onAttempt({id,goal,context,input,index:indexInEvent,attempt:copy(attempt)});
+          requireThat([undefined,'stop','avoid-output'].includes(decision),'invalid live decision');
+          if(decision)attempt.decision=decision;
+          if(!ok && decision==='stop'){event.stop='stopped';break;}
+          if(!ok && decision==='avoid-output')avoid.add(result);
+        }
         if(ok){event.ok=true;event.stop='success';break;}
         if(event.attempts.length>=req.budget){event.stop='budget';break;}
       }
-      record(event);index.record(event.id);return copy(event);
+      if(!req.temporary){record(event);index.record(event.id);}
+      return copy(event);
     } finally {busy=false;}
   }
   function recall({skill,limit=8}) {

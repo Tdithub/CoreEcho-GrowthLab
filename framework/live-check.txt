@@ -1,0 +1,6 @@
+PASS default and undefined [[0,false],[1,false]]
+PASS live order and detached attempts [["feedback",2],["callback",0,2,false],["feedback",3],["callback",1,3,true]]
+PASS idempotent before and after restore
+PASS stop and deferred candidate fallback
+PASS temporary repeat and clean persistent state
+PASS callback error leaves no partial record and allows retry

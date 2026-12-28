@@ -1,4 +1,14 @@
-# GrowthLab｜主根系 0.2 手机候选版
+# GrowthLab｜主根系 0.3 手机候选版
+
+## 同一次实践内使用反馈（0.3 新增）
+
+依据[实时反馈原则](../docs/decisions/0007-flexible-feedback.md)。调用 `practice(req,tools,feedback,{onAttempt})` 时，在每次获得布尔反馈后、下一次选择前，回调收到 `{id,goal,context,input,index,attempt}`。`index` 从0起，`attempt` 是含技能顺序、中间值、来源和成败的副本。同步返回：
+
+- `undefined`：不干预。省略回调时与旧版一致。
+- `'avoid-output'`：本次失败后把预测出相同结果的其他做法暂放到最后，不永久否决。若只剩这些仍可尝试。不同路径可能有相同输出，避让只适合本次以结果判分的条件。预测也有调用开销，算入 calls。
+- `'stop'`：失败后结束本次尝试，已成功则仍按成功结束。不是可恢复的中途暂停。
+
+回调不能重入写操作；实时信息只在本次调用内通过回调传递，长期索引仍在整次完成后一次写入，不重复计证。请求 `temporary:true` 时可使用即时信息，但结果仅返回，不写历史和快照，也不缓存同号临时请求。异常时不提交本次经历。这里的选择由外部调用方给出，核心没有自主发明避让策略。快照仍用版本2，旧版不解释新增决策。见[跨实践续接](../practice/pixel-stamps/CONTINUE.md)。
 
 这是手机研究仓中可直接导入的代码入口，不依赖实验结果文件、网络、模型或旧 CoreEcho。Node 24，无第三方依赖。先落地[组合 v2](../experiments/branch-composition-v2/README.md)支持的一个方向：以过去成功的做法为候选，保留重新选择的机会。不是照搬 v2 算法，不能继承其匹配率。
 
@@ -55,4 +65,5 @@ iso /usr/local/bin/node "$SRC/check.mjs"
 iso /usr/local/bin/node "$SRC/regression.mjs"
 iso /usr/local/bin/node "$SRC/knowledge-check.mjs"
 iso /usr/local/bin/node "$SRC/history-check.mjs"
+iso /usr/local/bin/node "$SRC/live-check.mjs"
 ```
