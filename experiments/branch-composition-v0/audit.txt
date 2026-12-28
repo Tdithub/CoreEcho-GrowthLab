@@ -1,0 +1,3 @@
+records 4096 references 17664 end groups 44 different middles within group 9
+targets 224 first matches 176 trials 284 failed points 3604
+guardHits 0 homeEntries 0
