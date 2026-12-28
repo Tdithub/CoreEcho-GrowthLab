@@ -1,0 +1,10 @@
+learn [[["inc","double"],[5,6,12],true]]
+reuse [[["inc","double"],[7,8,16],true]]
+extend [[["inc","double","inc"],[9,10,20,21],true]]
+miss [[["inc","double"],[11,12,24],false]]
+PASS reuse extension negative-feedback history limit copies
+PASS duplicate conflict restore
+learn [[["inc"],[4,5],true]]
+continue [[["inc","double"],[13,14,28],true]]
+continue [[["inc","double"],[13,14,28],true]]
+PASS independent individuals and restored continuation

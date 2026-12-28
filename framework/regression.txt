@@ -1,0 +1,2 @@
+retry [ 'double' ] other [ 'inc' ]
+PASS failure scope, simple fallback, empty, shared links, traceable extension
