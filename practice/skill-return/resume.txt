@@ -1,0 +1,16 @@
+0 before base false 0000:true 0000:true
+0 before blind true 2000:false 0000:true
+0 before fit false 0000:true 0000:true
+0 before reject false 0000:true 0000:true
+0 after base false 0000:true 0000:true
+0 after blind true 2000:false 0000:true
+0 after fit false 0000:true 0000:true
+0 after reject false 0000:true 0000:true
+1 before base false 303:false 303:false
+1 before blind true 22:true 22:true
+1 before fit true 22:true 22:true
+1 before reject false 303:false 303:false
+1 after base false 303:false 303:false
+1 after blind true 22:true 22:true
+1 after fit true 22:true 22:true
+1 after reject true 22:true 22:true

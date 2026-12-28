@@ -1,0 +1,13 @@
+same base {'hints': 0, 'back': 410, 'later': 417, 'exact': 409, 'fix': 0, 'harm': 0, 'backHarm': 0, 'coincidence': 0}
+same blind {'hints': 512, 'back': 504, 'later': 504, 'exact': 504, 'fix': 95, 'harm': 0, 'backHarm': 0, 'coincidence': 0, 'noPrevious': 75, 'bothFit': 16, 'contradicted': 4}
+same fit {'hints': 512, 'back': 504, 'later': 504, 'exact': 504, 'fix': 95, 'harm': 0, 'backHarm': 0, 'coincidence': 0, 'noPrevious': 75, 'bothFit': 16, 'contradicted': 4}
+same reject {'hints': 79, 'back': 488, 'later': 488, 'exact': 488, 'fix': 79, 'harm': 0, 'backHarm': 0, 'coincidence': 0, 'noPrevious': 75, 'contradicted': 4}
+different base {'hints': 0, 'back': 410, 'later': 417, 'exact': 409, 'fix': 0, 'harm': 0, 'backHarm': 0, 'coincidence': 0}
+different blind {'hints': 512, 'back': 5, 'later': 413, 'exact': 405, 'fix': 0, 'harm': 4, 'backHarm': 409, 'coincidence': 5}
+different fit {'hints': 1, 'back': 410, 'later': 417, 'exact': 409, 'fix': 0, 'harm': 0, 'backHarm': 0, 'coincidence': 0}
+different reject {'hints': 1, 'back': 410, 'later': 417, 'exact': 409, 'fix': 0, 'harm': 0, 'backHarm': 0, 'coincidence': 0}
+indistinguishable alternatives {}
+other explanations after revisits {}
+continued [('old', '0000', True), ('back', '0000', True), ('later', '0000', True)]
+continued [('old', '303', False), ('back', '22', True), ('later', '22', True)]
+guardHits 0 homeEntries 0
