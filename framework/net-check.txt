@@ -1,0 +1,8 @@
+PASS pending, ingestion and source deduplication
+PASS intersected filters, skill union and pagination ["pair:0","two:1","two:0","example"]
+PASS detached views, temporary callback exclusion and restore
+PASS failed, missing, temporary and foreign references rejected
+positive [{"id":"pair","index":0},["inc","double"],20,true]
+counterexample [{"id":"pair","index":0},["inc","double"],20,false]
+nonzero-index [{"id":"two","index":1},["double"],18,true]
+PASS cross-context hints and evidence separation

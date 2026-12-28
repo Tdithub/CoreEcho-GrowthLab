@@ -1,0 +1,6 @@
+transpose none null flip 112,64,64,64,96,0,0 false
+transpose A sail turn>flip 31,17,1,0,0,0,0 true
+transpose B boot flip>turn 0,0,0,0,64,68,124 false
+mirror none null flip 112,64,64,64,96,0,0 true
+mirror A sail turn>flip 31,17,1,0,0,0,0 false
+mirror B boot flip>turn 0,0,0,0,64,68,124 false

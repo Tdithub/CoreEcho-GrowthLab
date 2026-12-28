@@ -8,14 +8,19 @@ function requireThat(valid, message) {
   if (!valid) throw new TypeError(message);
 }
 
-function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false}) {
+function requestOf({id,goal,context,input,examples=[],budget=1,memoryLimit=0,temporary=false,hint}) {
   requireThat([id,goal,context].every(text) && integer(input), 'invalid episode');
   requireThat(integer(budget) && budget>0 && budget<=4096, 'invalid budget');
   requireThat(Array.isArray(examples) && examples.length<=64 && examples.every(
     p=>Array.isArray(p) && p.length===2 && integer(p[0]) && integer(p[1])), 'invalid examples');
   requireThat(integer(memoryLimit)&&memoryLimit>=0&&memoryLimit<=64,'invalid memory limit');
   requireThat(typeof temporary==='boolean','invalid retention');
-  return {id,goal,context,input,examples:copy(examples),budget,memoryLimit,...(temporary?{temporary}: {})};
+  const req={id,goal,context,input,examples:copy(examples),budget,memoryLimit,...(temporary?{temporary}: {})};
+  if(hint!==undefined){
+    requireThat(text(hint?.id)&&integer(hint.index)&&hint.index>=0,'invalid hint');
+    req.hint={id:hint.id,index:hint.index};
+  }
+  return req;
 }
 
 function* chains(skills,depth) {
@@ -29,9 +34,9 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
-  if(data.version===2)requireThat(data.memory,'missing memory');
-  return build(data.config,data.events,data.version===2?data.memory:null);
+  requireThat([1,2,3].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  if(data.version>=2)requireThat(data.memory,'missing memory');
+  return build(data.config,data.events,data.version>=2?data.memory:null);
 }
 
 function build({id,skills,maxDepth=3},saved,memory) {
@@ -42,9 +47,15 @@ function build({id,skills,maxDepth=3},saved,memory) {
   const episodes=new Map(), links=new Map(), learned=new Map(), lastTrial=new Map();
   const index=evidenceIndex(episodes);
   const situation=q=>key([q.goal,q.context,q.input,q.examples]);
-  let busy=false;
+  let busy=false, version=2;
+  function hinted(hint){
+    const a=episodes.get(hint.id)?.attempts[hint.index];
+    requireThat(a?.ok===true,'missing or unsuccessful hint');
+    return a.path;
+  }
   function record(event) {
     const req=requestOf(event);
+    const suggested=req.hint && hinted(req.hint);
     requireThat(!req.temporary && !episodes.has(req.id) && Array.isArray(event.attempts) &&
       event.attempts.length<=req.budget,'invalid history');
     const tags=new Set();
@@ -55,6 +66,8 @@ function build({id,skills,maxDepth=3},saved,memory) {
         typeof a.ok==='boolean' && (!a.ok || i===event.attempts.length-1),'invalid attempt');
       for(const s of a.path) tags.add(s);
       if(a.origin==='search')requireThat(a.source===null,'unexpected source');
+      else if(a.origin==='hint')requireThat(suggested && req.hint.id===a.source &&
+        key(suggested)===key(a.path),'invalid hint path');
       else {
         const parent=episodes.get(a.source),extend=a.origin==='extend';
         requireThat(parent?.ok && (extend || (a.origin==='reuse' &&
@@ -64,6 +77,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
     }
     requireThat(event.ok===(event.attempts.at(-1)?.ok??false),'outcome mismatch');
     episodes.set(req.id,event);
+    if(req.hint)version=3;
     if(event.attempts.length)lastTrial.set(situation(req),event);
     for(const s of tags) {
       if(!links.has(s))links.set(s,[]);
@@ -79,6 +93,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   else for(const event of saved)index.record(event.id);
 
   function* candidates(req) {
+    if(req.hint)yield [hinted(req.hint),req.hint.id,'hint'];
     const recent=[...learned.values()].reverse();
     for(const e of recent)if(e.goal===req.goal && e.context===req.context)
       yield [e.attempts.at(-1).path,e.id,'reuse'];
@@ -182,5 +197,6 @@ function build({id,skills,maxDepth=3},saved,memory) {
   }
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
-    snapshot:()=>key({version:2,config,events:[...episodes.values()],memory:index.dump()})};
+    experiences:index.experiences,
+    snapshot:()=>key({version,config,events:[...episodes.values()],memory:index.dump()})};
 }

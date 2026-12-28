@@ -7,6 +7,57 @@ function check(condition){if(!condition)throw new TypeError('invalid or conflict
 export function evidenceIndex(episodes){
   const observations=new Map(), sources=new Map(), accepted=new Set();
   const branches=new Map(), timeline=[], outcomes=new Map();
+  // Posting lists contain only ordinals. Details stay in their original episode.
+  const points=[], postings=new Map();
+  const tag=(field,value)=>key([field,value]);
+  function link(row,ref){
+    const ordinal=points.push(ref)-1;
+    const tags=['id','goal','context'].map(k=>tag(k,row[k]));
+    if(ref.kind==='observation')tags.push(tag('source',ref.source));
+    else {
+      const attempt=row.attempts[ref.index];
+      if(attempt.source!==null)tags.push(tag('parentId',attempt.source));
+      for(const skill of new Set(attempt.path))tags.push(tag('skill',skill));
+    }
+    for(const t of tags){
+      if(!postings.has(t))postings.set(t,[]);
+      postings.get(t).push(ordinal);
+    }
+  }
+  function experiences(query={}){
+    const {skills,limit=8,offset=0}=query;
+    check(Number.isSafeInteger(limit)&&limit>=0&&limit<=64&&Number.isSafeInteger(offset)&&offset>=0);
+    check(skills===undefined || (Array.isArray(skills)&&skills.every(text)));
+    const fields=['id','goal','context','source','parentId'].filter(k=>query[k]!==undefined);
+    check(fields.every(k=>text(query[k])));
+    if(!limit)return [];
+    const list=(field,v)=>postings.get(tag(field,v))??[];
+    const skillSet=skills && new Set(skills);
+    if(skillSet?.size===0)return [];
+    // Merge newest-first, consuming all matching references to a point at once.
+    const queues=fields.length ? [fields.map(k=>list(k,query[k])).sort((a,b)=>a.length-b.length)[0]]
+      : skillSet ? [...skillSet].map(s=>list('skill',s)) : null;
+    const cursors=queues?.map(q=>q.length-1), found=[];
+    let ordinal=points.length,skip=offset;
+    while(found.length<limit){
+      if(queues){
+        ordinal=-1;
+        for(let i=0;i<queues.length;i++)if(cursors[i]>=0)ordinal=Math.max(ordinal,queues[i][cursors[i]]);
+        if(ordinal<0)break;
+        for(let i=0;i<queues.length;i++)if(queues[i][cursors[i]]===ordinal)cursors[i]--;
+      }else if(--ordinal<0)break;
+      const ref=points[ordinal], observation=ref.kind==='observation';
+      const row=observation?observations.get(ref.id):episodes.get(ref.id);
+      const a=observation?null:row.attempts[ref.index];
+      if(fields.some(k=>(k==='parentId'?a?.source:row[k])!==query[k]))continue;
+      if(skillSet&&!a?.path.some(s=>skillSet.has(s)))continue;
+      if(skip){skip--;continue;}
+      const {goal,context,input}=row;
+      found.push(observation?{...ref,goal,context,input,output:row.output,ok:true}:
+        {...ref,goal,context,input,...structuredClone(a),parentId:a.source,output:a.steps.at(-1),basis:structuredClone(row.basis??[])});
+    }
+    return found;
+  }
   function observe({id,source,goal,context,input,output}){
     check([id,source,goal,context].every(text) && [input,output].every(Number.isSafeInteger));
     check(!episodes.has(id));
@@ -19,6 +70,7 @@ export function evidenceIndex(episodes){
     return structuredClone(row);
   }
   function add(row,output,ok,ref){
+    link(row,ref);
     const scope=contextOf(row),signature=key([row.input,output,ok]);
     if(!branches.has(scope))branches.set(scope,{all:new Map(),recent:[]});
     const {all:group,recent}=branches.get(scope);
@@ -70,6 +122,6 @@ export function evidenceIndex(episodes){
     }
     check(ids.next().done);
   }
-  return {observe,ingest,record,evidence,restore,has:id=>observations.has(id),
+  return {observe,ingest,record,evidence,experiences,restore,has:id=>observations.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
 }
