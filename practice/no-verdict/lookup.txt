@@ -1,0 +1,26 @@
+192 paired settings per policy; descriptive counts. Zero-based half-open phases; no goal before 32.
+all phase trials rule_flip_hits feedback_flip_hits
+0:32 6144 - -
+32:40 1536 1437 1437
+40:64 4608 4479 4479
+64:72 1536 24 1512
+72:96 4608 507 4101
+32:40 chosen_pair_before_update seen unseen
+ever 1437 99
+retained 1437 99
+frozen_never_seen_x_both_actions total correct wrong unknown
+4 1812 0 0 1812
+32 60 0 0 60
+recent12 phase trials rule_flip_hits feedback_flip_hits
+0:32 6144 - -
+32:40 1536 1146 1146
+40:64 4608 3393 3393
+64:72 1536 573 963
+72:96 4608 3384 1224
+32:40 chosen_pair_before_update seen unseen
+ever 1413 123
+retained 924 612
+frozen_never_seen_x_both_actions total correct wrong unknown
+4 1812 0 0 1812
+32 60 0 0 60
+guard hits [] empty cwd True
