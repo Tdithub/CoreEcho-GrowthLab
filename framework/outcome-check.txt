@@ -1,0 +1,6 @@
+PASS unlabelled observation and known lookup
+PASS desired match and mismatch stay descriptive
+PASS same id and restore do not replay tools
+PASS conflicting observations are not suggested
+PASS temporary outcome is returned but not stored
+PASS individuals stay separate and old verdict indexes stay empty

@@ -1,0 +1,247 @@
+{
+  "initial": {
+    "version": 6,
+    "config": {
+      "id": "color",
+      "skills": [
+        "a",
+        "b"
+      ],
+      "maxDepth": 3
+    },
+    "events": [],
+    "memory": {
+      "observations": [],
+      "timeline": [
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "cool",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              9324693
+            ],
+            "output": 9324693,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "light",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "b"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              16424609
+            ],
+            "output": 16424609,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "both",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a",
+              "b"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              9324693,
+              13083071
+            ],
+            "output": 13083071,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ]
+      ]
+    }
+  },
+  "continued": {
+    "version": 6,
+    "config": {
+      "id": "color",
+      "skills": [
+        "a",
+        "b"
+      ],
+      "maxDepth": 3
+    },
+    "events": [],
+    "memory": {
+      "observations": [],
+      "timeline": [
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "cool",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              9324693
+            ],
+            "output": 9324693,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "light",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "b"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              16424609
+            ],
+            "output": 16424609,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "both",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a",
+              "b"
+            ],
+            "desired": null,
+            "steps": [
+              16007768,
+              9324693,
+              13083071
+            ],
+            "output": 13083071,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "repeat",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a"
+            ],
+            "desired": 9324693,
+            "steps": [
+              16007768,
+              9324693
+            ],
+            "output": 9324693,
+            "ok": null,
+            "prior": "known",
+            "expected": 9324693,
+            "different": false,
+            "met": true
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "miss",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a"
+            ],
+            "desired": 16775657,
+            "steps": [
+              16007768,
+              9324693
+            ],
+            "output": 9324693,
+            "ok": null,
+            "prior": "known",
+            "expected": 9324693,
+            "different": false,
+            "met": false
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "shift",
+            "context": "palette",
+            "input": 16007768,
+            "path": [
+              "a"
+            ],
+            "desired": 5982900,
+            "steps": [
+              16007768,
+              5982900
+            ],
+            "output": 5982900,
+            "ok": null,
+            "prior": "known",
+            "expected": 9324693,
+            "different": true,
+            "met": true
+          }
+        ]
+      ]
+    }
+  }
+}

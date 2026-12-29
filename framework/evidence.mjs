@@ -4,7 +4,7 @@ const contextOf=e=>key([e.goal,e.context]);
 const text=s=>typeof s==='string' && s.trim().length>0;
 function check(condition){if(!condition)throw new TypeError('invalid or conflicting observation');}
 
-export function evidenceIndex(episodes){
+export function evidenceIndex(episodes,raw){
   const observations=new Map(), sources=new Map(), accepted=new Set();
   const branches=new Map(), timeline=[], outcomes=new Map();
   // Posting lists contain only ordinals. Details stay in their original episode.
@@ -20,12 +20,16 @@ export function evidenceIndex(episodes){
     const ordinal=points.push(ref)-1;
     const tags=['id','goal','context'].map(k=>tag(k,row[k]));
     const scope=contextOf(row),a=ref.kind==='practice'?row.attempts[ref.index]:null;
-    const output=a?a.steps.at(-1):row.output,ok=a?a.ok:true;
+    const output=a?a.steps.at(-1):row.output,ok=a?a.ok:ref.kind==='outcome'?null:true;
     tags.push(tag('input',row.input),tag('output',output),tag('ok',ok));
     if(ok)anchor(row,row.input,output);
-    if(!byScope.has(scope))byScope.set(scope,[]);
-    byScope.get(scope).push(ref);
-    if(ref.kind==='observation')tags.push(tag('source',ref.source));
+    if(ref.kind!=='outcome'){
+      if(!byScope.has(scope))byScope.set(scope,[]);
+      byScope.get(scope).push(ref);
+    }
+    if(ref.kind==='outcome'){
+      for(const skill of new Set(row.path))tags.push(tag('skill',skill));
+    }else if(ref.kind==='observation')tags.push(tag('source',ref.source));
     else {
       const attempt=row.attempts[ref.index];
       if(attempt.source!==null)tags.push(tag('parentId',attempt.source));
@@ -37,6 +41,7 @@ export function evidenceIndex(episodes){
     }
   }
   function detail(ref){
+    if(ref.kind==='outcome')return structuredClone(raw.get(ref.id));
     if(ref.kind==='observation')return {...observations.get(ref.id),kind:ref.kind,ok:true};
     const row=episodes.get(ref.id),a=row.attempts[ref.index];
     return {...ref,goal:row.goal,context:row.context,input:row.input,...structuredClone(a),
@@ -46,7 +51,7 @@ export function evidenceIndex(episodes){
     const fields=['input','output','ok','goal','context'].filter(k=>query[k]!==undefined);
     const lists=fields.map(k=>{
       const v=query[k];
-      check(k==='ok'?typeof v==='boolean':k==='input'||k==='output'?Number.isSafeInteger(v):text(v));
+      check(k==='ok'?(v===null||typeof v==='boolean'):k==='input'||k==='output'?Number.isSafeInteger(v):text(v));
       return postings.get(tag(k,v))??[];
     }).sort((a,b)=>a.length-b.length);
     const {skills=[]}=query;
@@ -113,8 +118,8 @@ export function evidenceIndex(episodes){
         for(let i=0;i<queues.length;i++)if(queues[i][cursors[i]]===ordinal)cursors[i]--;
       }else if(--ordinal<0)break;
       const ref=points[ordinal], observation=ref.kind==='observation';
-      const row=observation?observations.get(ref.id):episodes.get(ref.id);
-      const a=observation?null:row.attempts[ref.index];
+      const row=observation?observations.get(ref.id):ref.kind==='outcome'?raw.get(ref.id):episodes.get(ref.id);
+      const a=observation?null:ref.kind==='outcome'?row:row.attempts[ref.index];
       if(fields.some(k=>(k==='parentId'?a?.source:row[k])!==query[k]))continue;
       if(skillSet&&!a?.path.some(s=>skillSet.has(s)))continue;
       if(skip){skip--;continue;}
@@ -124,7 +129,7 @@ export function evidenceIndex(episodes){
   }
   function observe({id,source,goal,context,input,output}){
     check([id,source,goal,context].every(text) && [input,output].every(Number.isSafeInteger));
-    check(!episodes.has(id));
+    check(!episodes.has(id)&&!raw.has(id));
     const row={id,source,goal,context,input,output};
     const old=observations.get(id),origin=sources.get(source);
     if(old)check(key(old)===key(row));
@@ -176,11 +181,16 @@ export function evidenceIndex(episodes){
       return {...structuredClone(item),conflict};
     });
   }
+  function addOutcome(row){
+    check(!episodes.has(row.id)&&!observations.has(row.id));
+    raw.add(row);link(row,{kind:'outcome',id:row.id});timeline.push(['outcome',row]);
+  }
   function restore(data){
     for(const row of data.observations)observe(row);
     const ids=episodes.keys();
     for(const [kind,id] of data.timeline){
       if(kind==='ingest')check(ingest(id));
+      else if(kind==='outcome')addOutcome(id);
       else {
         check(kind==='practice' && ids.next().value===id);
         const e=episodes.get(id);
@@ -191,6 +201,6 @@ export function evidenceIndex(episodes){
     }
     check(ids.next().done);
   }
-  return {observe,ingest,record,evidence,experiences,associate,facts,related,restore,has:id=>observations.has(id),
+  return {observe,ingest,record,addOutcome,evidence,experiences,associate,facts,related,restore,has:id=>observations.has(id)||raw.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
 }

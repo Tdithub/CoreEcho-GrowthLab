@@ -1,4 +1,21 @@
-# GrowthLab｜主根系 0.6 手机候选版
+# GrowthLab｜主根系 0.7 手机候选版
+
+## 先有经历，后来才有目标
+
+从[无判分实验](../practice/no-verdict/README.md)引入最小的精确经验复用。新入口 `act` 与原 `practice` 并存；后者仍需明确反馈。新入口只要求情境、输入、动作路径和唯一事件号。动作由调用方提供，核心不提前知道输出，也不把观察当作外部真值。
+
+```js
+const c=createCore({id:'demo',skills:['inc','double']});
+const tools={inc:x=>x+1,double:x=>2*x};
+const here={context:'A',input:5};
+c.act({...here,id:'first',path:['double']},tools);
+const [path]=c.suggest({...here,desired:10});
+if(path)c.act({...here,id:'second',path,desired:10},tools);
+```
+
+`expect` 按同情境、同输入、同路径返回 unknown / known / conflict。known 仅表示历史中只有一种观察值，不保证今后正确。`act` 保存当时预期、实际操作与结果；different 是是否偏离预期，met 是是否符合可选目标，缺依据用 null，ok 始终为 null。`suggest` 只返回见过且没有矛盾的匹配做法；未见过的组合不猜。暂不自动消解冲突、合成新动作或迁移到陌生输入。
+
+`experiences`、`associate({ok:null})` 可以查回这些经历，未判定的动作不自动进入成败票数、已掌握路径或技能评分。持久记录按同一时间线保存，快照版本6，旧快照可读；同号同请求不会重做。`temporary:true` 不写入且不保证重复请求幂等。工具须为同步无副作用的安全整数纯函数。见[调色实践](../practice/color-outcome/README.md)。
 
 ## 经验关联与按需展开
 
@@ -116,4 +133,5 @@ iso /usr/local/bin/node "$SRC/net-check.mjs"
 iso /usr/local/bin/node "$SRC/local-check.mjs"
 iso /usr/local/bin/node "$SRC/revise-check.mjs"
 iso /usr/local/bin/node "$SRC/associate-check.mjs"
+iso /usr/local/bin/node "$SRC/outcome-check.mjs"
 ```

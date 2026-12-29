@@ -2,6 +2,7 @@
 import {evidenceIndex} from './evidence.mjs';
 import {branchIndex,measurements,rangeOf} from './parts.mjs';
 import {variants} from './revisions.mjs';
+import {outcomeMemory} from './outcomes.mjs';
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const integer = Number.isSafeInteger;
 const key = JSON.stringify;
@@ -44,7 +45,8 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2,3,4,5].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat([1,2,3,4,5,6].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  if(data.version<6)requireThat(!data.memory?.timeline?.some(([kind])=>kind==='outcome'),'invalid outcome version');
   if(data.version<5)requireThat(!data.events.some(e=>e.revise),'invalid revision version');
   if(data.version>=2)requireThat(data.memory,'missing memory');
   return build(data.config,data.events,data.version>=2?data.memory:null);
@@ -56,7 +58,8 @@ function build({id,skills,maxDepth=3},saved,memory) {
   requireThat(integer(maxDepth) && maxDepth>=1 && maxDepth<=6,'invalid depth');
   const config={id,skills:[...skills],maxDepth};
   const episodes=new Map(), links=new Map(), learned=new Map(), lastTrial=new Map();
-  const index=evidenceIndex(episodes);
+  const raw=outcomeMemory(config);
+  const index=evidenceIndex(episodes,raw);
   const branches=branchIndex(episodes);
   const situation=q=>key([q.goal,q.context,q.input,q.examples]);
   let busy=false, version=2;
@@ -301,8 +304,18 @@ function build({id,skills,maxDepth=3},saved,memory) {
   function related(ref,tools,input){
     return readOnly(()=>index.related(input,probe(ref,tools)(input)));
   }
+  function act(request,tools){
+    return readOnly(()=>{
+      const req=copy(request);
+      requireThat(!episodes.has(req.id)&&(!index.has(req.id)||raw.has(req.id)),'id already used');
+      const row=raw.prepare(req,tools);
+      if(!req.temporary&&!raw.has(req.id))index.addOutcome(row);
+      return copy(row);
+    });
+  }
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
     experiences:index.experiences,local:branches.local,associate:index.associate,related,review,
-    snapshot:()=>key({version,config,events:[...episodes.values()],memory:index.dump()})};
+    act,expect:raw.expect,suggest:raw.suggest,
+    snapshot:()=>key({version:raw.active()?6:version,config,events:[...episodes.values()],memory:index.dump()})};
 }
