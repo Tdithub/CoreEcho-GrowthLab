@@ -1,0 +1,29 @@
+{"mark":"p","gap":1,"label":"direct","direct":"p","deep":"p","steps":1}
+{"mark":"p","gap":1,"label":"left","direct":"-","deep":"p","steps":2}
+{"mark":"p","gap":1,"label":"right","direct":"-","deep":"q","steps":2}
+{"mark":"p","gap":1,"label":"shared","direct":"-","deep":"pq","steps":5}
+{"mark":"p","gap":1,"label":"unlinked","direct":"-","deep":"-","steps":0}
+{"mark":"p","gap":32,"label":"direct","direct":"p","deep":"p","steps":1}
+{"mark":"p","gap":32,"label":"left","direct":"-","deep":"p","steps":2}
+{"mark":"p","gap":32,"label":"right","direct":"-","deep":"q","steps":2}
+{"mark":"p","gap":32,"label":"shared","direct":"-","deep":"pq","steps":5}
+{"mark":"p","gap":32,"label":"unlinked","direct":"-","deep":"-","steps":0}
+{"mark":"q","gap":1,"label":"direct","direct":"q","deep":"q","steps":1}
+{"mark":"q","gap":1,"label":"left","direct":"-","deep":"p","steps":2}
+{"mark":"q","gap":1,"label":"right","direct":"-","deep":"q","steps":2}
+{"mark":"q","gap":1,"label":"shared","direct":"-","deep":"pq","steps":5}
+{"mark":"q","gap":1,"label":"unlinked","direct":"-","deep":"-","steps":0}
+{"mark":"q","gap":32,"label":"direct","direct":"q","deep":"q","steps":1}
+{"mark":"q","gap":32,"label":"left","direct":"-","deep":"p","steps":2}
+{"mark":"q","gap":32,"label":"right","direct":"-","deep":"q","steps":2}
+{"mark":"q","gap":32,"label":"shared","direct":"-","deep":"pq","steps":5}
+{"mark":"q","gap":32,"label":"unlinked","direct":"-","deep":"-","steps":0}
+without bridge a no match
+without bridge b no match
+{"s":"a","extra":0,"counts":[2,1],"pick":"a"}
+{"s":"a","extra":1,"counts":[2,2],"pick":"-"}
+{"s":"a","extra":2,"counts":[2,3],"pick":"b"}
+{"s":"b","extra":0,"counts":[1,2],"pick":"b"}
+{"s":"b","extra":1,"counts":[2,2],"pick":"-"}
+{"s":"b","extra":2,"counts":[3,2],"pick":"a"}
+cycle: one old step, no replay
