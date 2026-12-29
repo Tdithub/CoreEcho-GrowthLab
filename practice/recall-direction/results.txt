@@ -1,0 +1,13 @@
+initial {"idle":"-","recent":"b","whole":"-","any":"-","local":"-"}
+continued {"idle":"-","recent":"a","whole":"-","any":"-","local":"-"}
+same {"idle":"-","recent":"b","whole":"-","any":"a","local":"a"}
+cross {"idle":"-","recent":"b","whole":"-","any":"b","local":"b"}
+reverse-same {"idle":"-","recent":"a","whole":"-","any":"a","local":"a"}
+reverse-cross {"idle":"-","recent":"a","whole":"-","any":"b","local":"b"}
+missing {"idle":"-","recent":"b","whole":"-","any":"-","local":"-"}
+other {"idle":"-","recent":"b","whole":"-","any":"ab","local":"a"}
+ambiguous {"idle":"-","recent":"b","whole":"-","any":"ab","local":"ab"}
+cue {"end":"a","active":"b","interrupted":"-"}
+cue {"end":"b","active":"a","interrupted":"-"}
+probe {"switched":false,"skill":"a","observed":2773682,"actual":2773682}
+probe {"switched":true,"skill":"a","observed":2773682,"actual":9873597}
