@@ -1,0 +1,15 @@
+archive 0 open 21 no prior 21
+archive 1 open 5 no prior 5
+archive 2 open 5 no prior 5
+archive 3 open 5 no prior 5
+archive 4 open 7 no prior 7
+archive 5 open 12 no prior 12
+archive 6 open 10 no prior 7
+archive 7 open 14 no prior 13
+main {'queries': 344, 'eligible': 79, 'excluded': 425, 'overfull': 25, 'any': 66, 'lookupOps': 968, 'randomExpected': Fraction(16, 1), 'recentReads': 688, 'recentLinks': 26, 'recentGood': 16, 'recentGap': 15, 'recentHit': 16, 'recentSilent': 320, 'linkReads': 166, 'linkLinks': 101, 'linkGood': 67, 'linkGap': 63, 'linkHit': 61, 'linkSilent': 278, 'scanReads': 3322, 'scanLinks': 143, 'scanGood': 79, 'scanGap': 75, 'scanHit': 66, 'scanSilent': 278, 'reverseReads': 166, 'reverseLinks': 101, 'reverseGood': 67, 'reverseGap': 63, 'reverseHit': 59, 'reverseSilent': 278}
+length4 {'queries': 2048, 'eligible': 0, 'excluded': 0, 'overfull': 124, 'any': 0, 'lookupOps': 8192, 'randomExpected': Fraction(0, 1), 'recentReads': 4096, 'recentLinks': 111, 'recentGood': 0, 'recentGap': 0, 'recentHit': 0, 'recentSilent': 1940, 'linkReads': 642, 'linkLinks': 329, 'linkGood': 0, 'linkGap': 0, 'linkHit': 0, 'linkSilent': 1838, 'scanReads': 20224, 'scanLinks': 663, 'scanGood': 0, 'scanGap': 0, 'scanHit': 0, 'scanSilent': 1838, 'reverseReads': 642, 'reverseLinks': 329, 'reverseGood': 0, 'reverseGap': 0, 'reverseHit': 0, 'reverseSilent': 1838}
+examples {'miss': (0, '100', [56, 44], [56, 44], [16]), 'false': (0, '100', 44, 1, 0, 25), 'hit': (0, '122', [26], [26], [26])}
+unseen change at 63 invalidates previously exact links 67
+checked 344 guardHits 0 homeEntries 0
+one additional trial main {'pairs': 101, 'internalComparisons': 36783, 'noDisagreement': 10, 'fixedRejected': 34, 'fixedFalseRemaining': 0, 'selectedRejected': 34, 'selectedFalseRemaining': 0, 'randomRejected': Fraction(1983, 61)}
+one additional trial length4 {'pairs': 329, 'internalComparisons': 237168, 'noDisagreement': 0, 'fixedRejected': 321, 'fixedFalseRemaining': 8, 'selectedRejected': 329, 'selectedFalseRemaining': 0, 'randomRejected': Fraction(19300, 61)}
