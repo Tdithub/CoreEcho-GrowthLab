@@ -1,0 +1,6 @@
+linear 0 midpoint 7549a5 tests 36 errors 0 30 exact 36 12
+linear 1 midpoint 7549a5 tests 36 errors 0 30 exact 36 12
+curve 0 midpoint 81499d tests 36 errors 546 180 exact 0 0
+curve 1 midpoint 81499d tests 36 errors 546 180 exact 0 0
+hidden 0 unresolved
+hidden 1 unresolved
