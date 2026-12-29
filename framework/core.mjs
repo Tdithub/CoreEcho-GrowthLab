@@ -266,8 +266,43 @@ function build({id,skills,maxDepth=3},saved,memory) {
     const ids=links.get(skill)??[];
     return ids.slice(Math.max(0,ids.length-limit)).reverse().map(i=>copy(episodes.get(i)));
   }
+  function probe(ref,tools){
+    requireThat(text(ref?.id)&&integer(ref.index)&&ref.index>=0,'invalid probe');
+    const path=hinted(ref);
+    return input=>{
+      requireThat(integer(input),'invalid probe input');
+      let x=input;
+      for(const skill of path){
+        requireThat(Object.hasOwn(tools,skill)&&typeof tools[skill]==='function','missing skill');
+        x=tools[skill](x);requireThat(integer(x),'invalid prediction');
+      }
+      return x;
+    };
+  }
+  function readOnly(fn){
+    requireThat(!busy,'practice already running');busy=true;
+    try{return fn();}finally{busy=false;}
+  }
+  function review(ref,tools,{goal,context}){
+    requireThat(text(goal)&&text(context),'invalid review scope');
+    return readOnly(()=>{
+      const predict=probe(ref,tools),cache=new Map(),checks=[];
+      let conflict=false;
+      for(const fact of index.facts({goal,context})){
+        if(!cache.has(fact.input))cache.set(fact.input,predict(fact.input));
+        const prediction=cache.get(fact.input);
+        const consistent=(prediction===fact.output)===fact.ok;
+        if(!consistent)conflict=true;
+        checks.push({...fact,prediction,consistent});
+      }
+      return {status:conflict?'conflict':checks.length?'compatible':'unknown',checks};
+    });
+  }
+  function related(ref,tools,input){
+    return readOnly(()=>index.related(input,probe(ref,tools)(input)));
+  }
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
-    experiences:index.experiences,local:branches.local,
+    experiences:index.experiences,local:branches.local,associate:index.associate,related,review,
     snapshot:()=>key({version,config,events:[...episodes.values()],memory:index.dump()})};
 }

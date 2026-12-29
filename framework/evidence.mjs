@@ -9,10 +9,22 @@ export function evidenceIndex(episodes){
   const branches=new Map(), timeline=[], outcomes=new Map();
   // Posting lists contain only ordinals. Details stay in their original episode.
   const points=[], postings=new Map();
+  const byScope=new Map(),anchors=new Map();
   const tag=(field,value)=>key([field,value]);
+  function anchor(row,x,y){
+    const signature=key([x,y]),scope=contextOf(row);
+    if(!anchors.has(signature))anchors.set(signature,new Map());
+    anchors.get(signature).set(scope,{goal:row.goal,context:row.context});
+  }
   function link(row,ref){
     const ordinal=points.push(ref)-1;
     const tags=['id','goal','context'].map(k=>tag(k,row[k]));
+    const scope=contextOf(row),a=ref.kind==='practice'?row.attempts[ref.index]:null;
+    const output=a?a.steps.at(-1):row.output,ok=a?a.ok:true;
+    tags.push(tag('input',row.input),tag('output',output),tag('ok',ok));
+    if(ok)anchor(row,row.input,output);
+    if(!byScope.has(scope))byScope.set(scope,[]);
+    byScope.get(scope).push(ref);
     if(ref.kind==='observation')tags.push(tag('source',ref.source));
     else {
       const attempt=row.attempts[ref.index];
@@ -23,6 +35,60 @@ export function evidenceIndex(episodes){
       if(!postings.has(t))postings.set(t,[]);
       postings.get(t).push(ordinal);
     }
+  }
+  function detail(ref){
+    if(ref.kind==='observation')return {...observations.get(ref.id),kind:ref.kind,ok:true};
+    const row=episodes.get(ref.id),a=row.attempts[ref.index];
+    return {...ref,goal:row.goal,context:row.context,input:row.input,...structuredClone(a),
+      parentId:a.source,output:a.steps.at(-1),basis:structuredClone(row.basis??[])};
+  }
+  function associate(query={}){
+    const fields=['input','output','ok','goal','context'].filter(k=>query[k]!==undefined);
+    const lists=fields.map(k=>{
+      const v=query[k];
+      check(k==='ok'?typeof v==='boolean':k==='input'||k==='output'?Number.isSafeInteger(v):text(v));
+      return postings.get(tag(k,v))??[];
+    }).sort((a,b)=>a.length-b.length);
+    const {skills=[]}=query;
+    check(Array.isArray(skills)&&skills.every(text));
+    const preferred=[...new Set(skills)].map(s=>postings.get(tag('skill',s))??[]);
+    const length=lists[0]?.length??points.length;
+    function contains(list,n){
+      let lo=0,hi=list.length;
+      while(lo<hi){const mid=Math.floor((lo+hi)/2);if(list[mid]<n)lo=mid+1;else hi=mid;}
+      return list[lo]===n;
+    }
+    // Postings are append-only. Freeze the end, not a copy of the archive.
+    return (function*(){
+      for(const priority of preferred.length?[true,false]:[false]){
+        for(let i=length-1;i>=0;i--){
+          const n=lists.length?lists[0][i]:i;
+          if(!lists.every(list=>contains(list,n)))continue;
+          if(priority!==preferred.some(list=>contains(list,n)))continue;
+          yield detail(points[n]);
+        }
+      }
+    })();
+  }
+  function* facts(scope){
+    for(const ref of byScope.get(contextOf(scope))??[]){
+      if(ref.kind==='example'){
+        const [input,output]=episodes.get(ref.id).examples[ref.index];
+        yield {input,output,ok:true,ref:{...ref}};
+      }else{
+        const {input,output,ok}=detail(ref);
+        yield {input,output,ok,ref:{...ref}};
+      }
+    }
+  }
+  function related(input,output){
+    const bucket=anchors.get(key([input,output]));
+    const size=bucket?.size??0;
+    return (function*(){
+      if(!size)return;
+      let left=size;
+      for(const item of bucket.values()){yield {...item};if(!--left)return;}
+    })();
   }
   function experiences(query={}){
     const {skills,limit=8,offset=0}=query;
@@ -52,9 +118,7 @@ export function evidenceIndex(episodes){
       if(fields.some(k=>(k==='parentId'?a?.source:row[k])!==query[k]))continue;
       if(skillSet&&!a?.path.some(s=>skillSet.has(s)))continue;
       if(skip){skip--;continue;}
-      const {goal,context,input}=row;
-      found.push(observation?{...ref,goal,context,input,output:row.output,ok:true}:
-        {...ref,goal,context,input,...structuredClone(a),parentId:a.source,output:a.steps.at(-1),basis:structuredClone(row.basis??[])});
+      found.push(detail(ref));
     }
     return found;
   }
@@ -93,6 +157,11 @@ export function evidenceIndex(episodes){
   }
   function record(id){
     const row=episodes.get(id);check(row && !observations.has(id));
+    const scope=contextOf(row);
+    if(!byScope.has(scope))byScope.set(scope,[]);
+    row.examples.forEach(([x,y],index)=>{
+      anchor(row,x,y);byScope.get(scope).push({kind:'example',id,index});
+    });
     row.attempts.forEach((a,index)=>add(row,a.steps.at(-1),a.ok,{kind:'practice',id,index}));
     timeline.push(['practice',id]);
   }
@@ -122,6 +191,6 @@ export function evidenceIndex(episodes){
     }
     check(ids.next().done);
   }
-  return {observe,ingest,record,evidence,experiences,restore,has:id=>observations.has(id),
+  return {observe,ingest,record,evidence,experiences,associate,facts,related,restore,has:id=>observations.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
 }

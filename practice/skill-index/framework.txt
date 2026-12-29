@@ -1,0 +1,4 @@
+archive 0, path 100: compatible ids [ 56, 44, 16 ]
+{ checked: 344, read: 230, linked: 143 }
+scope b 0 linked false old compatible new conflict
+scope b 1 linked true old conflict new compatible

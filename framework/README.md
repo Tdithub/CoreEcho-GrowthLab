@@ -1,4 +1,22 @@
-# GrowthLab｜主根系 0.5 手机候选版
+# GrowthLab｜主根系 0.6 手机候选版
+
+## 经验关联与按需展开
+
+新接口都是显式、只读的。`practice` 不会因为查阅自动运行。经历只保存一次，索引在恢复时从原记录重建，不升级快照版本。
+
+- `const it=c.associate({skills:['turn'],context:'A'})`：`it.next()` 逐条取得副本，随时可停、可继续。创建时固定末端，新记录用新查询。input、output、ok、goal、context 是精确条件，skills 只让相关技能优先，随后仍返回其他符合条件的点。与原 experiences 的技能硬筛不同。相同尝试命中多项只出现一次。能越过近期64项不代表每次都应全读；按需生成不保证少查索引，软排序最坏需两遍。
+- `c.related({id,index},tools,input)`：给一条本个体成功尝试和一个观察输入，试算其输出，按输入输出索引逐个返回曾有相同示范或成功结果的目标与情境，同一分支只列一次。该入口不主动找只有失败且无示范的分支；可用 `associate({ok:false})` 从失败出发另找。没有精确匹配不等于没有联系。
+- `c.review({id,index},tools,{goal,context})`：在一个指定分支复核已摄取观察、示例和实际成败。返回 `checks` 及 `unknown`（无材料）、`conflict`（有不符）或 `compatible`（未发现矛盾）。失败只要求不重现那次错误。检查项数不是独立证据数；即使只有失败也可能相容。当前假设确定性、同一工具语义和可靠反馈。复核会遍历该分支，不能将耗时等同于候选数量。
+
+```js
+const ref={id:'repeat',index:0}; // 来自已恢复个体的实际成功尝试
+const scopes=c.related(ref,tools,25);
+const first=scopes.next();
+if(!first.done) console.log(c.review(ref,tools,first.value).status);
+// 若仍有疑问可继续 scopes.next()；不在这里自动试用或改写。
+```
+
+[实跑与局限](../practice/skill-index/FRAMEWORK.md)。这里只提供查找手段，不指定何时回看、如何分配注意或永久采纳。旧接口的近期窗口、候选搜索预算和深度限制仍在。
 
 ## 借用、改动与分支复用
 
@@ -97,4 +115,5 @@ iso /usr/local/bin/node "$SRC/live-check.mjs"
 iso /usr/local/bin/node "$SRC/net-check.mjs"
 iso /usr/local/bin/node "$SRC/local-check.mjs"
 iso /usr/local/bin/node "$SRC/revise-check.mjs"
+iso /usr/local/bin/node "$SRC/associate-check.mjs"
 ```
