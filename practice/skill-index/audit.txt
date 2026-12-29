@@ -1,0 +1,13 @@
+sizes {'unresolved': 79, 'skillRefs': 251, 'pairRefs': 161, 'traceRefs': 277, 'pairReorders': 0, 'wrongKeyReads': 113, 'wrongKeyHits': 0, 'wrongKeySharedFallbackHits': 79, 'recheckHits': 79, 'probes': 344, 'maxBucket': 7, 'large': 25, 'extraOps': 1936}
+example: original, priority, pair priority, compatible, exact ([56, 44, 16], [56, 44, 16], [56, 44, 16], [16, 44, 56], [16])
+scan {'read': 3322, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 8, 'hitQueries': 66, 'rankSum': 398}
+two {'read': 166, 'matched': 101, 'good': 67, 'false': 34, 'firstExact': 49, 'hitQueries': 61, 'rankSum': 73}
+skillOnly {'read': 3192, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 8, 'hitQueries': 66, 'rankSum': 395}
+hard {'read': 230, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 49, 'hitQueries': 66, 'rankSum': 93}
+plain {'read': 230, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 49, 'hitQueries': 66, 'rankSum': 93}
+priority {'read': 230, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 49, 'hitQueries': 66, 'rankSum': 93}
+sieve {'read': 143, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 49, 'hitQueries': 66, 'rankSum': 93}
+pairOnly {'read': 657, 'matched': 30, 'good': 22, 'false': 8, 'firstExact': 10, 'hitQueries': 19, 'rankSum': 36}
+pairHard {'read': 61, 'matched': 30, 'good': 22, 'false': 8, 'firstExact': 17, 'hitQueries': 19, 'rankSum': 21}
+pairPriority {'read': 230, 'matched': 143, 'good': 79, 'false': 64, 'firstExact': 49, 'hitQueries': 66, 'rankSum': 93}
+guardHits 0 homeEntries 0
