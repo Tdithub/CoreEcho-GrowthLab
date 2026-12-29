@@ -1,0 +1,10 @@
+{"name":"initial","mode":"idle","n":0,"part":{"sources":[],"candidate":null},"original":"known"}
+{"name":"initial","mode":"recall","n":10,"part":{"sources":[],"candidate":null},"original":"known"}
+{"name":"initial","mode":"parts","n":1,"part":{"sources":["both"],"candidate":13083071},"original":"known"}
+{"name":"initial","mode":"parts","n":10,"part":{"sources":["both"],"candidate":13083071},"original":"known"}
+{"name":"continued","mode":"idle","n":0,"part":{"sources":[],"candidate":null},"original":"conflict"}
+{"name":"continued","mode":"recall","n":10,"part":{"sources":[],"candidate":null},"original":"conflict"}
+{"name":"continued","mode":"parts","n":1,"part":{"sources":["both"],"candidate":13083071},"original":"conflict"}
+{"name":"continued","mode":"parts","n":10,"part":{"sources":["both"],"candidate":13083071},"original":"conflict"}
+{"weight":1,"guess":13083071,"actual":13083071,"match":true}
+{"weight":3,"guess":13083071,"actual":14929364,"match":false}
