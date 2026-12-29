@@ -1,0 +1,16 @@
+{"mode":"blind","repeats":0,"world":"stable","first":"a","met":false,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"blind","repeats":0,"world":"swapped","first":"a","met":true,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"blind","repeats":10,"world":"stable","first":"a","met":false,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"blind","repeats":10,"world":"swapped","first":"a","met":true,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"partial","repeats":0,"world":"stable","first":"a","met":false,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"partial","repeats":0,"world":"swapped","first":"a","met":true,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"partial","repeats":10,"world":"stable","first":"a","met":false,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"partial","repeats":10,"world":"swapped","first":"a","met":true,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"proposal","repeats":0,"world":"stable","first":"b","met":true,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"proposal","repeats":0,"world":"swapped","first":"b","met":false,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"proposal","repeats":10,"world":"stable","first":"b","met":true,"next":"b","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"proposal","repeats":10,"world":"swapped","first":"b","met":false,"next":"a","probeMet":true,"falseClaims":0,"falseConflict":false}
+{"mode":"promote","repeats":0,"world":"stable","first":"b","met":true,"next":"b","probeMet":true,"falseClaims":1,"falseConflict":false}
+{"mode":"promote","repeats":0,"world":"swapped","first":"b","met":false,"next":"a","probeMet":true,"falseClaims":1,"falseConflict":true}
+{"mode":"promote","repeats":10,"world":"stable","first":"b","met":true,"next":"b","probeMet":true,"falseClaims":11,"falseConflict":false}
+{"mode":"promote","repeats":10,"world":"swapped","first":"b","met":false,"next":"a","probeMet":true,"falseClaims":11,"falseConflict":true}
