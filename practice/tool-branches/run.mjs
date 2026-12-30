@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const root=process.cwd();
+assert.deepEqual(fs.readdirSync(root),[]);
+assert.equal(Object.keys(process.env).length,6);
+for(const k of 'HOME USERPROFILE DSH_HOME TMPDIR TEMP TMP'.split(' '))assert.equal(process.env[k],root);
+const {isolate}=await import('../../experiments/GC-ROOT-15/offline.mjs');
+isolate(root,'tool-branches');
+const {build,forecast,freeze,hash,continueMain}=await import('./practice.mjs');
+const plans=build();
+const frozen=freeze(forecast(plans));
+const predictionHash=hash(frozen);
+const {score}=await import('./score.mjs');
+const report=score(frozen);
+report.reports.forEach((item,i)=>{
+  const {core}=continueMain(i,item);
+  assert.equal(hash(core.snapshot()),item.lines.main.stages.at(-1).sha256);
+});
+assert.equal(hash(frozen),predictionHash);
+assert.deepEqual(fs.readdirSync(root).sort(),['tool-branches-inner','tool-branches-outer']);
+console.log(JSON.stringify({predictionHash,...report},null,1));
