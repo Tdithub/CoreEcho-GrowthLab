@@ -1,0 +1,993 @@
+[
+  {
+    "seed": [
+      1,
+      3,
+      7,
+      15
+    ],
+    "moved": [
+      256,
+      258,
+      262,
+      270
+    ],
+    "practice": [
+      {
+        "mask": 2,
+        "prediction": 13,
+        "status": "wrong"
+      },
+      {
+        "mask": 4,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 5,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 6,
+        "prediction": 89,
+        "status": "wrong"
+      },
+      {
+        "mask": 8,
+        "prediction": 71,
+        "status": "correct"
+      },
+      {
+        "mask": 9,
+        "prediction": 71,
+        "status": "wrong"
+      },
+      {
+        "mask": 10,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 11,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 13,
+        "prediction": 32,
+        "status": "wrong"
+      },
+      {
+        "mask": 14,
+        "prediction": 32,
+        "status": "wrong"
+      },
+      {
+        "mask": 16,
+        "prediction": 71,
+        "status": "correct"
+      },
+      {
+        "mask": 19,
+        "prediction": 13,
+        "status": "wrong"
+      },
+      {
+        "mask": 23,
+        "prediction": 89,
+        "status": "wrong"
+      },
+      {
+        "mask": 27,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 29,
+        "prediction": 32,
+        "status": "correct"
+      },
+      {
+        "mask": 30,
+        "prediction": 32,
+        "status": "correct"
+      }
+    ],
+    "selected": [
+      2,
+      6,
+      9,
+      13
+    ],
+    "fixed": [
+      2,
+      5,
+      11,
+      23
+    ],
+    "fromBtoD": {
+      "wrong->wrong": 134,
+      "correct->wrong": 22,
+      "defer->correct": 5,
+      "defer->defer": 19,
+      "wrong->correct": 10,
+      "defer->wrong": 35,
+      "correct->correct": 3,
+      "correct->defer": 3
+    },
+    "results": {
+      "A": {
+        "examples": 0,
+        "teacher": {
+          "originalLabels": 0
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 0,
+            "wrong": 0,
+            "defer": 231
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 30
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 120
+            },
+            "71": {
+              "n": 3,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 3
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 78
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 0,
+            "wrong": 0,
+            "defer": 231
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 30
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 120
+            },
+            "71": {
+              "n": 3,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 3
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 78
+            }
+          }
+        }
+      },
+      "B": {
+        "examples": 4,
+        "teacher": {
+          "originalLabels": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 28,
+            "wrong": 144,
+            "defer": 59
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 21,
+              "defer": 5
+            },
+            "32": {
+              "n": 120,
+              "correct": 17,
+              "wrong": 69,
+              "defer": 34
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 54,
+              "defer": 20
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 28,
+            "wrong": 144,
+            "defer": 59
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 21,
+              "defer": 5
+            },
+            "32": {
+              "n": 120,
+              "correct": 17,
+              "wrong": 69,
+              "defer": 34
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 54,
+              "defer": 20
+            }
+          }
+        }
+      },
+      "C": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "moves": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 28,
+            "wrong": 144,
+            "defer": 59
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 21,
+              "defer": 5
+            },
+            "32": {
+              "n": 120,
+              "correct": 17,
+              "wrong": 69,
+              "defer": 34
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 54,
+              "defer": 20
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 28,
+            "wrong": 144,
+            "defer": 59
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 21,
+              "defer": 5
+            },
+            "32": {
+              "n": 120,
+              "correct": 17,
+              "wrong": 69,
+              "defer": 34
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 54,
+              "defer": 20
+            }
+          }
+        }
+      },
+      "D": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "poolChecks": 16,
+          "corrections": 4,
+          "supplied": 0
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 18,
+            "wrong": 191,
+            "defer": 22
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 10,
+              "wrong": 20,
+              "defer": 0
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 103,
+              "defer": 17
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 5,
+              "wrong": 68,
+              "defer": 5
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 18,
+            "wrong": 191,
+            "defer": 22
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 10,
+              "wrong": 20,
+              "defer": 0
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 103,
+              "defer": 17
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 5,
+              "wrong": 68,
+              "defer": 5
+            }
+          }
+        }
+      },
+      "fixed": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "poolLabels": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 14,
+            "wrong": 113,
+            "defer": 104
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 19,
+              "defer": 7
+            },
+            "32": {
+              "n": 120,
+              "correct": 7,
+              "wrong": 49,
+              "defer": 64
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 45,
+              "defer": 33
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 14,
+            "wrong": 113,
+            "defer": 104
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 4,
+              "wrong": 19,
+              "defer": 7
+            },
+            "32": {
+              "n": 120,
+              "correct": 7,
+              "wrong": 49,
+              "defer": 64
+            },
+            "71": {
+              "n": 3,
+              "correct": 3,
+              "wrong": 0,
+              "defer": 0
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 45,
+              "defer": 33
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": [
+      16,
+      257,
+      84,
+      325
+    ],
+    "moved": [
+      256,
+      384,
+      336,
+      452
+    ],
+    "practice": [
+      {
+        "mask": 1,
+        "prediction": 13,
+        "status": "wrong"
+      },
+      {
+        "mask": 2,
+        "prediction": 71,
+        "status": "correct"
+      },
+      {
+        "mask": 3,
+        "prediction": 13,
+        "status": "correct"
+      },
+      {
+        "mask": 4,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 5,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 6,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 7,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 8,
+        "prediction": 71,
+        "status": "correct"
+      },
+      {
+        "mask": 9,
+        "prediction": 13,
+        "status": "correct"
+      },
+      {
+        "mask": 11,
+        "prediction": 13,
+        "status": "wrong"
+      },
+      {
+        "mask": 13,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 14,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 15,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 23,
+        "prediction": null,
+        "status": "defer"
+      },
+      {
+        "mask": 27,
+        "prediction": 71,
+        "status": "wrong"
+      },
+      {
+        "mask": 29,
+        "prediction": null,
+        "status": "defer"
+      }
+    ],
+    "selected": [
+      1,
+      11,
+      27,
+      4
+    ],
+    "fixed": [
+      1,
+      3,
+      7,
+      15
+    ],
+    "fromBtoD": {
+      "wrong->wrong": 64,
+      "defer->wrong": 31,
+      "defer->defer": 82,
+      "defer->correct": 5,
+      "correct->correct": 12,
+      "correct->wrong": 2,
+      "wrong->defer": 21,
+      "wrong->correct": 10,
+      "correct->defer": 4
+    },
+    "results": {
+      "A": {
+        "examples": 0,
+        "teacher": {
+          "originalLabels": 0
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 0,
+            "wrong": 0,
+            "defer": 231
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 30
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 120
+            },
+            "71": {
+              "n": 3,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 3
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 78
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 0,
+            "wrong": 0,
+            "defer": 231
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 30
+            },
+            "32": {
+              "n": 120,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 120
+            },
+            "71": {
+              "n": 3,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 3
+            },
+            "89": {
+              "n": 78,
+              "correct": 0,
+              "wrong": 0,
+              "defer": 78
+            }
+          }
+        }
+      },
+      "B": {
+        "examples": 4,
+        "teacher": {
+          "originalLabels": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 18,
+            "wrong": 95,
+            "defer": 118
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 5,
+              "wrong": 13,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 7,
+              "wrong": 46,
+              "defer": 67
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 36,
+              "defer": 38
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 18,
+            "wrong": 95,
+            "defer": 118
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 5,
+              "wrong": 13,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 7,
+              "wrong": 46,
+              "defer": 67
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 36,
+              "defer": 38
+            }
+          }
+        }
+      },
+      "C": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "moves": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 19,
+            "wrong": 99,
+            "defer": 113
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 5,
+              "wrong": 13,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 10,
+              "wrong": 48,
+              "defer": 62
+            },
+            "71": {
+              "n": 3,
+              "correct": 1,
+              "wrong": 1,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 3,
+              "wrong": 37,
+              "defer": 38
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 19,
+            "wrong": 99,
+            "defer": 113
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 5,
+              "wrong": 13,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 10,
+              "wrong": 48,
+              "defer": 62
+            },
+            "71": {
+              "n": 3,
+              "correct": 1,
+              "wrong": 1,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 3,
+              "wrong": 37,
+              "defer": 38
+            }
+          }
+        }
+      },
+      "D": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "poolChecks": 16,
+          "corrections": 3,
+          "supplied": 1
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 27,
+            "wrong": 97,
+            "defer": 107
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 3,
+              "wrong": 15,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 18,
+              "wrong": 42,
+              "defer": 60
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 40,
+              "defer": 34
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 27,
+            "wrong": 97,
+            "defer": 107
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 3,
+              "wrong": 15,
+              "defer": 12
+            },
+            "32": {
+              "n": 120,
+              "correct": 18,
+              "wrong": 42,
+              "defer": 60
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 4,
+              "wrong": 40,
+              "defer": 34
+            }
+          }
+        }
+      },
+      "fixed": {
+        "examples": 8,
+        "teacher": {
+          "originalLabels": 4,
+          "poolLabels": 4
+        },
+        "red": {
+          "all": {
+            "n": 231,
+            "correct": 29,
+            "wrong": 108,
+            "defer": 94
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 6,
+              "wrong": 14,
+              "defer": 10
+            },
+            "32": {
+              "n": 120,
+              "correct": 14,
+              "wrong": 53,
+              "defer": 53
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 7,
+              "wrong": 41,
+              "defer": 30
+            }
+          }
+        },
+        "blue": {
+          "all": {
+            "n": 231,
+            "correct": 29,
+            "wrong": 108,
+            "defer": 94
+          },
+          "bySymbol": {
+            "13": {
+              "n": 30,
+              "correct": 6,
+              "wrong": 14,
+              "defer": 10
+            },
+            "32": {
+              "n": 120,
+              "correct": 14,
+              "wrong": 53,
+              "defer": 53
+            },
+            "71": {
+              "n": 3,
+              "correct": 2,
+              "wrong": 0,
+              "defer": 1
+            },
+            "89": {
+              "n": 78,
+              "correct": 7,
+              "wrong": 41,
+              "defer": 30
+            }
+          }
+        }
+      }
+    }
+  }
+]
