@@ -1,0 +1,344 @@
+{
+  "checkpoints": [
+    {
+      "depth": 4,
+      "build": {
+        "calls": 12,
+        "reads": 24,
+        "scanned": 234
+      },
+      "snapshotBytes": 6931,
+      "products": 12,
+      "unique": 10,
+      "uniqueAB": 7,
+      "equalA1L1": "#aa5500",
+      "directUsersA1": [
+        "redo:A1",
+        "A2",
+        "B2",
+        "B3"
+      ],
+      "weave": {
+        "requests": [
+          {
+            "naive": 22,
+            "shared": 8,
+            "colors": [
+              "#5e554c",
+              "#655545"
+            ]
+          },
+          {
+            "naive": 22,
+            "shared": 8,
+            "colors": [
+              "#5e554c",
+              "#655545"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 4,
+          "scanned": 39
+        }
+      },
+      "linear": {
+        "requests": [
+          {
+            "naive": 4,
+            "shared": 4,
+            "colors": [
+              "#32cd00"
+            ]
+          },
+          {
+            "naive": 4,
+            "shared": 4,
+            "colors": [
+              "#32cd00"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 2,
+          "scanned": 39
+        }
+      },
+      "newMix": {
+        "calls": 1,
+        "reads": 2,
+        "scanned": 39,
+        "output": "#60554a",
+        "novel": true,
+        "recipeShared": 9
+      }
+    },
+    {
+      "depth": 8,
+      "build": {
+        "calls": 24,
+        "reads": 48,
+        "scanned": 900
+      },
+      "snapshotBytes": 13614,
+      "products": 24,
+      "unique": 17,
+      "uniqueAB": 10,
+      "equalA1L1": "#aa5500",
+      "directUsersA1": [
+        "redo:A1",
+        "A2",
+        "B2",
+        "B3"
+      ],
+      "weave": {
+        "requests": [
+          {
+            "naive": 226,
+            "shared": 16,
+            "colors": [
+              "#615549",
+              "#615549"
+            ]
+          },
+          {
+            "naive": 226,
+            "shared": 16,
+            "colors": [
+              "#615549",
+              "#615549"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 4,
+          "scanned": 75
+        }
+      },
+      "linear": {
+        "requests": [
+          {
+            "naive": 8,
+            "shared": 8,
+            "colors": [
+              "#0af500"
+            ]
+          },
+          {
+            "naive": 8,
+            "shared": 8,
+            "colors": [
+              "#0af500"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 2,
+          "scanned": 75
+        }
+      },
+      "newMix": {
+        "calls": 1,
+        "reads": 2,
+        "scanned": 75,
+        "output": "#615549",
+        "novel": false,
+        "recipeShared": 17
+      }
+    },
+    {
+      "depth": 12,
+      "build": {
+        "calls": 36,
+        "reads": 72,
+        "scanned": 1998
+      },
+      "snapshotBytes": 20413,
+      "products": 36,
+      "unique": 21,
+      "uniqueAB": 10,
+      "equalA1L1": "#aa5500",
+      "directUsersA1": [
+        "redo:A1",
+        "A2",
+        "B2",
+        "B3"
+      ],
+      "weave": {
+        "requests": [
+          {
+            "naive": 2160,
+            "shared": 24,
+            "colors": [
+              "#615549",
+              "#615549"
+            ]
+          },
+          {
+            "naive": 2160,
+            "shared": 24,
+            "colors": [
+              "#615549",
+              "#615549"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 4,
+          "scanned": 111
+        }
+      },
+      "linear": {
+        "requests": [
+          {
+            "naive": 12,
+            "shared": 12,
+            "colors": [
+              "#02fd00"
+            ]
+          },
+          {
+            "naive": 12,
+            "shared": 12,
+            "colors": [
+              "#02fd00"
+            ]
+          }
+        ],
+        "historyBoth": {
+          "calls": 0,
+          "reads": 2,
+          "scanned": 111
+        }
+      },
+      "newMix": {
+        "calls": 1,
+        "reads": 2,
+        "scanned": 111,
+        "output": "#615549",
+        "novel": false,
+        "recipeShared": 25
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "target": "A7",
+      "affected": [
+        "A7",
+        "A8",
+        "A9",
+        "B9",
+        "A10",
+        "B10",
+        "A11",
+        "B11",
+        "A12",
+        "B12"
+      ],
+      "changed": [],
+      "local": {
+        "calls": 10,
+        "reads": 31,
+        "scanned": 113
+      },
+      "fullCalls": 36,
+      "oldSample": {
+        "calls": 0,
+        "reads": 2,
+        "scanned": 133
+      },
+      "oldEnds": [
+        "#615549",
+        "#615549"
+      ],
+      "newEnds": [
+        "#615549",
+        "#615549"
+      ],
+      "checked": 36,
+      "released": true,
+      "postBytes": 25951
+    },
+    {
+      "target": "A1",
+      "affected": [
+        "A1",
+        "A2",
+        "B2",
+        "A3",
+        "B3",
+        "A4",
+        "B4",
+        "A5",
+        "B5",
+        "A6",
+        "B6",
+        "A7",
+        "B7",
+        "A8",
+        "B8",
+        "A9",
+        "B9",
+        "A10",
+        "B10",
+        "A11",
+        "B11",
+        "A12",
+        "B12"
+      ],
+      "changed": [
+        "A1",
+        "A2",
+        "B2",
+        "A3",
+        "B3",
+        "A4",
+        "B4",
+        "A5",
+        "B5",
+        "A6",
+        "B6",
+        "A7",
+        "B7",
+        "A8",
+        "B8",
+        "A9",
+        "B9",
+        "A10",
+        "B10",
+        "A11",
+        "B11",
+        "A12",
+        "B12"
+      ],
+      "local": {
+        "calls": 23,
+        "reads": 17,
+        "scanned": 113
+      },
+      "fullCalls": 36,
+      "oldSample": {
+        "calls": 0,
+        "reads": 2,
+        "scanned": 159
+      },
+      "oldEnds": [
+        "#615549",
+        "#615549"
+      ],
+      "newEnds": [
+        "#308549",
+        "#308549"
+      ],
+      "checked": 36,
+      "released": true,
+      "postBytes": 32646
+    }
+  ]
+}
