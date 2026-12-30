@@ -1,0 +1,2570 @@
+{
+  "layouts": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      6,
+      7,
+      8
+    ]
+  ],
+  "views": [
+    "terminal",
+    "endpoints",
+    "unordered-middle",
+    "ordered"
+  ],
+  "questions": [
+    "endpoints",
+    "all-samples",
+    "middle-order",
+    "object-persistence",
+    "terminal-two"
+  ],
+  "historiesPerLayout": 72,
+  "framesPerHistory": 4,
+  "questionOrderInvariant": true,
+  "pairSnapshotsIdentical": true,
+  "pairPredictionsIdentical": true,
+  "counts": [
+    "correct",
+    "wrong",
+    "defer"
+  ],
+  "evidence": [
+    [
+      [
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 68
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 4,
+          "affected": 36,
+          "ceiling": 68
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 48,
+          "ceiling": 48
+        },
+        {
+          "groups": 24,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 68
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 4,
+          "affected": 36,
+          "ceiling": 68
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 48,
+          "ceiling": 48
+        },
+        {
+          "groups": 24,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ]
+    ],
+    [
+      [
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 68
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 2,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 2,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 4,
+          "affected": 36,
+          "ceiling": 68
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 48
+        },
+        {
+          "groups": 4,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 4,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 24,
+          "affected": 48,
+          "ceiling": 48
+        },
+        {
+          "groups": 24,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 24,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ],
+      [
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        },
+        {
+          "groups": 36,
+          "affected": 72,
+          "ceiling": 36
+        },
+        {
+          "groups": 36,
+          "affected": 0,
+          "ceiling": 72
+        }
+      ]
+    ]
+  ],
+  "results": [
+    {
+      "layout": [
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        [
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ]
+      ]
+    },
+    {
+      "layout": [
+        6,
+        7,
+        8
+      ],
+      "scores": [
+        [
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                4
+              ],
+              "negative": [
+                0,
+                0,
+                68
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                4,
+                68,
+                0
+              ],
+              "positive": [
+                4,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                68,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ],
+        [
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 0
+          },
+          {
+            "matched": {
+              "all": [
+                4,
+                68,
+                0
+              ],
+              "positive": [
+                4,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                68,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                68,
+                4,
+                0
+              ],
+              "positive": [
+                0,
+                4,
+                0
+              ],
+              "negative": [
+                68,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                24
+              ],
+              "negative": [
+                0,
+                0,
+                48
+              ]
+            },
+            "constant": {
+              "all": [
+                48,
+                24,
+                0
+              ],
+              "positive": [
+                0,
+                24,
+                0
+              ],
+              "negative": [
+                48,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                0,
+                0,
+                72
+              ],
+              "positive": [
+                0,
+                0,
+                36
+              ],
+              "negative": [
+                0,
+                0,
+                36
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          },
+          {
+            "matched": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "rotated": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                36,
+                0,
+                0
+              ],
+              "negative": [
+                0,
+                36,
+                0
+              ]
+            },
+            "constant": {
+              "all": [
+                36,
+                36,
+                0
+              ],
+              "positive": [
+                0,
+                36,
+                0
+              ],
+              "negative": [
+                36,
+                0,
+                0
+              ]
+            },
+            "changed": 72
+          }
+        ]
+      ]
+    }
+  ]
+}
