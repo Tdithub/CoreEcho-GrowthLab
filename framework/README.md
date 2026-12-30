@@ -1,4 +1,12 @@
-# GrowthLab｜主根系 0.8-C 局部修订候选版
+# GrowthLab｜主根系 0.8-E 成果利用候选版
+
+## 取这一次的成果，或找同一结果的不同来路
+
+- `c.result(id)` 按编号直取持久 `act` 记录的副本，含原输入、操作路径、中间值、输出、当时目标与预期。`c.fragment(id)` 直取 `trace` 片段的副本，含声明的引用和依赖。两者只查本个体，编号须为非空字符串，无对应类型的记录返回 `null`。均不重跑工具、不复制整份历史、不展开上游。
+- `c.sameResult(10)` 按安全整数终值精确匹配，跨情境逐条返回持久 `act` 副本，从新到旧，创建时固定末端。原目标未达成也保留；示范、`practice`、临时操作和设想不混入。复用现有 `associate({output:10,ok:null})` 索引，查询可提前停止，结果多时仍可能扫描较多索引项。
+- 比较不同过程可读各自的 `steps`、`path` 和 `context`。追问某次组合实际用到什么，从记录该组合的**片段**出发调用 `connections`，再按编号取回细节。操作本身不自动捕获输入来历；调用方实际用到哪些成果，须在组合片段中按实引用。相同数值不自动建边，也不证明语义或用法相同。
+
+这里只提供读取手段，未指定何时采纳或执行，不改变 `assess`，不新增快照版本。见[同值异途验收](../docs/milestones/0.8-E.md)。
 
 ## 只重估明确依赖的部分
 
@@ -179,4 +187,5 @@ iso /usr/local/bin/node "$SRC/outcome-check.mjs"
 iso /usr/local/bin/node "$SRC/trace-check.mjs"
 iso /usr/local/bin/node "$SRC/connections-check.mjs"
 iso /usr/local/bin/node "$SRC/reassessment-check.mjs"
+iso /usr/local/bin/node "$SRC/result-check.mjs"
 ```

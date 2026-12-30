@@ -1,0 +1,3 @@
+PASS fixed query boundary and persistent outcomes across contexts
+PASS two generations of explicit reuse, full copies, validation and restore
+PASS local ids and individual isolation

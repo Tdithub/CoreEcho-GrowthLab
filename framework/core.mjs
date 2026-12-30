@@ -319,6 +319,6 @@ function build({id,skills,maxDepth=3},saved,memory,savedVersion) {
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
     experiences:index.experiences,local:branches.local,associate:index.associate,connections:index.connections,related,review,
     act,expect:raw.expect,suggest:raw.suggest,trace:data=>readOnly(()=>index.trace(data)),traces:index.traces,
-    assess:index.assess,
+    assess:index.assess,result:index.result,fragment:index.fragment,sameResult:index.sameResult,
     snapshot:()=>key({version:index.traceVersion()||(raw.active()?6:version),config,events:[...episodes.values()],memory:index.dump()})};
 }

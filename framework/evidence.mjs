@@ -129,6 +129,14 @@ export function evidenceIndex(episodes,raw){
       postings.get(t).push(ordinal);
     }
   }
+  function lookup(store,id){
+    check(text(id));
+    return structuredClone(store.get(id)??null);
+  }
+  function sameResult(output){
+    check(Number.isSafeInteger(output));
+    return associate({output,ok:null});
+  }
   function detail(ref){
     if(ref.kind==='outcome')return structuredClone(raw.get(ref.id));
     if(ref.kind==='observation')return {...observations.get(ref.id),kind:ref.kind,ok:true};
@@ -292,6 +300,7 @@ export function evidenceIndex(episodes,raw){
     check(ids.next().done);
   }
   return {observe,ingest,record,addOutcome,evidence,experiences,associate,connections,facts,related,restore,
+    result:id=>lookup(raw,id),fragment:id=>lookup(fragments,id),sameResult,
     trace,traces:()=>structuredClone([...fragments.values()]),traceVersion:()=>traceFormat,assess,
     has:id=>observations.has(id)||raw.has(id)||fragments.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
