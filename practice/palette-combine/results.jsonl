@@ -1,0 +1,17 @@
+{"depth":2,"mode":"fixed","reverse":false,"paths":36,"goals":33,"stable":{"first":1,"met":2,"calls":130},"shift":{"first":1,"met":2,"calls":130},"lost":2,"gained":2}
+{"depth":2,"mode":"fixed","reverse":true,"paths":36,"goals":33,"stable":{"first":1,"met":2,"calls":130},"shift":{"first":1,"met":2,"calls":130},"lost":0,"gained":0}
+{"depth":2,"mode":"single","reverse":false,"paths":36,"goals":33,"stable":{"first":7,"met":12,"calls":118},"shift":{"first":5,"met":11,"calls":122},"lost":3,"gained":2}
+{"depth":2,"mode":"single","reverse":true,"paths":36,"goals":33,"stable":{"first":4,"met":10,"calls":124},"shift":{"first":2,"met":8,"calls":128},"lost":2,"gained":0}
+{"depth":2,"mode":"shuffle","reverse":false,"paths":36,"goals":33,"stable":{"first":0,"met":0,"calls":132},"shift":{"first":0,"met":0,"calls":132},"lost":0,"gained":0}
+{"depth":2,"mode":"shuffle","reverse":true,"paths":36,"goals":33,"stable":{"first":0,"met":0,"calls":132},"shift":{"first":0,"met":0,"calls":132},"lost":0,"gained":0}
+{"depth":2,"mode":"paired","reverse":false,"paths":36,"goals":33,"stable":{"first":33,"met":33,"calls":66},"shift":{"first":15,"met":23,"calls":102},"lost":10,"gained":0}
+{"depth":2,"mode":"paired","reverse":true,"paths":36,"goals":33,"stable":{"first":33,"met":33,"calls":66},"shift":{"first":15,"met":23,"calls":102},"lost":10,"gained":0}
+{"depth":3,"mode":"fixed","reverse":false,"paths":216,"goals":169,"stable":{"first":1,"met":1,"calls":1011},"shift":{"first":1,"met":2,"calls":1011},"lost":1,"gained":2}
+{"depth":3,"mode":"fixed","reverse":true,"paths":216,"goals":169,"stable":{"first":0,"met":0,"calls":1014},"shift":{"first":0,"met":0,"calls":1014},"lost":0,"gained":0}
+{"depth":3,"mode":"single","reverse":false,"paths":216,"goals":169,"stable":{"first":5,"met":11,"calls":999},"shift":{"first":7,"met":12,"calls":993},"lost":10,"gained":11}
+{"depth":3,"mode":"single","reverse":true,"paths":216,"goals":169,"stable":{"first":5,"met":9,"calls":999},"shift":{"first":3,"met":5,"calls":1005},"lost":4,"gained":0}
+{"depth":3,"mode":"shuffle","reverse":false,"paths":216,"goals":169,"stable":{"first":0,"met":0,"calls":1014},"shift":{"first":0,"met":1,"calls":1014},"lost":0,"gained":1}
+{"depth":3,"mode":"shuffle","reverse":true,"paths":216,"goals":169,"stable":{"first":0,"met":0,"calls":1014},"shift":{"first":0,"met":1,"calls":1014},"lost":0,"gained":1}
+{"depth":3,"mode":"paired","reverse":false,"paths":216,"goals":169,"stable":{"first":164,"met":168,"calls":522},"shift":{"first":51,"met":74,"calls":861},"lost":94,"gained":0}
+{"depth":3,"mode":"paired","reverse":true,"paths":216,"goals":169,"stable":{"first":165,"met":169,"calls":519},"shift":{"first":52,"met":74,"calls":858},"lost":95,"gained":0}
+{"depth":3,"desired":2772943,"forward":[{"path":"add","predicted":2772942,"actual":2772942},{"path":"dad","predicted":2772942,"actual":2772942}],"reverse":[{"path":"dda","predicted":2772942,"actual":2772943},{"path":"dad","predicted":2772942,"actual":2772942}]}
