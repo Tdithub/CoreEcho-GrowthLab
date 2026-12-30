@@ -1,0 +1,2314 @@
+[
+  {
+    "env": "light",
+    "orders": 6,
+    "recipeCalls": 36,
+    "sampleCalls": 18,
+    "blindCalls": 54,
+    "followCalls": 6,
+    "trials": [
+      {
+        "mapping": [
+          "#ff0000",
+          "#00ff00",
+          "#0000ff"
+        ],
+        "first": [
+          "#ffff00",
+          "#ff00ff",
+          "#00ffff"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#00ffff"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#ffff00"
+            },
+            {
+              "id": "blind-2",
+              "input": "#ffff00",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#ff0000",
+              "tool": "1",
+              "output": "#ffff00"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#ff0000",
+          "#0000ff",
+          "#00ff00"
+        ],
+        "first": [
+          "#ff00ff",
+          "#ffff00",
+          "#00ffff"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#ffff00"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#00ffff"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#ff00ff"
+            },
+            {
+              "id": "blind-2",
+              "input": "#ff00ff",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#ff0000",
+              "tool": "1",
+              "output": "#ff00ff"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#00ff00",
+          "#ff0000",
+          "#0000ff"
+        ],
+        "first": [
+          "#ffff00",
+          "#00ffff",
+          "#ff00ff"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#00ffff"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#ff00ff"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#ffff00"
+            },
+            {
+              "id": "blind-2",
+              "input": "#ffff00",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#00ff00",
+              "tool": "1",
+              "output": "#ffff00"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#00ff00",
+          "#0000ff",
+          "#ff0000"
+        ],
+        "first": [
+          "#00ffff",
+          "#ffff00",
+          "#ff00ff"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#ffff00"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#ffff00"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#ff00ff"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#00ffff"
+            },
+            {
+              "id": "blind-2",
+              "input": "#00ffff",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#00ff00",
+              "tool": "1",
+              "output": "#00ffff"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#0000ff",
+          "#ff0000",
+          "#00ff00"
+        ],
+        "first": [
+          "#ff00ff",
+          "#00ffff",
+          "#ffff00"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#00ffff"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#ffff00"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#ff00ff"
+            },
+            {
+              "id": "blind-2",
+              "input": "#ff00ff",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#0000ff",
+              "tool": "1",
+              "output": "#ff00ff"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#0000ff",
+          "#00ff00",
+          "#ff0000"
+        ],
+        "first": [
+          "#00ffff",
+          "#ff00ff",
+          "#ffff00"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": 2,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#ffffff"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#ff00ff"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#ffffff"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#ffff00"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#ffff00"
+            ]
+          ]
+        },
+        "whiteCount": 3,
+        "firstWhiteCalls": 6,
+        "recipe": {
+          "firstWhite": 2,
+          "calls": 6,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": 2,
+          "calls": 3,
+          "reads": 3,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00ffff"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#ffffff"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-2",
+          "input": "#ffffff",
+          "calls": 1,
+          "output": "#808080",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-2",
+                "after"
+              ],
+              "color": "#808080"
+            },
+            {
+              "id": "s-blind-2",
+              "refs": [
+                "s-pair-01",
+                "blind-2"
+              ],
+              "color": "#ffffff"
+            },
+            {
+              "id": "after",
+              "input": "#ffffff",
+              "tool": "half",
+              "output": "#808080"
+            },
+            {
+              "id": "s-pair-01",
+              "refs": [
+                "pair-01"
+              ],
+              "color": "#00ffff"
+            },
+            {
+              "id": "blind-2",
+              "input": "#00ffff",
+              "tool": "2",
+              "output": "#ffffff"
+            },
+            {
+              "id": "pair-01",
+              "input": "#0000ff",
+              "tool": "1",
+              "output": "#00ffff"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "env": "average",
+    "orders": 6,
+    "recipeCalls": 108,
+    "sampleCalls": 54,
+    "blindCalls": 54,
+    "followCalls": 6,
+    "trials": [
+      {
+        "mapping": [
+          "#ff0000",
+          "#00ff00",
+          "#0000ff"
+        ],
+        "first": [
+          "#808000",
+          "#800080",
+          "#008080"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#0040c0"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#0040c0"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#0040c0"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#0040c0",
+          "calls": 1,
+          "output": "#002060",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#002060"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#0040c0"
+            },
+            {
+              "id": "after",
+              "input": "#0040c0",
+              "tool": "half",
+              "output": "#002060"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#008080"
+            },
+            {
+              "id": "blind-8",
+              "input": "#008080",
+              "tool": "2",
+              "output": "#0040c0"
+            },
+            {
+              "id": "pair-12",
+              "input": "#00ff00",
+              "tool": "2",
+              "output": "#008080"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#ff0000",
+          "#0000ff",
+          "#00ff00"
+        ],
+        "first": [
+          "#800080",
+          "#808000",
+          "#008080"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#00c040"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#00c040"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#c04000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#804040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#00c040"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#00c040",
+          "calls": 1,
+          "output": "#006020",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#006020"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#00c040"
+            },
+            {
+              "id": "after",
+              "input": "#00c040",
+              "tool": "half",
+              "output": "#006020"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#008080"
+            },
+            {
+              "id": "blind-8",
+              "input": "#008080",
+              "tool": "2",
+              "output": "#00c040"
+            },
+            {
+              "id": "pair-12",
+              "input": "#0000ff",
+              "tool": "2",
+              "output": "#008080"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#00ff00",
+          "#ff0000",
+          "#0000ff"
+        ],
+        "first": [
+          "#808000",
+          "#008080",
+          "#800080"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#4000c0"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#4000c0"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#0040c0"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#4000c0"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#4000c0",
+          "calls": 1,
+          "output": "#200060",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#200060"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#4000c0"
+            },
+            {
+              "id": "after",
+              "input": "#4000c0",
+              "tool": "half",
+              "output": "#200060"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#800080"
+            },
+            {
+              "id": "blind-8",
+              "input": "#800080",
+              "tool": "2",
+              "output": "#4000c0"
+            },
+            {
+              "id": "pair-12",
+              "input": "#ff0000",
+              "tool": "2",
+              "output": "#800080"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#00ff00",
+          "#0000ff",
+          "#ff0000"
+        ],
+        "first": [
+          "#008080",
+          "#808000",
+          "#800080"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c00040"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c00040"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#40c000"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#404080"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#408040"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#4000c0"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c00040"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#c00040",
+          "calls": 1,
+          "output": "#600020",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#600020"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#c00040"
+            },
+            {
+              "id": "after",
+              "input": "#c00040",
+              "tool": "half",
+              "output": "#600020"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#800080"
+            },
+            {
+              "id": "blind-8",
+              "input": "#800080",
+              "tool": "2",
+              "output": "#c00040"
+            },
+            {
+              "id": "pair-12",
+              "input": "#0000ff",
+              "tool": "2",
+              "output": "#800080"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#0000ff",
+          "#ff0000",
+          "#00ff00"
+        ],
+        "first": [
+          "#800080",
+          "#008080",
+          "#808000"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#40c000"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#40c000"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#c00040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#00c040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#c04000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#40c000"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#40c000",
+          "calls": 1,
+          "output": "#206000",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#206000"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#40c000"
+            },
+            {
+              "id": "after",
+              "input": "#40c000",
+              "tool": "half",
+              "output": "#206000"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#808000"
+            },
+            {
+              "id": "blind-8",
+              "input": "#808000",
+              "tool": "2",
+              "output": "#40c000"
+            },
+            {
+              "id": "pair-12",
+              "input": "#ff0000",
+              "tool": "2",
+              "output": "#808000"
+            }
+          ]
+        }
+      },
+      {
+        "mapping": [
+          "#0000ff",
+          "#00ff00",
+          "#ff0000"
+        ],
+        "first": [
+          "#008080",
+          "#800080",
+          "#808000"
+        ],
+        "setup": 3,
+        "blind": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c04000"
+            ]
+          ]
+        },
+        "whiteCount": 0,
+        "firstWhiteCalls": null,
+        "recipe": {
+          "firstWhite": -1,
+          "calls": 18,
+          "reads": 0,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c04000"
+            ]
+          ]
+        },
+        "sample": {
+          "firstWhite": -1,
+          "calls": 9,
+          "reads": 9,
+          "prefix": [
+            [
+              "s-pair-01",
+              "0",
+              "#0040c0"
+            ],
+            [
+              "s-pair-01",
+              "1",
+              "#00c040"
+            ],
+            [
+              "s-pair-01",
+              "2",
+              "#804040"
+            ],
+            [
+              "s-pair-02",
+              "0",
+              "#4000c0"
+            ],
+            [
+              "s-pair-02",
+              "1",
+              "#408040"
+            ],
+            [
+              "s-pair-02",
+              "2",
+              "#c00040"
+            ],
+            [
+              "s-pair-12",
+              "0",
+              "#404080"
+            ],
+            [
+              "s-pair-12",
+              "1",
+              "#40c000"
+            ],
+            [
+              "s-pair-12",
+              "2",
+              "#c04000"
+            ]
+          ]
+        },
+        "follow": {
+          "source": "s-blind-8",
+          "input": "#c04000",
+          "calls": 1,
+          "output": "#602000",
+          "novelOk": true,
+          "chain": [
+            {
+              "id": "s-after",
+              "refs": [
+                "s-blind-8",
+                "after"
+              ],
+              "color": "#602000"
+            },
+            {
+              "id": "s-blind-8",
+              "refs": [
+                "s-pair-12",
+                "blind-8"
+              ],
+              "color": "#c04000"
+            },
+            {
+              "id": "after",
+              "input": "#c04000",
+              "tool": "half",
+              "output": "#602000"
+            },
+            {
+              "id": "s-pair-12",
+              "refs": [
+                "pair-12"
+              ],
+              "color": "#808000"
+            },
+            {
+              "id": "blind-8",
+              "input": "#808000",
+              "tool": "2",
+              "output": "#c04000"
+            },
+            {
+              "id": "pair-12",
+              "input": "#00ff00",
+              "tool": "2",
+              "output": "#808000"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]
