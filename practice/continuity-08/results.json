@@ -1,0 +1,109 @@
+{
+  "individual": "color",
+  "rounds": 128,
+  "restoresAfterStart": 13,
+  "pairedCalls": 167,
+  "practice": {
+    "checked": 12,
+    "calls": 13,
+    "revisit": {
+      "path": [
+        "b"
+      ],
+      "steps": [
+        16007768,
+        16424609
+      ],
+      "source": "first",
+      "origin": "reuse",
+      "ok": true
+    }
+  },
+  "milestones": [
+    {
+      "at": "initial",
+      "version": 6,
+      "records": 3,
+      "bytes": 812
+    },
+    {
+      "at": "fragment",
+      "version": 7,
+      "records": 4,
+      "bytes": 886
+    },
+    {
+      "at": "pending",
+      "version": 7,
+      "records": 4,
+      "bytes": 989
+    },
+    {
+      "at": "dependencies",
+      "version": 8,
+      "records": 11,
+      "bytes": 2325
+    },
+    {
+      "at": 1,
+      "version": 8,
+      "records": 12,
+      "bytes": 2551
+    },
+    {
+      "at": 16,
+      "version": 8,
+      "records": 31,
+      "bytes": 6496
+    },
+    {
+      "at": 32,
+      "version": 8,
+      "records": 51,
+      "bytes": 10712
+    },
+    {
+      "at": 48,
+      "version": 8,
+      "records": 71,
+      "bytes": 14903
+    },
+    {
+      "at": 64,
+      "version": 8,
+      "records": 90,
+      "bytes": 19010
+    },
+    {
+      "at": 80,
+      "version": 8,
+      "records": 110,
+      "bytes": 23223
+    },
+    {
+      "at": 96,
+      "version": 8,
+      "records": 129,
+      "bytes": 27333
+    },
+    {
+      "at": 127,
+      "version": 8,
+      "records": 164,
+      "bytes": 34978
+    },
+    {
+      "at": 128,
+      "version": 8,
+      "records": 167,
+      "bytes": 35590
+    },
+    {
+      "at": "return",
+      "version": 8,
+      "records": 169,
+      "bytes": 36113
+    }
+  ],
+  "finalSHA256": "cddd37cc3a8677ff73cfea4c625de101778d020edbc23a8fc2670c839a761f21"
+}
