@@ -1,0 +1,554 @@
+{
+  "history": {
+    "calls": 5,
+    "replayCalls": 0,
+    "views": [
+      [
+        [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      ],
+      [
+        [
+          "a",
+          "b",
+          "c",
+          "e"
+        ],
+        [
+          "d"
+        ]
+      ],
+      [
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "d"
+        ],
+        [
+          "e"
+        ]
+      ]
+    ],
+    "rows": [
+      {
+        "kind": "outcome",
+        "id": "a",
+        "context": "X",
+        "input": 9,
+        "path": [
+          "one"
+        ],
+        "desired": null,
+        "steps": [
+          9,
+          10
+        ],
+        "output": 10,
+        "ok": null,
+        "prior": "unknown",
+        "expected": null,
+        "different": null,
+        "met": null
+      },
+      {
+        "kind": "outcome",
+        "id": "b",
+        "context": "X",
+        "input": 9,
+        "path": [
+          "one"
+        ],
+        "desired": 10,
+        "steps": [
+          9,
+          10
+        ],
+        "output": 10,
+        "ok": null,
+        "prior": "known",
+        "expected": 10,
+        "different": false,
+        "met": true
+      },
+      {
+        "kind": "outcome",
+        "id": "c",
+        "context": "X",
+        "input": 9,
+        "path": [
+          "one"
+        ],
+        "desired": 11,
+        "steps": [
+          9,
+          10
+        ],
+        "output": 10,
+        "ok": null,
+        "prior": "known",
+        "expected": 10,
+        "different": false,
+        "met": false
+      },
+      {
+        "kind": "outcome",
+        "id": "d",
+        "context": "X",
+        "input": 8,
+        "path": [
+          "two"
+        ],
+        "desired": null,
+        "steps": [
+          8,
+          10
+        ],
+        "output": 10,
+        "ok": null,
+        "prior": "unknown",
+        "expected": null,
+        "different": null,
+        "met": null
+      },
+      {
+        "kind": "outcome",
+        "id": "e",
+        "context": "Y",
+        "input": 9,
+        "path": [
+          "one"
+        ],
+        "desired": null,
+        "steps": [
+          9,
+          10
+        ],
+        "output": 10,
+        "ok": null,
+        "prior": "unknown",
+        "expected": null,
+        "different": null,
+        "met": null
+      }
+    ]
+  },
+  "sources": {
+    "calls": 1,
+    "demos": [
+      {
+        "id": "original",
+        "source": "s",
+        "goal": "ten",
+        "context": "X",
+        "input": 9,
+        "output": 10
+      },
+      {
+        "id": "retold",
+        "source": "s",
+        "goal": "ten",
+        "context": "X",
+        "input": 9,
+        "output": 10
+      }
+    ],
+    "accepted": [
+      true,
+      false
+    ],
+    "action": {
+      "kind": "outcome",
+      "id": "direct",
+      "context": "X",
+      "input": 9,
+      "path": [
+        "one"
+      ],
+      "desired": null,
+      "steps": [
+        9,
+        10
+      ],
+      "output": 10,
+      "ok": null,
+      "prior": "unknown",
+      "expected": null,
+      "different": null,
+      "met": null
+    },
+    "notes": [
+      {
+        "id": "recall",
+        "content": 10,
+        "aspects": [],
+        "refs": [
+          "direct"
+        ]
+      },
+      {
+        "id": "imagined",
+        "content": 10,
+        "aspects": [],
+        "refs": []
+      },
+      {
+        "id": "unknown",
+        "content": 10,
+        "aspects": [],
+        "refs": []
+      },
+      {
+        "id": "quote",
+        "content": "9+1=10",
+        "aspects": [],
+        "refs": [
+          "original"
+        ]
+      },
+      {
+        "id": "copy",
+        "content": "9+1=10",
+        "aspects": [],
+        "refs": []
+      },
+      {
+        "id": "rewrite",
+        "content": "十",
+        "aspects": [],
+        "refs": []
+      }
+    ]
+  },
+  "effects": {
+    "objects": [
+      {
+        "w": 0,
+        "skill": "a"
+      },
+      {
+        "w": 0,
+        "skill": "b"
+      },
+      {
+        "w": 0,
+        "skill": "c"
+      },
+      {
+        "w": 1,
+        "skill": "a"
+      },
+      {
+        "w": 1,
+        "skill": "b"
+      },
+      {
+        "w": 1,
+        "skill": "c"
+      }
+    ],
+    "seen": [
+      8,
+      9,
+      7
+    ],
+    "observed": [
+      [
+        9,
+        10,
+        8
+      ],
+      [
+        9,
+        10,
+        8
+      ],
+      [
+        10,
+        11,
+        9
+      ],
+      [
+        9,
+        10,
+        8
+      ],
+      [
+        9,
+        10,
+        8
+      ],
+      [
+        10,
+        11,
+        9
+      ]
+    ],
+    "rest": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      11
+    ],
+    "tested": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        12
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12,
+        13
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11,
+        0
+      ],
+      [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        0,
+        1
+      ]
+    ],
+    "calls": [
+      18,
+      54
+    ],
+    "pairs": [
+      {
+        "i": 0,
+        "j": 1,
+        "delta": 0,
+        "scope": "ordinary",
+        "misses": []
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "delta": 1,
+        "scope": "ordinary",
+        "misses": []
+      },
+      {
+        "i": 0,
+        "j": 3,
+        "delta": 0,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 0,
+        "j": 4,
+        "delta": 0,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 0,
+        "j": 5,
+        "delta": 1,
+        "scope": "cross",
+        "misses": [
+          10,
+          11
+        ]
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "delta": 1,
+        "scope": "ordinary",
+        "misses": []
+      },
+      {
+        "i": 1,
+        "j": 3,
+        "delta": 0,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 1,
+        "j": 4,
+        "delta": 0,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 1,
+        "j": 5,
+        "delta": 1,
+        "scope": "cross",
+        "misses": [
+          10,
+          11
+        ]
+      },
+      {
+        "i": 2,
+        "j": 3,
+        "delta": -1,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 2,
+        "j": 4,
+        "delta": -1,
+        "scope": "cross",
+        "misses": [
+          11
+        ]
+      },
+      {
+        "i": 2,
+        "j": 5,
+        "delta": 0,
+        "scope": "cross",
+        "misses": [
+          10,
+          11
+        ]
+      },
+      {
+        "i": 3,
+        "j": 4,
+        "delta": 0,
+        "scope": "wrap",
+        "misses": []
+      },
+      {
+        "i": 3,
+        "j": 5,
+        "delta": 1,
+        "scope": "wrap",
+        "misses": [
+          10
+        ]
+      },
+      {
+        "i": 4,
+        "j": 5,
+        "delta": 1,
+        "scope": "wrap",
+        "misses": [
+          10
+        ]
+      }
+    ],
+    "summary": [
+      {
+        "scope": "ordinary",
+        "zero": true,
+        "pairs": 1,
+        "intact": 1,
+        "misses": 0
+      },
+      {
+        "scope": "ordinary",
+        "zero": false,
+        "pairs": 2,
+        "intact": 2,
+        "misses": 0
+      },
+      {
+        "scope": "wrap",
+        "zero": true,
+        "pairs": 1,
+        "intact": 1,
+        "misses": 0
+      },
+      {
+        "scope": "wrap",
+        "zero": false,
+        "pairs": 2,
+        "intact": 0,
+        "misses": 2
+      },
+      {
+        "scope": "cross",
+        "zero": true,
+        "pairs": 5,
+        "intact": 0,
+        "misses": 6
+      },
+      {
+        "scope": "cross",
+        "zero": false,
+        "pairs": 4,
+        "intact": 0,
+        "misses": 6
+      }
+    ]
+  }
+}
