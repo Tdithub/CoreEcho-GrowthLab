@@ -1,4 +1,12 @@
-# GrowthLab｜主根系 0.8-A 经历承载候选版
+# GrowthLab｜主根系 0.8-B 来源与联系候选版
+
+## 从一个编号出发，按需追溯或查找引用者
+
+`c.connections(id)` 沿片段的 `refs` 往前找；`c.connections(id,{direction:'down'})` 沿反向引用往后找。两者均返回含起点的只读迭代器，可逐条取用、暂停或提前停止。未知、临时或尚未摄取的编号不能作为起点。查询只认本个体时间线，创建时固定末端。
+
+每个编号只返回一次 `{id,kind,refs}`。`kind` 为 `trace`、`ingest`、`outcome` 或 `practice`。无论方向，`refs` 都是该片段的直接上游副本；其余记录在此视图内为 `[]`。按距离逐层展开，同一节点的上游按引用顺序，下游按写入顺序。下游返回的节点也可能引用范围外的其他编号，不自动沿那些编号横向展开。
+
+只查显式片段引用，不解析内容、推断因果或计算支持票数；不自动展开旧实践的 `basis`、技能来源或局部步骤。引用可以是反例。反向索引随时间线重建，不升级快照；存储随引用数增长，完整查询可遍历整个相连方向。见[验收与限制](../docs/milestones/0.8-B.md)。
 
 ## 不必先做一次操作，才能留下一段经历
 
@@ -149,4 +157,5 @@ iso /usr/local/bin/node "$SRC/revise-check.mjs"
 iso /usr/local/bin/node "$SRC/associate-check.mjs"
 iso /usr/local/bin/node "$SRC/outcome-check.mjs"
 iso /usr/local/bin/node "$SRC/trace-check.mjs"
+iso /usr/local/bin/node "$SRC/connections-check.mjs"
 ```

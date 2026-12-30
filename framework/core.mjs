@@ -316,7 +316,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   }
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
-    experiences:index.experiences,local:branches.local,associate:index.associate,related,review,
+    experiences:index.experiences,local:branches.local,associate:index.associate,connections:index.connections,related,review,
     act,expect:raw.expect,suggest:raw.suggest,trace:idle(index.trace),traces:index.traces,
     snapshot:()=>key({version:index.hasTraces()?7:raw.active()?6:version,config,events:[...episodes.values()],memory:index.dump()})};
 }

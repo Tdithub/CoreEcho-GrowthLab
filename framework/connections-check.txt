@@ -1,0 +1,3 @@
+PASS explicit shared sources, independent same color and unknown fragment
+PASS breadth-first copies, fixed iterator boundary, snapshot and individual isolation
+PASS 20480 reachability comparisons across 1024 graphs

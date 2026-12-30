@@ -8,9 +8,31 @@ export function evidenceIndex(episodes,raw){
   const observations=new Map(), sources=new Map(), accepted=new Set();
   const branches=new Map(), timeline=[], outcomes=new Map();
   // Episodes are preloaded during restore; only the replayed prefix can be cited.
-  const visible=new Set(), fragments=new Map();
+  const visible=new Map(), fragments=new Map(), citedBy=new Map();
   function append(kind,id,value=id){
-    visible.add(id);timeline.push([kind,value]);
+    visible.set(id,timeline.length);timeline.push([kind,value]);
+    if(kind==='trace')for(const ref of value.refs){
+      if(!citedBy.has(ref))citedBy.set(ref,[]);
+      citedBy.get(ref).push(id);
+    }
+  }
+  function connections(id,{direction='up'}={}){
+    check(visible.has(id)&&(direction==='up'||direction==='down'));
+    const end=timeline.length;
+    return (function*(){
+      const queue=new Set([id]);
+      for(const current of queue){
+        const [kind]=timeline[visible.get(current)];
+        const refs=fragments.get(current)?.refs??[];
+        yield {id:current,kind,refs:[...refs]};
+        // Reverse lists can grow while paused; their suffix belongs to a later query.
+        const next=direction==='up'?refs:citedBy.get(current)??[];
+        for(const ref of next){
+          if(visible.get(ref)>=end)break;
+          queue.add(ref);
+        }
+      }
+    })();
   }
   function trace(data,restoring=false){
     check(data&&Object.getPrototypeOf(data)===Object.prototype);
@@ -223,7 +245,7 @@ export function evidenceIndex(episodes,raw){
     }
     check(ids.next().done);
   }
-  return {observe,ingest,record,addOutcome,evidence,experiences,associate,facts,related,restore,
+  return {observe,ingest,record,addOutcome,evidence,experiences,associate,connections,facts,related,restore,
     trace,traces:()=>structuredClone([...fragments.values()]),hasTraces:()=>fragments.size>0,
     has:id=>observations.has(id)||raw.has(id)||fragments.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
