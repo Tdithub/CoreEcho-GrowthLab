@@ -1,0 +1,3 @@
+PASS palette continuation, ungraded action and late report without inferred target or revision
+PASS chronological copies, four reference sources, idempotence and individual isolation
+PASS invalid inputs, cross-interface collisions and malformed or forward-looking snapshots rejected

@@ -45,7 +45,8 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2,3,4,5,6].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat([1,2,3,4,5,6,7].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat((data.version===7)===Boolean(data.memory?.timeline?.some(([kind])=>kind==='trace')),'invalid trace version');
   if(data.version<6)requireThat(!data.memory?.timeline?.some(([kind])=>kind==='outcome'),'invalid outcome version');
   if(data.version<5)requireThat(!data.events.some(e=>e.revise),'invalid revision version');
   if(data.version>=2)requireThat(data.memory,'missing memory');
@@ -316,6 +317,6 @@ function build({id,skills,maxDepth=3},saved,memory) {
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
     experiences:index.experiences,local:branches.local,associate:index.associate,related,review,
-    act,expect:raw.expect,suggest:raw.suggest,
-    snapshot:()=>key({version:raw.active()?6:version,config,events:[...episodes.values()],memory:index.dump()})};
+    act,expect:raw.expect,suggest:raw.suggest,trace:idle(index.trace),traces:index.traces,
+    snapshot:()=>key({version:index.hasTraces()?7:raw.active()?6:version,config,events:[...episodes.values()],memory:index.dump()})};
 }

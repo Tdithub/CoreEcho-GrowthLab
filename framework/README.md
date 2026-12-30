@@ -1,4 +1,18 @@
-# GrowthLab｜主根系 0.7 手机候选版
+# GrowthLab｜主根系 0.8-A 经历承载候选版
+
+## 不必先做一次操作，才能留下一段经历
+
+在旧核心实例 `c` 上可以选择留下一个片段，也可以不记录。只在实际调用时写入，不自动唤起、分类或执行。见[阶段边界与迟到更正案例](../docs/milestones/0.8-A.md)。
+
+```js
+c.trace({id:'tone',content:0x8e4895});
+c.trace({id:'maybe',content:'也许能画出这样的晚霞',aspects:['回想','设想'],refs:['tone']});
+const notes=c.traces();
+```
+
+只要求个体内唯一的非空字符串 `id` 和 `content`（非空字符串或安全整数）。可选 `context` 是非空字符串。`aspects`、`refs` 是各自不重复的非空字符串数组，默认空。前者是调用方提供的自由描述，不是封闭类别；后者只指向本个体时间线上更早的片段、持久操作、实践或已摄取示范编号，不表示因果或独立佐证。不能引用未摄取、临时或未来的内容。未知来处不必猜。编号只在当前个体内解析。
+
+同号同内容（含数组顺序）重交不重复记录，冲突拒绝。`traces()` 按记录顺序返回全部片段的副本，适合小规模核对；不是默认读取策略。片段只在原时间线留一份，另建编号索引，不进入旧 `associate`、成败证据、预期或推荐。首次写入片段后快照为版本 7，仍可读 1–6；不用新入口保持原版本规则。此处记录的是写入顺序，不自动推定事件的发生时间。暂不支持活动中的重入写入、局部步号引用、自动修订或内容真实性核验。
 
 ## 先有经历，后来才有目标
 
@@ -120,7 +134,7 @@ console.log(trial.attempts, agent.evidence({...task,limit:8}));
 
 ## 离线验收
 
-保留相邻 `../experiments/GC-ROOT-15/offline.mjs`（仅测试依赖）。SRC 指向本目录绝对路径，各在新的空目录执行下列命令，分别比对同名 txt，标准错误中守卫计数应为零。守卫是进程内检查，不是操作系统沙箱。
+保留相邻 `../experiments/GC-ROOT-15/offline.mjs` 和 `../practice/color-outcome/results.json`（仅测试依赖）。SRC 指向本目录绝对路径，各在新的空目录执行下列命令，分别比对同名 txt，标准错误中守卫计数应为零。守卫是进程内检查，不是操作系统沙箱。
 
 ```sh
 iso(){ env -i HOME="$PWD" USERPROFILE="$PWD" DSH_HOME="$PWD" TMPDIR="$PWD" TEMP="$PWD" TMP="$PWD" "$@"; }
@@ -134,4 +148,5 @@ iso /usr/local/bin/node "$SRC/local-check.mjs"
 iso /usr/local/bin/node "$SRC/revise-check.mjs"
 iso /usr/local/bin/node "$SRC/associate-check.mjs"
 iso /usr/local/bin/node "$SRC/outcome-check.mjs"
+iso /usr/local/bin/node "$SRC/trace-check.mjs"
 ```

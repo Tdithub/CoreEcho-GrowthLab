@@ -7,6 +7,27 @@ function check(condition){if(!condition)throw new TypeError('invalid or conflict
 export function evidenceIndex(episodes,raw){
   const observations=new Map(), sources=new Map(), accepted=new Set();
   const branches=new Map(), timeline=[], outcomes=new Map();
+  // Episodes are preloaded during restore; only the replayed prefix can be cited.
+  const visible=new Set(), fragments=new Map();
+  function append(kind,id,value=id){
+    visible.add(id);timeline.push([kind,value]);
+  }
+  function trace(data,restoring=false){
+    check(data&&Object.getPrototypeOf(data)===Object.prototype);
+    const {id,content,context,aspects:labels=[],refs:links=[]}=data;
+    check(Object.keys(data).every(k=>['id','content','context','aspects','refs'].includes(k)));
+    check(text(id)&&(text(content)||Number.isSafeInteger(content)));
+    check(context===undefined||text(context));
+    check(Array.isArray(labels)&&Array.isArray(links));
+    const aspects=[...labels],refs=[...links];
+    for(const list of [aspects,refs])check(list.every(text)&&new Set(list).size===list.length);
+    check(!episodes.has(id)&&!observations.has(id)&&!raw.has(id)&&refs.every(ref=>visible.has(ref)));
+    const row={id,content:content===0?0:content,...(context===undefined?{}:{context}),aspects,refs};
+    const old=fragments.get(id);
+    if(old)check(!restoring&&key(old)===key(row));
+    else {fragments.set(id,row);append('trace',id,row);}
+    return structuredClone(row);
+  }
   // Posting lists contain only ordinals. Details stay in their original episode.
   const points=[], postings=new Map();
   const byScope=new Map(),anchors=new Map();
@@ -129,7 +150,7 @@ export function evidenceIndex(episodes,raw){
   }
   function observe({id,source,goal,context,input,output}){
     check([id,source,goal,context].every(text) && [input,output].every(Number.isSafeInteger));
-    check(!episodes.has(id)&&!raw.has(id));
+    check(!episodes.has(id)&&!raw.has(id)&&!fragments.has(id));
     const row={id,source,goal,context,input,output};
     const old=observations.get(id),origin=sources.get(source);
     if(old)check(key(old)===key(row));
@@ -158,7 +179,7 @@ export function evidenceIndex(episodes,raw){
     const row=observations.get(id);check(row);
     if(accepted.has(row.source))return false;
     add(row,row.output,true,{kind:'observation',id,source:row.source});
-    accepted.add(row.source);timeline.push(['ingest',id]);return true;
+    accepted.add(row.source);append('ingest',id);return true;
   }
   function record(id){
     const row=episodes.get(id);check(row && !observations.has(id));
@@ -168,7 +189,7 @@ export function evidenceIndex(episodes,raw){
       anchor(row,x,y);byScope.get(scope).push({kind:'example',id,index});
     });
     row.attempts.forEach((a,index)=>add(row,a.steps.at(-1),a.ok,{kind:'practice',id,index}));
-    timeline.push(['practice',id]);
+    append('practice',id);
   }
   function evidence({goal,context,limit=8}){
     check(text(goal)&&text(context)&&Number.isSafeInteger(limit)&&limit>=0&&limit<=64);
@@ -182,14 +203,15 @@ export function evidenceIndex(episodes,raw){
     });
   }
   function addOutcome(row){
-    check(!episodes.has(row.id)&&!observations.has(row.id));
-    raw.add(row);link(row,{kind:'outcome',id:row.id});timeline.push(['outcome',row]);
+    check(!episodes.has(row.id)&&!observations.has(row.id)&&!fragments.has(row.id));
+    raw.add(row);link(row,{kind:'outcome',id:row.id});append('outcome',row.id,row);
   }
   function restore(data){
     for(const row of data.observations)observe(row);
     const ids=episodes.keys();
     for(const [kind,id] of data.timeline){
       if(kind==='ingest')check(ingest(id));
+      else if(kind==='trace')trace(id,true);
       else if(kind==='outcome')addOutcome(id);
       else {
         check(kind==='practice' && ids.next().value===id);
@@ -201,6 +223,8 @@ export function evidenceIndex(episodes,raw){
     }
     check(ids.next().done);
   }
-  return {observe,ingest,record,addOutcome,evidence,experiences,associate,facts,related,restore,has:id=>observations.has(id)||raw.has(id),
+  return {observe,ingest,record,addOutcome,evidence,experiences,associate,facts,related,restore,
+    trace,traces:()=>structuredClone([...fragments.values()]),hasTraces:()=>fragments.size>0,
+    has:id=>observations.has(id)||raw.has(id)||fragments.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
 }
