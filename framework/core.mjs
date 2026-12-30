@@ -45,15 +45,15 @@ export function createCore(options) {
 
 export function restoreCore(snapshot) {
   const data=JSON.parse(snapshot);
-  requireThat([1,2,3,4,5,6,7].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
-  requireThat((data.version===7)===Boolean(data.memory?.timeline?.some(([kind])=>kind==='trace')),'invalid trace version');
+  requireThat([1,2,3,4,5,6,7,8].includes(data.version) && Array.isArray(data.events),'invalid snapshot');
+  requireThat((data.version>=7)===Boolean(data.memory?.timeline?.some(([kind])=>kind==='trace')),'invalid trace version');
   if(data.version<6)requireThat(!data.memory?.timeline?.some(([kind])=>kind==='outcome'),'invalid outcome version');
   if(data.version<5)requireThat(!data.events.some(e=>e.revise),'invalid revision version');
   if(data.version>=2)requireThat(data.memory,'missing memory');
-  return build(data.config,data.events,data.version>=2?data.memory:null);
+  return build(data.config,data.events,data.version>=2?data.memory:null,data.version);
 }
 
-function build({id,skills,maxDepth=3},saved,memory) {
+function build({id,skills,maxDepth=3},saved,memory,savedVersion) {
   requireThat(text(id) && Array.isArray(skills) && skills.length>0 && skills.length<=16 &&
     skills.every(text) && new Set(skills).size===skills.length,'invalid individual or skills');
   requireThat(integer(maxDepth) && maxDepth>=1 && maxDepth<=6,'invalid depth');
@@ -146,6 +146,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   for(const event of saved)record(event,true);
   if(memory)index.restore(memory);
   else for(const event of saved)index.record(event.id);
+  requireThat((savedVersion===8)===(index.traceVersion()===8),'invalid reassessment version');
 
   function* candidates(req) {
     if(req.hint)yield [hinted(req.hint),req.hint.id,'hint'];
@@ -317,6 +318,7 @@ function build({id,skills,maxDepth=3},saved,memory) {
   const idle=fn=>arg=>{requireThat(!busy,'practice already running');return fn(arg);};
   return {practice,recall,observe:idle(index.observe),ingest:idle(index.ingest),evidence:index.evidence,
     experiences:index.experiences,local:branches.local,associate:index.associate,connections:index.connections,related,review,
-    act,expect:raw.expect,suggest:raw.suggest,trace:idle(index.trace),traces:index.traces,
-    snapshot:()=>key({version:index.hasTraces()?7:raw.active()?6:version,config,events:[...episodes.values()],memory:index.dump()})};
+    act,expect:raw.expect,suggest:raw.suggest,trace:data=>readOnly(()=>index.trace(data)),traces:index.traces,
+    assess:index.assess,
+    snapshot:()=>key({version:index.traceVersion()||(raw.active()?6:version),config,events:[...episodes.values()],memory:index.dump()})};
 }

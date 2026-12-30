@@ -1,4 +1,24 @@
-# GrowthLab｜主根系 0.8-B 来源与联系候选版
+# GrowthLab｜主根系 0.8-C 局部修订候选版
+
+## 只重估明确依赖的部分
+
+`refs` 仍只表示引用。`trace` 可另选 `needs`、`hold`、`release` 之一；每个所指编号都必须列入 `refs`。示例在一个新实例 `c` 上运行：
+
+```js
+c.trace({id:'tone',content:0x8e4895});
+c.trace({id:'amount',content:'听说是一份'});
+c.trace({id:'idea',content:'也许能按这个量重现',refs:['tone','amount'],needs:[['tone','amount']]});
+c.trace({id:'late',content:'有人说用量不对'}); // 未指明对象，不改变判断
+c.trace({id:'h',content:'暂缓采用用量说明',refs:['amount','late'],hold:'amount'});
+c.assess('idea'); // {status:'unresolved',holds:[],routes:[]}
+c.trace({id:'r',content:'撤回这次暂缓',refs:['h'],release:'h'});
+c.assess('idea'); // {status:'available',holds:[],routes:[['tone','amount']]}
+```
+
+- `needs:[['x','y'],['z']]` 表示 x 与 y 同时可用，或 z 单独可用。非空组内不可重复，组与组不能仅调换成员顺序。暂缓和解除记录只能被引用，不能作为依赖。未声明依赖不推断语义。
+- `hold` 只暂缓普通片段，不改写实操、示范或历史。`release` 指向一条仍有效的暂缓，不能替另一条解除。同号同内容重交不再执行。后续改变依据组合时另留片段，不覆盖旧片段。
+- `assess(id)` 只读当前状态，适用于已进入时间线的普通片段、操作、实践与示范，不用于决定本身。`holds` 只列直接暂缓；`routes` 列仍齐全的直接依据组，即使目标自身被暂缓。无依赖时组列表为空。`available` 仅表示按所声明条件未被阻断，不代表真实、可靠、已掌握或应执行。`unresolved` 不等于失败。
+- 依赖和决定由调用方提供，不自动判断更正是否属实。按需遍历依赖并按时间顺序重算，不改变原有建议或成败查询。首次使用这些可选字段才写版本 8，仍可恢复版本 1–7。见[阶段案例](../docs/milestones/0.8-C.md)。
 
 ## 从一个编号出发，按需追溯或查找引用者
 
@@ -158,4 +178,5 @@ iso /usr/local/bin/node "$SRC/associate-check.mjs"
 iso /usr/local/bin/node "$SRC/outcome-check.mjs"
 iso /usr/local/bin/node "$SRC/trace-check.mjs"
 iso /usr/local/bin/node "$SRC/connections-check.mjs"
+iso /usr/local/bin/node "$SRC/reassessment-check.mjs"
 ```

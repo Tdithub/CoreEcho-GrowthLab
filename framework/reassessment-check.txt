@@ -1,0 +1,4 @@
+PASS shared origin, joint requirements, independent alternative and reference-only isolation
+PASS independent holds, targeted releases, idempotent replay and unchanged skill queries
+PASS invalid targets, repeated release, conflicting fields and downgraded snapshots rejected
+PASS all eight hold combinations on two overlapping routes before and after restore

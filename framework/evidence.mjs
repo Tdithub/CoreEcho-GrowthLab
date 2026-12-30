@@ -9,6 +9,23 @@ export function evidenceIndex(episodes,raw){
   const branches=new Map(), timeline=[], outcomes=new Map();
   // Episodes are preloaded during restore; only the replayed prefix can be cited.
   const visible=new Map(), fragments=new Map(), citedBy=new Map();
+  const holds=new Map();
+  let traceFormat=0;
+  const decision=row=>row?.hold!==undefined||row?.release!==undefined;
+  function assess(id){
+    check(visible.has(id)&&!decision(fragments.get(id)));
+    // Earlier references give a topological order, including shared subgraphs.
+    const scope=new Set([id]),available=new Set();
+    for(const current of scope)for(const group of fragments.get(current)?.needs??[])
+      for(const ref of group)scope.add(ref);
+    const complete=group=>group.every(ref=>available.has(ref));
+    for(const current of [...scope].sort((a,b)=>visible.get(a)-visible.get(b))){
+      const groups=fragments.get(current)?.needs;
+      if(!holds.get(current)?.size&&(!groups||groups.some(complete)))available.add(current);
+    }
+    const routes=fragments.get(id)?.needs?.filter(complete)??[];
+    return {status:available.has(id)?'available':'unresolved',holds:[...(holds.get(id)??[])],routes:structuredClone(routes)};
+  }
   function append(kind,id,value=id){
     visible.set(id,timeline.length);timeline.push([kind,value]);
     if(kind==='trace')for(const ref of value.refs){
@@ -36,8 +53,8 @@ export function evidenceIndex(episodes,raw){
   }
   function trace(data,restoring=false){
     check(data&&Object.getPrototypeOf(data)===Object.prototype);
-    const {id,content,context,aspects:labels=[],refs:links=[]}=data;
-    check(Object.keys(data).every(k=>['id','content','context','aspects','refs'].includes(k)));
+    const {id,content,context,aspects:labels=[],refs:links=[],needs,hold,release}=data;
+    check(Object.keys(data).every(k=>['id','content','context','aspects','refs','needs','hold','release'].includes(k)));
     check(text(id)&&(text(content)||Number.isSafeInteger(content)));
     check(context===undefined||text(context));
     check(Array.isArray(labels)&&Array.isArray(links));
@@ -45,9 +62,38 @@ export function evidenceIndex(episodes,raw){
     for(const list of [aspects,refs])check(list.every(text)&&new Set(list).size===list.length);
     check(!episodes.has(id)&&!observations.has(id)&&!raw.has(id)&&refs.every(ref=>visible.has(ref)));
     const row={id,content:content===0?0:content,...(context===undefined?{}:{context}),aspects,refs};
+    const modes=[needs,hold,release].filter(v=>v!==undefined).length;
+    check(modes<=1);
+    if(needs!==undefined){
+      check(Array.isArray(needs));
+      const allowed=new Set(refs),seen=new Set();
+      row.needs=[...needs].map(group=>{
+        check(Array.isArray(group));
+        const ids=[...group];
+        check(ids.length&&new Set(ids).size===ids.length&&ids.every(r=>allowed.has(r)&&!decision(fragments.get(r))));
+        const signature=key([...ids].sort());
+        check(!seen.has(signature));seen.add(signature);
+        return ids;
+      });
+      check(row.needs.length);
+    }
+    if(hold!==undefined){
+      check(refs.includes(hold)&&fragments.has(hold)&&!decision(fragments.get(hold)));
+      row.hold=hold;
+    }
+    if(release!==undefined){
+      check(refs.includes(release)&&fragments.get(release)?.hold!==undefined);
+      row.release=release;
+    }
     const old=fragments.get(id);
-    if(old)check(!restoring&&key(old)===key(row));
-    else {fragments.set(id,row);append('trace',id,row);}
+    if(old){check(!restoring&&key(old)===key(row));return structuredClone(old);}
+    if(hold!==undefined){
+      if(!holds.has(hold))holds.set(hold,new Set());
+      holds.get(hold).add(id);
+    }
+    if(release!==undefined)check(holds.get(fragments.get(release).hold)?.delete(release));
+    traceFormat=Math.max(traceFormat,modes?8:7);
+    fragments.set(id,row);append('trace',id,row);
     return structuredClone(row);
   }
   // Posting lists contain only ordinals. Details stay in their original episode.
@@ -246,7 +292,7 @@ export function evidenceIndex(episodes,raw){
     check(ids.next().done);
   }
   return {observe,ingest,record,addOutcome,evidence,experiences,associate,connections,facts,related,restore,
-    trace,traces:()=>structuredClone([...fragments.values()]),hasTraces:()=>fragments.size>0,
+    trace,traces:()=>structuredClone([...fragments.values()]),traceVersion:()=>traceFormat,assess,
     has:id=>observations.has(id)||raw.has(id)||fragments.has(id),
     dump:()=>({observations:[...observations.values()],timeline})};
 }
