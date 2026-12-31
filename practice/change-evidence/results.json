@@ -1,0 +1,1229 @@
+[
+  {
+    "boundary": false,
+    "histories": {
+      "plain": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          },
+          {
+            "rule": "mod12",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              0,
+              6,
+              0,
+              1
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            12
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            12
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "mod12",
+            "t": 6,
+            "expected": 0,
+            "actual": 12
+          },
+          {
+            "rule": "mod12",
+            "t": 8,
+            "expected": 0,
+            "actual": 12
+          },
+          {
+            "rule": "mod12",
+            "t": 9,
+            "expected": 1,
+            "actual": 13
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 12,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 8
+      },
+      "wrap": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          },
+          {
+            "rule": "mod12",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              0,
+              6,
+              0,
+              1
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            9,
+            12,
+            1
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "plus",
+            "t": 6,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 8,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 9,
+            "expected": 13,
+            "actual": 1
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 8
+      },
+      "switch": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          },
+          {
+            "rule": "mod12",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              0,
+              6,
+              0,
+              1
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            9,
+            12,
+            1
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "plus",
+            "t": 6,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 8,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 9,
+            "expected": 13,
+            "actual": 1
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 8
+      },
+      "glitch": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          },
+          {
+            "rule": "mod12",
+            "basis": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "expected": [
+              0,
+              6,
+              0,
+              1
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            12
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "plus",
+            "t": 6,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "mod12",
+            "t": 8,
+            "expected": 0,
+            "actual": 12
+          },
+          {
+            "rule": "mod12",
+            "t": 9,
+            "expected": 1,
+            "actual": 13
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 8
+      }
+    },
+    "prefixes": [
+      {
+        "t": 0,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 1,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 2,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 3,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 4,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 6,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [
+          "plain/wrap",
+          "plain/switch",
+          "plain/glitch"
+        ],
+        "defer": [
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 7,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 8,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap",
+            "switch"
+          ],
+          [
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [
+          "wrap/glitch",
+          "switch/glitch"
+        ],
+        "defer": [
+          "wrap",
+          "switch"
+        ]
+      },
+      {
+        "t": 9,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap",
+            "switch"
+          ],
+          [
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "wrap",
+          "switch"
+        ]
+      }
+    ],
+    "first": {
+      "plain/wrap": 6,
+      "plain/switch": 6,
+      "plain/glitch": 6,
+      "wrap/switch": null,
+      "wrap/glitch": 8,
+      "switch/glitch": 8
+    }
+  },
+  {
+    "boundary": true,
+    "histories": {
+      "plain": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            5,
+            11,
+            12
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            12
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            12
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "conflicts": [],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 12,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 9
+      },
+      "wrap": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            5,
+            11,
+            0
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "mod12",
+            "basis": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "expected": [
+              0,
+              6,
+              0,
+              1
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            9,
+            12,
+            1
+          ]
+        ],
+        "conflicts": [],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 9
+      },
+      "switch": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            5,
+            11,
+            12
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            0
+          ],
+          [
+            9,
+            12,
+            1
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "plus",
+            "t": 6,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 8,
+            "expected": 12,
+            "actual": 0
+          },
+          {
+            "rule": "plus",
+            "t": 9,
+            "expected": 13,
+            "actual": 1
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 9
+      },
+      "glitch": {
+        "old": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            5,
+            11,
+            12
+          ]
+        ],
+        "prior": [
+          {
+            "rule": "plus",
+            "basis": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "expected": [
+              12,
+              6,
+              12,
+              13
+            ]
+          }
+        ],
+        "recent": [
+          [
+            6,
+            11,
+            0
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            11,
+            12
+          ],
+          [
+            9,
+            12,
+            13
+          ]
+        ],
+        "conflicts": [
+          {
+            "rule": "plus",
+            "t": 6,
+            "expected": 12,
+            "actual": 0
+          }
+        ],
+        "retelling": {
+          "note": {
+            "id": "quote",
+            "content": 0,
+            "aspects": [],
+            "refs": [
+              "a6"
+            ]
+          },
+          "newMeasurements": 0
+        },
+        "redo": {
+          "t": 8,
+          "newMeasurements": 1
+        },
+        "actions": 9
+      }
+    },
+    "prefixes": [
+      {
+        "t": 0,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 1,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 2,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 3,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 4,
+        "groups": [
+          [
+            "plain",
+            "wrap",
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "plain",
+          "wrap",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 5,
+        "groups": [
+          [
+            "plain",
+            "switch",
+            "glitch"
+          ],
+          [
+            "wrap"
+          ]
+        ],
+        "newlySeparated": [
+          "plain/wrap",
+          "wrap/switch",
+          "wrap/glitch"
+        ],
+        "defer": [
+          "plain",
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 6,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap"
+          ],
+          [
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [
+          "plain/switch",
+          "plain/glitch"
+        ],
+        "defer": [
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 7,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap"
+          ],
+          [
+            "switch",
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": [
+          "switch",
+          "glitch"
+        ]
+      },
+      {
+        "t": 8,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap"
+          ],
+          [
+            "switch"
+          ],
+          [
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [
+          "switch/glitch"
+        ],
+        "defer": []
+      },
+      {
+        "t": 9,
+        "groups": [
+          [
+            "plain"
+          ],
+          [
+            "wrap"
+          ],
+          [
+            "switch"
+          ],
+          [
+            "glitch"
+          ]
+        ],
+        "newlySeparated": [],
+        "defer": []
+      }
+    ],
+    "first": {
+      "plain/wrap": 5,
+      "plain/switch": 6,
+      "plain/glitch": 6,
+      "wrap/switch": 5,
+      "wrap/glitch": 5,
+      "switch/glitch": 8
+    }
+  }
+]
