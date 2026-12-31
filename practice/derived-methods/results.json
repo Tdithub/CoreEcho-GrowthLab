@@ -1,0 +1,3568 @@
+{
+  "protocol": "GL-D02 C3b @6b0fa07",
+  "history": {
+    "version": 8,
+    "config": {
+      "id": "C3b",
+      "skills": [
+        "A",
+        "B"
+      ],
+      "maxDepth": 2
+    },
+    "events": [],
+    "memory": {
+      "observations": [],
+      "timeline": [
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "A0",
+            "context": "integer",
+            "input": 0,
+            "path": [
+              "A"
+            ],
+            "desired": null,
+            "steps": [
+              0,
+              1
+            ],
+            "output": 1,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "A1",
+            "context": "integer",
+            "input": 1,
+            "path": [
+              "A"
+            ],
+            "desired": null,
+            "steps": [
+              1,
+              2
+            ],
+            "output": 2,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "A2",
+            "context": "integer",
+            "input": 2,
+            "path": [
+              "A"
+            ],
+            "desired": null,
+            "steps": [
+              2,
+              3
+            ],
+            "output": 3,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "B0",
+            "context": "integer",
+            "input": 0,
+            "path": [
+              "B"
+            ],
+            "desired": null,
+            "steps": [
+              0,
+              0
+            ],
+            "output": 0,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "B1",
+            "context": "integer",
+            "input": 1,
+            "path": [
+              "B"
+            ],
+            "desired": null,
+            "steps": [
+              1,
+              2
+            ],
+            "output": 2,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "outcome",
+          {
+            "kind": "outcome",
+            "id": "B2",
+            "context": "integer",
+            "input": 2,
+            "path": [
+              "B"
+            ],
+            "desired": null,
+            "steps": [
+              2,
+              4
+            ],
+            "output": 4,
+            "ok": null,
+            "prior": "unknown",
+            "expected": null,
+            "different": null,
+            "met": null
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "A@1",
+            "content": "{\"version\":1,\"branch\":\"A\",\"rule\":[1,1],\"tested\":[{\"rule\":[1,1],\"miss\":[]}],\"rejected\":[]}",
+            "aspects": [],
+            "refs": [
+              "A0",
+              "A1",
+              "A2"
+            ],
+            "needs": [
+              [
+                "A0",
+                "A1",
+                "A2"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "B@1",
+            "content": "{\"version\":1,\"branch\":\"B\",\"rule\":[2,0],\"tested\":[{\"rule\":[2,0],\"miss\":[]}],\"rejected\":[]}",
+            "aspects": [],
+            "refs": [
+              "B0",
+              "B1",
+              "B2"
+            ],
+            "needs": [
+              [
+                "B0",
+                "B1",
+                "B2"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "AB@1:0",
+            "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+            "aspects": [],
+            "refs": [
+              "A@1",
+              "B@1"
+            ],
+            "needs": [
+              [
+                "A@1",
+                "B@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "AB@1:1",
+            "content": "{\"version\":1,\"order\":\"AB\",\"input\":1,\"middle\":2,\"output\":4}",
+            "aspects": [],
+            "refs": [
+              "A@1",
+              "B@1"
+            ],
+            "needs": [
+              [
+                "A@1",
+                "B@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "AB@1:2",
+            "content": "{\"version\":1,\"order\":\"AB\",\"input\":2,\"middle\":3,\"output\":6}",
+            "aspects": [],
+            "refs": [
+              "A@1",
+              "B@1"
+            ],
+            "needs": [
+              [
+                "A@1",
+                "B@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "BA@1:0",
+            "content": "{\"version\":1,\"order\":\"BA\",\"input\":0,\"middle\":0,\"output\":1}",
+            "aspects": [],
+            "refs": [
+              "B@1",
+              "A@1"
+            ],
+            "needs": [
+              [
+                "B@1",
+                "A@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "BA@1:1",
+            "content": "{\"version\":1,\"order\":\"BA\",\"input\":1,\"middle\":2,\"output\":3}",
+            "aspects": [],
+            "refs": [
+              "B@1",
+              "A@1"
+            ],
+            "needs": [
+              [
+                "B@1",
+                "A@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "BA@1:2",
+            "content": "{\"version\":1,\"order\":\"BA\",\"input\":2,\"middle\":4,\"output\":5}",
+            "aspects": [],
+            "refs": [
+              "B@1",
+              "A@1"
+            ],
+            "needs": [
+              [
+                "B@1",
+                "A@1"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "AB@1",
+            "content": "{\"version\":1,\"order\":\"AB\",\"rule\":[2,2],\"tested\":[{\"rule\":[2,2],\"miss\":[]}],\"rejected\":[]}",
+            "aspects": [],
+            "refs": [
+              "AB@1:0",
+              "AB@1:1",
+              "AB@1:2"
+            ],
+            "needs": [
+              [
+                "AB@1:0",
+                "AB@1:1",
+                "AB@1:2"
+              ]
+            ]
+          }
+        ],
+        [
+          "trace",
+          {
+            "id": "BA@1",
+            "content": "{\"version\":1,\"order\":\"BA\",\"rule\":[2,1],\"tested\":[{\"rule\":[2,1],\"miss\":[]}],\"rejected\":[]}",
+            "aspects": [],
+            "refs": [
+              "BA@1:0",
+              "BA@1:1",
+              "BA@1:2"
+            ],
+            "needs": [
+              [
+                "BA@1:0",
+                "BA@1:1",
+                "BA@1:2"
+              ]
+            ]
+          }
+        ]
+      ]
+    }
+  },
+  "identicalOldSnapshots": true,
+  "trainingCallsPerCopy": 6,
+  "storage": {
+    "roots": 1297,
+    "direct": 1707,
+    "recall": 2709,
+    "derived": 3169
+  },
+  "build": {
+    "direct": {
+      "fits": 2,
+      "pairs": 6,
+      "checks": 6,
+      "add": 6,
+      "subtract": 18,
+      "multiply": 12,
+      "divide": 6,
+      "reads": 6,
+      "assess": 0,
+      "writes": 2,
+      "expandedNodes": 0
+    },
+    "recall": {
+      "fits": 0,
+      "pairs": 0,
+      "checks": 0,
+      "add": 12,
+      "subtract": 0,
+      "multiply": 12,
+      "divide": 0,
+      "reads": 12,
+      "assess": 12,
+      "writes": 6,
+      "expandedNodes": 0
+    },
+    "derived": {
+      "fits": 2,
+      "pairs": 6,
+      "checks": 6,
+      "add": 6,
+      "subtract": 18,
+      "multiply": 12,
+      "divide": 6,
+      "reads": 6,
+      "assess": 0,
+      "writes": 2,
+      "expandedNodes": 0
+    }
+  },
+  "plan": {
+    "cost": {
+      "old": {
+        "recall": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 6,
+          "assess": 6,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "refit": {
+          "fits": 12,
+          "pairs": 36,
+          "checks": 36,
+          "add": 48,
+          "subtract": 108,
+          "multiply": 84,
+          "divide": 36,
+          "reads": 36,
+          "assess": 12,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "direct": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 12,
+          "subtract": 0,
+          "multiply": 12,
+          "divide": 0,
+          "reads": 12,
+          "assess": 12,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "derived": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 6,
+          "subtract": 0,
+          "multiply": 6,
+          "divide": 0,
+          "reads": 6,
+          "assess": 6,
+          "writes": 0,
+          "expandedNodes": 0
+        }
+      },
+      "fresh": {
+        "recall": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 0,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "refit": {
+          "fits": 24,
+          "pairs": 72,
+          "checks": 72,
+          "add": 96,
+          "subtract": 216,
+          "multiply": 168,
+          "divide": 72,
+          "reads": 72,
+          "assess": 24,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "direct": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 24,
+          "subtract": 0,
+          "multiply": 24,
+          "divide": 0,
+          "reads": 24,
+          "assess": 24,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "derived": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 12,
+          "subtract": 0,
+          "multiply": 12,
+          "divide": 0,
+          "reads": 12,
+          "assess": 12,
+          "writes": 0,
+          "expandedNodes": 0
+        }
+      }
+    },
+    "expansion": {
+      "old": {
+        "recall": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 54,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 54
+        },
+        "refit": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 36,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 36
+        },
+        "direct": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 48,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 48
+        },
+        "derived": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 12,
+          "subtract": 0,
+          "multiply": 12,
+          "divide": 0,
+          "reads": 108,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 72
+        }
+      },
+      "fresh": {
+        "recall": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 0,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 0
+        },
+        "refit": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 72,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 72
+        },
+        "direct": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 0,
+          "subtract": 0,
+          "multiply": 0,
+          "divide": 0,
+          "reads": 96,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 96
+        },
+        "derived": {
+          "fits": 0,
+          "pairs": 0,
+          "checks": 0,
+          "add": 24,
+          "subtract": 0,
+          "multiply": 24,
+          "divide": 0,
+          "reads": 216,
+          "assess": 0,
+          "writes": 0,
+          "expandedNodes": 144
+        }
+      }
+    },
+    "results": [
+      {
+        "group": "old",
+        "x": 0,
+        "o": "AB",
+        "predictions": {
+          "recall": {
+            "middle": 1,
+            "output": 2,
+            "basis": [
+              "AB@1:0"
+            ]
+          },
+          "refit": {
+            "middle": 1,
+            "output": 2,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 1,
+            "output": 2,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 2,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "old",
+        "x": 0,
+        "o": "BA",
+        "predictions": {
+          "recall": {
+            "middle": 0,
+            "output": 1,
+            "basis": [
+              "BA@1:0"
+            ]
+          },
+          "refit": {
+            "middle": 0,
+            "output": 1,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 0,
+            "output": 1,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 1,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "old",
+        "x": 1,
+        "o": "AB",
+        "predictions": {
+          "recall": {
+            "middle": 2,
+            "output": 4,
+            "basis": [
+              "AB@1:1"
+            ]
+          },
+          "refit": {
+            "middle": 2,
+            "output": 4,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 2,
+            "output": 4,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 4,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "old",
+        "x": 1,
+        "o": "BA",
+        "predictions": {
+          "recall": {
+            "middle": 2,
+            "output": 3,
+            "basis": [
+              "BA@1:1"
+            ]
+          },
+          "refit": {
+            "middle": 2,
+            "output": 3,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 2,
+            "output": 3,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 3,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "old",
+        "x": 2,
+        "o": "AB",
+        "predictions": {
+          "recall": {
+            "middle": 3,
+            "output": 6,
+            "basis": [
+              "AB@1:2"
+            ]
+          },
+          "refit": {
+            "middle": 3,
+            "output": 6,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 3,
+            "output": 6,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 6,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "old",
+        "x": 2,
+        "o": "BA",
+        "predictions": {
+          "recall": {
+            "middle": 4,
+            "output": 5,
+            "basis": [
+              "BA@1:2"
+            ]
+          },
+          "refit": {
+            "middle": 4,
+            "output": 5,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 4,
+            "output": 5,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 5,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 3,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 4,
+            "output": 8,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 4,
+            "output": 8,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 8,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 3,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 6,
+            "output": 7,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 6,
+            "output": 7,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 7,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 4,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 5,
+            "output": 10,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 5,
+            "output": 10,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 10,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 4,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 8,
+            "output": 9,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 8,
+            "output": 9,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 9,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 5,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 6,
+            "output": 12,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 6,
+            "output": 12,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 12,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 5,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 10,
+            "output": 11,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 10,
+            "output": 11,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 11,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 6,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 7,
+            "output": 14,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 7,
+            "output": 14,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 14,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 6,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 12,
+            "output": 13,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 12,
+            "output": 13,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 13,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 7,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 8,
+            "output": 16,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 8,
+            "output": 16,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 16,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 7,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 14,
+            "output": 15,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 14,
+            "output": 15,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 15,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 8,
+        "o": "AB",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 9,
+            "output": 18,
+            "basis": [
+              "A0",
+              "A1",
+              "A2",
+              "B0",
+              "B1",
+              "B2"
+            ]
+          },
+          "direct": {
+            "middle": 9,
+            "output": 18,
+            "basis": [
+              "A@1",
+              "B@1"
+            ]
+          },
+          "derived": {
+            "output": 18,
+            "basis": [
+              "AB@1"
+            ]
+          }
+        }
+      },
+      {
+        "group": "fresh",
+        "x": 8,
+        "o": "BA",
+        "predictions": {
+          "recall": null,
+          "refit": {
+            "middle": 16,
+            "output": 17,
+            "basis": [
+              "B0",
+              "B1",
+              "B2",
+              "A0",
+              "A1",
+              "A2"
+            ]
+          },
+          "direct": {
+            "middle": 16,
+            "output": 17,
+            "basis": [
+              "B@1",
+              "A@1"
+            ]
+          },
+          "derived": {
+            "output": 17,
+            "basis": [
+              "BA@1"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "provenance": {
+    "checks": {
+      "A@1": [
+        "A0",
+        "A1",
+        "A2"
+      ],
+      "B@1": [
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "AB@1:0": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "AB@1:1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "AB@1:2": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "BA@1:0": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "BA@1:1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "BA@1:2": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "AB@1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "BA@1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote0": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote2": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote3": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote4": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote5": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote6": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote7": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote8": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "quote9": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo0": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo1": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo2": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo3": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo4": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo5": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo6": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo7": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo8": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "redo9": [
+        "A0",
+        "A1",
+        "A2",
+        "B0",
+        "B1",
+        "B2"
+      ]
+    },
+    "cost": {
+      "fits": 0,
+      "pairs": 0,
+      "checks": 0,
+      "add": 0,
+      "subtract": 0,
+      "multiply": 0,
+      "divide": 0,
+      "reads": 276,
+      "assess": 0,
+      "writes": 0,
+      "expandedNodes": 276
+    },
+    "repeat": {
+      "fits": 0,
+      "pairs": 0,
+      "checks": 0,
+      "add": 20,
+      "subtract": 0,
+      "multiply": 20,
+      "divide": 0,
+      "reads": 40,
+      "assess": 20,
+      "writes": 20,
+      "expandedNodes": 0
+    },
+    "extraTraces": [
+      {
+        "id": "quote0",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote1",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote2",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote3",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote4",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote5",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote6",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote7",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote8",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "quote9",
+        "content": "{\"version\":1,\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2,\"kind\":\"quote\"}",
+        "aspects": [],
+        "refs": [
+          "AB@1:0"
+        ],
+        "needs": [
+          [
+            "AB@1:0"
+          ]
+        ]
+      },
+      {
+        "id": "redo0",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo1",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo2",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo3",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo4",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo5",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo6",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo7",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo8",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      },
+      {
+        "id": "redo9",
+        "content": "{\"version\":1,\"kind\":\"redo\",\"order\":\"AB\",\"input\":0,\"middle\":1,\"output\":2}",
+        "aspects": [],
+        "refs": [
+          "A@1",
+          "B@1"
+        ],
+        "needs": [
+          [
+            "A@1",
+            "B@1"
+          ]
+        ]
+      }
+    ],
+    "bytes": 6809,
+    "holds": {
+      "A": {
+        "before": {
+          "singles": {
+            "A": 2,
+            "B": 2
+          },
+          "pairs": {
+            "AB": {
+              "recall": 4,
+              "refit": 4,
+              "direct": 4,
+              "derived": 4
+            },
+            "BA": {
+              "recall": 3,
+              "refit": 3,
+              "direct": 3,
+              "derived": 3
+            }
+          },
+          "unresolved": [],
+          "cost": {
+            "fits": 4,
+            "pairs": 12,
+            "checks": 12,
+            "add": 24,
+            "subtract": 36,
+            "multiply": 36,
+            "divide": 12,
+            "reads": 22,
+            "assess": 44,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6809
+        },
+        "hold": {
+          "id": "h",
+          "content": "hold",
+          "aspects": [],
+          "refs": [
+            "A@1"
+          ],
+          "hold": "A@1"
+        },
+        "during": {
+          "singles": {
+            "A": null,
+            "B": 2
+          },
+          "pairs": {
+            "AB": {
+              "recall": null,
+              "refit": null,
+              "direct": null,
+              "derived": null
+            },
+            "BA": {
+              "recall": null,
+              "refit": null,
+              "direct": null,
+              "derived": null
+            }
+          },
+          "unresolved": [
+            "A@1",
+            "AB@1:0",
+            "AB@1:1",
+            "AB@1:2",
+            "BA@1:0",
+            "BA@1:1",
+            "BA@1:2",
+            "AB@1",
+            "BA@1",
+            "quote0",
+            "quote1",
+            "quote2",
+            "quote3",
+            "quote4",
+            "quote5",
+            "quote6",
+            "quote7",
+            "quote8",
+            "quote9",
+            "redo0",
+            "redo1",
+            "redo2",
+            "redo3",
+            "redo4",
+            "redo5",
+            "redo6",
+            "redo7",
+            "redo8",
+            "redo9"
+          ],
+          "cost": {
+            "fits": 0,
+            "pairs": 0,
+            "checks": 0,
+            "add": 1,
+            "subtract": 0,
+            "multiply": 1,
+            "divide": 0,
+            "reads": 1,
+            "assess": 42,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6888
+        },
+        "release": {
+          "id": "r",
+          "content": "release",
+          "aspects": [],
+          "refs": [
+            "h"
+          ],
+          "release": "h"
+        },
+        "after": {
+          "singles": {
+            "A": 2,
+            "B": 2
+          },
+          "pairs": {
+            "AB": {
+              "recall": 4,
+              "refit": 4,
+              "direct": 4,
+              "derived": 4
+            },
+            "BA": {
+              "recall": 3,
+              "refit": 3,
+              "direct": 3,
+              "derived": 3
+            }
+          },
+          "unresolved": [],
+          "cost": {
+            "fits": 4,
+            "pairs": 12,
+            "checks": 12,
+            "add": 24,
+            "subtract": 36,
+            "multiply": 36,
+            "divide": 12,
+            "reads": 22,
+            "assess": 44,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6969
+        }
+      },
+      "B": {
+        "before": {
+          "singles": {
+            "A": 2,
+            "B": 2
+          },
+          "pairs": {
+            "AB": {
+              "recall": 4,
+              "refit": 4,
+              "direct": 4,
+              "derived": 4
+            },
+            "BA": {
+              "recall": 3,
+              "refit": 3,
+              "direct": 3,
+              "derived": 3
+            }
+          },
+          "unresolved": [],
+          "cost": {
+            "fits": 4,
+            "pairs": 12,
+            "checks": 12,
+            "add": 24,
+            "subtract": 36,
+            "multiply": 36,
+            "divide": 12,
+            "reads": 22,
+            "assess": 44,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6809
+        },
+        "hold": {
+          "id": "h",
+          "content": "hold",
+          "aspects": [],
+          "refs": [
+            "B@1"
+          ],
+          "hold": "B@1"
+        },
+        "during": {
+          "singles": {
+            "A": 2,
+            "B": null
+          },
+          "pairs": {
+            "AB": {
+              "recall": null,
+              "refit": null,
+              "direct": null,
+              "derived": null
+            },
+            "BA": {
+              "recall": null,
+              "refit": null,
+              "direct": null,
+              "derived": null
+            }
+          },
+          "unresolved": [
+            "B@1",
+            "AB@1:0",
+            "AB@1:1",
+            "AB@1:2",
+            "BA@1:0",
+            "BA@1:1",
+            "BA@1:2",
+            "AB@1",
+            "BA@1",
+            "quote0",
+            "quote1",
+            "quote2",
+            "quote3",
+            "quote4",
+            "quote5",
+            "quote6",
+            "quote7",
+            "quote8",
+            "quote9",
+            "redo0",
+            "redo1",
+            "redo2",
+            "redo3",
+            "redo4",
+            "redo5",
+            "redo6",
+            "redo7",
+            "redo8",
+            "redo9"
+          ],
+          "cost": {
+            "fits": 0,
+            "pairs": 0,
+            "checks": 0,
+            "add": 1,
+            "subtract": 0,
+            "multiply": 1,
+            "divide": 0,
+            "reads": 1,
+            "assess": 42,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6888
+        },
+        "release": {
+          "id": "r",
+          "content": "release",
+          "aspects": [],
+          "refs": [
+            "h"
+          ],
+          "release": "h"
+        },
+        "after": {
+          "singles": {
+            "A": 2,
+            "B": 2
+          },
+          "pairs": {
+            "AB": {
+              "recall": 4,
+              "refit": 4,
+              "direct": 4,
+              "derived": 4
+            },
+            "BA": {
+              "recall": 3,
+              "refit": 3,
+              "direct": 3,
+              "derived": 3
+            }
+          },
+          "unresolved": [],
+          "cost": {
+            "fits": 4,
+            "pairs": 12,
+            "checks": 12,
+            "add": 24,
+            "subtract": 36,
+            "multiply": 36,
+            "divide": 12,
+            "reads": 22,
+            "assess": 44,
+            "writes": 0,
+            "expandedNodes": 0
+          },
+          "bytes": 6969
+        }
+      }
+    },
+    "rebuild": {
+      "direct": {
+        "fits": 2,
+        "pairs": 6,
+        "checks": 6,
+        "add": 6,
+        "subtract": 18,
+        "multiply": 12,
+        "divide": 6,
+        "reads": 6,
+        "assess": 0,
+        "writes": 2,
+        "expandedNodes": 0
+      },
+      "recall": {
+        "fits": 0,
+        "pairs": 0,
+        "checks": 0,
+        "add": 12,
+        "subtract": 0,
+        "multiply": 12,
+        "divide": 0,
+        "reads": 12,
+        "assess": 12,
+        "writes": 6,
+        "expandedNodes": 0
+      },
+      "derived": {
+        "fits": 2,
+        "pairs": 6,
+        "checks": 6,
+        "add": 6,
+        "subtract": 18,
+        "multiply": 12,
+        "divide": 6,
+        "reads": 6,
+        "assess": 0,
+        "writes": 2,
+        "expandedNodes": 0
+      }
+    }
+  },
+  "report": {
+    "ordinary": {
+      "actual": [
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:0",
+          "context": "integer",
+          "input": 0,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            0,
+            1,
+            2
+          ],
+          "output": 2,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:0",
+          "context": "integer",
+          "input": 0,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            0,
+            0,
+            1
+          ],
+          "output": 1,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:1",
+          "context": "integer",
+          "input": 1,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            1,
+            2,
+            4
+          ],
+          "output": 4,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:1",
+          "context": "integer",
+          "input": 1,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "output": 3,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:2",
+          "context": "integer",
+          "input": 2,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            2,
+            3,
+            6
+          ],
+          "output": 6,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:2",
+          "context": "integer",
+          "input": 2,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "output": 5,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:3",
+          "context": "integer",
+          "input": 3,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            3,
+            4,
+            8
+          ],
+          "output": 8,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:3",
+          "context": "integer",
+          "input": 3,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            3,
+            6,
+            7
+          ],
+          "output": 7,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:4",
+          "context": "integer",
+          "input": 4,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            4,
+            5,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:4",
+          "context": "integer",
+          "input": 4,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            4,
+            8,
+            9
+          ],
+          "output": 9,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:5",
+          "context": "integer",
+          "input": 5,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            5,
+            6,
+            12
+          ],
+          "output": 12,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:5",
+          "context": "integer",
+          "input": 5,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            5,
+            10,
+            11
+          ],
+          "output": 11,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:6",
+          "context": "integer",
+          "input": 6,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            6,
+            7,
+            14
+          ],
+          "output": 14,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:6",
+          "context": "integer",
+          "input": 6,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            6,
+            12,
+            13
+          ],
+          "output": 13,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:7",
+          "context": "integer",
+          "input": 7,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            7,
+            8,
+            16
+          ],
+          "output": 16,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:7",
+          "context": "integer",
+          "input": 7,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            7,
+            14,
+            15
+          ],
+          "output": 15,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:AB:8",
+          "context": "integer",
+          "input": 8,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            8,
+            9,
+            18
+          ],
+          "output": 18,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "ordinary:BA:8",
+          "context": "integer",
+          "input": 8,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            8,
+            16,
+            17
+          ],
+          "output": 17,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        }
+      ],
+      "calls": 36,
+      "scores": {
+        "AB": {
+          "old": {
+            "recall": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "refit": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          },
+          "fresh": {
+            "recall": {
+              "correct": 0,
+              "wrong": 0,
+              "wait": 6,
+              "failures": []
+            },
+            "refit": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          }
+        },
+        "BA": {
+          "old": {
+            "recall": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "refit": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          },
+          "fresh": {
+            "recall": {
+              "correct": 0,
+              "wrong": 0,
+              "wait": 6,
+              "failures": []
+            },
+            "refit": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 6,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          }
+        }
+      }
+    },
+    "capped": {
+      "actual": [
+        {
+          "kind": "outcome",
+          "id": "capped:AB:0",
+          "context": "integer",
+          "input": 0,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            0,
+            1,
+            2
+          ],
+          "output": 2,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:0",
+          "context": "integer",
+          "input": 0,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            0,
+            0,
+            1
+          ],
+          "output": 1,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:1",
+          "context": "integer",
+          "input": 1,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            1,
+            2,
+            4
+          ],
+          "output": 4,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:1",
+          "context": "integer",
+          "input": 1,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            1,
+            2,
+            3
+          ],
+          "output": 3,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:2",
+          "context": "integer",
+          "input": 2,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            2,
+            3,
+            6
+          ],
+          "output": 6,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:2",
+          "context": "integer",
+          "input": 2,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            2,
+            4,
+            5
+          ],
+          "output": 5,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:3",
+          "context": "integer",
+          "input": 3,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            3,
+            4,
+            8
+          ],
+          "output": 8,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:3",
+          "context": "integer",
+          "input": 3,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            3,
+            6,
+            7
+          ],
+          "output": 7,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:4",
+          "context": "integer",
+          "input": 4,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            4,
+            5,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:4",
+          "context": "integer",
+          "input": 4,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            4,
+            8,
+            9
+          ],
+          "output": 9,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:5",
+          "context": "integer",
+          "input": 5,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            5,
+            6,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:5",
+          "context": "integer",
+          "input": 5,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            5,
+            10,
+            11
+          ],
+          "output": 11,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:6",
+          "context": "integer",
+          "input": 6,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            6,
+            7,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:6",
+          "context": "integer",
+          "input": 6,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            6,
+            10,
+            11
+          ],
+          "output": 11,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:7",
+          "context": "integer",
+          "input": 7,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            7,
+            8,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:7",
+          "context": "integer",
+          "input": 7,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            7,
+            10,
+            11
+          ],
+          "output": 11,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:AB:8",
+          "context": "integer",
+          "input": 8,
+          "path": [
+            "A",
+            "B"
+          ],
+          "desired": null,
+          "steps": [
+            8,
+            9,
+            10
+          ],
+          "output": 10,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        },
+        {
+          "kind": "outcome",
+          "id": "capped:BA:8",
+          "context": "integer",
+          "input": 8,
+          "path": [
+            "B",
+            "A"
+          ],
+          "desired": null,
+          "steps": [
+            8,
+            10,
+            11
+          ],
+          "output": 11,
+          "ok": null,
+          "prior": "unknown",
+          "expected": null,
+          "different": null,
+          "met": null
+        }
+      ],
+      "calls": 36,
+      "scores": {
+        "AB": {
+          "old": {
+            "recall": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "refit": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          },
+          "fresh": {
+            "recall": {
+              "correct": 0,
+              "wrong": 0,
+              "wait": 6,
+              "failures": []
+            },
+            "refit": {
+              "correct": 2,
+              "wrong": 4,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 5,
+                  "id": "capped:AB:5",
+                  "first": 2,
+                  "expected": {
+                    "middle": 6,
+                    "output": 12,
+                    "basis": [
+                      "A0",
+                      "A1",
+                      "A2",
+                      "B0",
+                      "B1",
+                      "B2"
+                    ]
+                  },
+                  "actual": [
+                    6,
+                    10
+                  ]
+                },
+                {
+                  "x": 6,
+                  "id": "capped:AB:6",
+                  "first": 2,
+                  "expected": {
+                    "middle": 7,
+                    "output": 14,
+                    "basis": [
+                      "A0",
+                      "A1",
+                      "A2",
+                      "B0",
+                      "B1",
+                      "B2"
+                    ]
+                  },
+                  "actual": [
+                    7,
+                    10
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:AB:7",
+                  "first": 2,
+                  "expected": {
+                    "middle": 8,
+                    "output": 16,
+                    "basis": [
+                      "A0",
+                      "A1",
+                      "A2",
+                      "B0",
+                      "B1",
+                      "B2"
+                    ]
+                  },
+                  "actual": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:AB:8",
+                  "first": 2,
+                  "expected": {
+                    "middle": 9,
+                    "output": 18,
+                    "basis": [
+                      "A0",
+                      "A1",
+                      "A2",
+                      "B0",
+                      "B1",
+                      "B2"
+                    ]
+                  },
+                  "actual": [
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            "direct": {
+              "correct": 2,
+              "wrong": 4,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 5,
+                  "id": "capped:AB:5",
+                  "first": 2,
+                  "expected": {
+                    "middle": 6,
+                    "output": 12,
+                    "basis": [
+                      "A@1",
+                      "B@1"
+                    ]
+                  },
+                  "actual": [
+                    6,
+                    10
+                  ]
+                },
+                {
+                  "x": 6,
+                  "id": "capped:AB:6",
+                  "first": 2,
+                  "expected": {
+                    "middle": 7,
+                    "output": 14,
+                    "basis": [
+                      "A@1",
+                      "B@1"
+                    ]
+                  },
+                  "actual": [
+                    7,
+                    10
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:AB:7",
+                  "first": 2,
+                  "expected": {
+                    "middle": 8,
+                    "output": 16,
+                    "basis": [
+                      "A@1",
+                      "B@1"
+                    ]
+                  },
+                  "actual": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:AB:8",
+                  "first": 2,
+                  "expected": {
+                    "middle": 9,
+                    "output": 18,
+                    "basis": [
+                      "A@1",
+                      "B@1"
+                    ]
+                  },
+                  "actual": [
+                    9,
+                    10
+                  ]
+                }
+              ]
+            },
+            "derived": {
+              "correct": 2,
+              "wrong": 4,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 5,
+                  "id": "capped:AB:5",
+                  "first": "formula",
+                  "expected": {
+                    "output": 12,
+                    "basis": [
+                      "AB@1"
+                    ]
+                  },
+                  "actual": [
+                    6,
+                    10
+                  ]
+                },
+                {
+                  "x": 6,
+                  "id": "capped:AB:6",
+                  "first": "formula",
+                  "expected": {
+                    "output": 14,
+                    "basis": [
+                      "AB@1"
+                    ]
+                  },
+                  "actual": [
+                    7,
+                    10
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:AB:7",
+                  "first": "formula",
+                  "expected": {
+                    "output": 16,
+                    "basis": [
+                      "AB@1"
+                    ]
+                  },
+                  "actual": [
+                    8,
+                    10
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:AB:8",
+                  "first": "formula",
+                  "expected": {
+                    "output": 18,
+                    "basis": [
+                      "AB@1"
+                    ]
+                  },
+                  "actual": [
+                    9,
+                    10
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "BA": {
+          "old": {
+            "recall": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "refit": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "direct": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            },
+            "derived": {
+              "correct": 3,
+              "wrong": 0,
+              "wait": 0,
+              "failures": []
+            }
+          },
+          "fresh": {
+            "recall": {
+              "correct": 0,
+              "wrong": 0,
+              "wait": 6,
+              "failures": []
+            },
+            "refit": {
+              "correct": 3,
+              "wrong": 3,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 6,
+                  "id": "capped:BA:6",
+                  "first": 1,
+                  "expected": {
+                    "middle": 12,
+                    "output": 13,
+                    "basis": [
+                      "B0",
+                      "B1",
+                      "B2",
+                      "A0",
+                      "A1",
+                      "A2"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:BA:7",
+                  "first": 1,
+                  "expected": {
+                    "middle": 14,
+                    "output": 15,
+                    "basis": [
+                      "B0",
+                      "B1",
+                      "B2",
+                      "A0",
+                      "A1",
+                      "A2"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:BA:8",
+                  "first": 1,
+                  "expected": {
+                    "middle": 16,
+                    "output": 17,
+                    "basis": [
+                      "B0",
+                      "B1",
+                      "B2",
+                      "A0",
+                      "A1",
+                      "A2"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                }
+              ]
+            },
+            "direct": {
+              "correct": 3,
+              "wrong": 3,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 6,
+                  "id": "capped:BA:6",
+                  "first": 1,
+                  "expected": {
+                    "middle": 12,
+                    "output": 13,
+                    "basis": [
+                      "B@1",
+                      "A@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:BA:7",
+                  "first": 1,
+                  "expected": {
+                    "middle": 14,
+                    "output": 15,
+                    "basis": [
+                      "B@1",
+                      "A@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:BA:8",
+                  "first": 1,
+                  "expected": {
+                    "middle": 16,
+                    "output": 17,
+                    "basis": [
+                      "B@1",
+                      "A@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                }
+              ]
+            },
+            "derived": {
+              "correct": 3,
+              "wrong": 3,
+              "wait": 0,
+              "failures": [
+                {
+                  "x": 6,
+                  "id": "capped:BA:6",
+                  "first": "formula",
+                  "expected": {
+                    "output": 13,
+                    "basis": [
+                      "BA@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 7,
+                  "id": "capped:BA:7",
+                  "first": "formula",
+                  "expected": {
+                    "output": 15,
+                    "basis": [
+                      "BA@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                },
+                {
+                  "x": 8,
+                  "id": "capped:BA:8",
+                  "first": "formula",
+                  "expected": {
+                    "output": 17,
+                    "basis": [
+                      "BA@1"
+                    ]
+                  },
+                  "actual": [
+                    10,
+                    11
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
